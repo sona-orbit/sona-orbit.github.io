@@ -1,0 +1,141 @@
+# Sona Orbit
+
+> Sona Orbit is a one-person studio in Taiwan making small, focused apps for iPhone, iPad and Mac. Most apps work on the device without an account. Each app has its own site with guides and articles in several languages (English, Traditional and Simplified Chinese, Japanese, Korean and more).
+
+This file lists every app with a one-line description, then the guides and articles for each app. Full-text search of all articles in every language: https://sona-orbit.github.io/search/ . Contact: sona.orbit.hi@gmail.com
+
+## Apps
+
+- [Parroting (學舌鳥)](https://sona-orbit.github.io/parroting/): Hold a key, speak, and type into any app. The text comes out tidy, and slowly learns your words and tone. Recognition happens on your device. Platforms: Mac, iPhone.
+- [Konjac Translate (翻譯蒟蒻)](https://sona-orbit.github.io/konjac/): Offline translation for travel and work: face-to-face, phrase cards and a translation keyboard. Platforms: iPhone.
+- [Yoga Glow (瑜光 30)](https://sona-orbit.github.io/yoga-glow/): Folds a whole yoga class video into about 30 seconds of time-lapse, on your iPhone. Plus a practice timer. Nothing is uploaded. Platforms: iPhone.
+- [Stashlight (深藏)](https://sona-orbit.github.io/deepstash/): Home inventory: one photo saves an item, with where it is, how many are left and when it expires. Platforms: iPhone.
+- [Trial Toolbox (審判工具箱)](https://sona-orbit.github.io/trial-toolbox/): Thirteen case-file tools for lawyers and paralegals in Taiwan: bookmarks, transcripts by speaker, search, exhibit books, de-identification, judgments. Files stay on the device. Platforms: Mac, iPhone, iPad.
+- [Shoo! Stickers (Shoo! 桌面貼紙)](https://sona-orbit.github.io/shoo/): A hand-drawn sticker book for your Mac desktop. Click a sticker and the windows you chose hide; click again and they’re back. Platforms: Mac.
+- [Boyfriend Cam (男朋友相機)](https://sona-orbit.github.io/boyfriend-cam/): A camera that coaches you through her photo, one composition move at a time. Platforms: iPhone.
+- [Guomu (過目)](https://sona-orbit.github.io/guomu/): Opens the files your iPhone can’t: Markdown, HTML, JSON, CSV, ZIP, subtitles, fonts and more. Share a file to Guomu from any app and read it full screen; HTML mini apps run offline. Leave a note where something needs changing and send the notes back as one piece of text, for example to an AI agent. Platforms: iPhone.
+- [Lion on the Line (有獅找你)](https://sona-orbit.github.io/lion-call/): Animal-village characters phone your child and ask for help with eating, tidying up or brushing teeth. Platforms: iPhone, iPad.
+- [Fudebo](https://sona-orbit.github.io/fudebo/): Japanese kana handwriting from memory, checked stroke by stroke. Platforms: iPhone.
+- [Chengshi (乘時)](https://sona-orbit.github.io/chengshi/): Personal timing with the traditional Chinese calendar. Enter your birth date once; each evening it shows tomorrow's energy and which of the twelve two-hour periods suit you, and it can pick a time for a matter. Every point is shown, and you can check the scores against your own days. Platforms: iPhone.
+- [Ringside (圈拍)](https://sona-orbit.github.io/ringside/): Taiwan's court and enforcement-agency property auctions on one map. Circle an area, search an address or pick a district, and get a notification when a new auction notice appears inside it. Each listing shows the date, minimum bid, address and official notice. Platforms: iPhone.
+- [Fudo (不動修行)](https://sona-orbit.github.io/fudo/): A daily steadiness practice, a few minutes at a time. Hold the flame and sit, or practice while you walk, wash up or commute. Each day builds one small stone tower, with a short line to read. Your data stays on your iPhone. Platforms: iPhone. (coming to the App Store)
+- [Pandays (盼日)](https://sona-orbit.github.io/pandays/): Countdown and anniversary widgets with your own character. Pick one of 34 styles, have ChatGPT or Gemini draw your pet or your partner as a sticker set with numbers, and use it on the Home Screen, Lock Screen and Apple Watch. Platforms: iPhone, iPad. (coming to the App Store)
+- [Momo Dog (摸摸狗)](https://sona-orbit.github.io/momo-dog/): Stroke a sleeping dog with your finger; the fur bends, springs back, and the dog falls fast asleep. Platforms: iPhone. (in App Review)
+- [Ear for Omi](https://sona-orbit.github.io/ear-for-omi/): A third-party iPhone app for the Omi pendant. Recordings go to a server you run and come back as topics, to-dos and memories. You'll need an Omi pendant and your own server. Taiwan only · US$139, one-time. Platforms: iPhone.
+- [超好約｜診所的 LINE 約診](https://sona-orbit.github.io/chaohaoyue/)
+
+## Parroting guides
+
+- [Cantonese Voice Typing on Mac: Dictation and Local Models](https://sona-orbit.github.io/parroting/en/blog/mac-cantonese-voice-typing/): Add Cantonese to Mac Dictation, switch languages, and choose a local speech model. Learn how to set Traditional Chinese output. Also in 3 other languages.
+- [iPhone Dictation in Chinese: Setup, Punctuation and Limits](https://sona-orbit.github.io/parroting/en/blog/iphone-voice-typing-chinese/): Turn on iPhone dictation in Settings > General > Keyboard, then tap the mic to speak Chinese. How to stop, say punctuation and line breaks, and when it needs internet. Also in 3 other languages.
+- [Can You Use Mac Dictation Offline? What to Set Up Beforehand](https://sona-orbit.github.io/parroting/en/blog/mac-offline-voice-typing/): Can you dictate on a Mac without internet? Check whether built-in Dictation works offline, prepare a local speech model, and see what still works when disconnected. Also in 3 other languages.
+- [superwhisper in Chinese: Language, Models, Traditional Output](https://sona-orbit.github.io/parroting/en/blog/superwhisper-chinese/): superwhisper giving English or Simplified Chinese? Set Language to Chinese, pick a model, find the Traditional option, and set up mixed-language speech. Also in 3 other languages.
+- [How to Turn On Voice Typing on Mac: Dictation Steps & Shortcuts](https://sona-orbit.github.io/parroting/en/blog/mac-voice-typing-setup/): Turn on voice typing on Mac: open Keyboard in System Settings, enable Dictation, pick a shortcut and language. Plus punctuation, fixes and offline options. Also in 3 other languages.
+- [Voice Typing for Claude Code, Cursor, and Codex on Mac](https://sona-orbit.github.io/parroting/en/blog/voice-typing-for-coding/): Dictate prompts to Claude Code, Cursor, and Codex on Mac. Set up technical terms and free cleanup, then fix paste, shortcut, and Bluetooth issues. Also in 3 other languages.
+- [Parroting for iPhone Launches, Hits #1 Paid Productivity App](https://sona-orbit.github.io/parroting/en/blog/iphone-app-launch-top-1-productivity/): Parroting for iPhone launched and hit #1 on the Taiwan App Store Productivity paid chart. Here's how the iPhone keyboard works, how it syncs with the free Mac app, and what to know before buying. Also in 3 other languages.
+- [Local Speech Recognition on Mac: SenseVoice vs Qwen3-ASR vs Breeze-ASR vs Whisper](https://sona-orbit.github.io/parroting/en/blog/mac-local-asr-models/): Compare SenseVoice Small, Qwen3-ASR, Breeze-ASR, and Whisper for Mac dictation. Benchmark speed, model size, and accuracy with your own voice. Also in 3 other languages.
+- [Mac Voice Typing Gets Names and Jargon Wrong? Fix It in 3 Layers](https://sona-orbit.github.io/parroting/en/blog/voice-typing-accuracy/): Voice typing keeps missing the same words? What a dictionary, tone-hint tuning, and a custom speech model can and can't fix, with real error rates. Also in 3 other languages.
+- [7 Typeless Alternatives for Mac (3 Free, 5 On-Device)](https://sona-orbit.github.io/parroting/en/blog/typeless-alternatives/): Typeless Pro costs $30 a month billed monthly. 7 Mac voice typing alternatives compared on price, privacy and Chinese support: 3 are free with no account, 5 recognize speech on your Mac. Also in 3 other languages.
+- [Voice Typing on Mac: Dictation, AI Cleanup & Translation](https://sona-orbit.github.io/parroting/en/blog/mac-chinese-voice-typing/): A practical guide to Mac dictation, direct voice-to-text insertion, Chinese-to-English translation, AI cleanup, tone suggestions and personal vocabulary. Also in 3 other languages.
+
+## Konjac Translate guides
+
+- [How to Use Face-to-Face Translation on iPhone](https://sona-orbit.github.io/konjac/blog/iphone-face-to-face-translation/): Learn where to place your iPhone, how to take turns, and what to do in a noisy place. Includes steps for Apple Translate, Google Translate, and Konjac Translate. Also in 6 other languages.
+- [Write in Your Language, Reply in Theirs: How to Use an iPhone Translation Keyboard](https://sona-orbit.github.io/konjac/blog/iphone-translation-keyboard/): Write a reply in your language, switch to the Konjac Translate keyboard, and replace it with a translation. Learn how to set it up and use it privately. Also in 6 other languages.
+- [Offline Japanese Translation for Your iPhone Trip to Japan](https://sona-orbit.github.io/konjac/blog/japan-trip-offline-translation/): Download Japanese before your trip, then translate without internet. Get a pre-trip checklist and useful phrases for trains, restaurants, shopping, and emergencies. Also in 6 other languages.
+- [Offline Face-to-Face Translation Apps for iPhone Travel](https://sona-orbit.github.io/konjac/blog/offline-face-to-face-translation-apps/): Compare Konjac Translate, Apple Translate, Google Translate, and Papago for face-to-face conversations, offline use, saved phrases, and cost. Also in 6 other languages.
+
+## Yoga Glow guides
+
+- [Turn a Yoga Class Video Into a 30-Second iPhone Timelapse](https://sona-orbit.github.io/yoga-glow/blog/yoga-practice-timelapse-and-timer-iphone/): Turn a full yoga class video into a silent 15, 30, or 60-second timelapse on your iPhone. Keep the original and use the built-in yoga practice timer. Also in 6 other languages.
+
+## Stashlight guides
+
+- [How to Track Moving Boxes and Seasonal Storage on iPhone](https://sona-orbit.github.io/deepstash/blog/moving-boxes-seasonal-storage-iphone/): Compare QR labels, lists, and photos for tracking moving boxes. See how I use Stashlight to find stored things, and where the app falls short. Also in 6 other languages.
+- [iPhone Home Inventory and Fridge Expiration Tracker](https://sona-orbit.github.io/deepstash/blog/home-inventory-fridge-expiry-tracker-iphone/): Meet Stashlight, an iPhone app I made to track what you have, where it is, how much is left, and when it expires. No account needed. Also in 6 other languages.
+
+## Trial Toolbox guides
+
+- [審判工具箱 iPhone・iPad 版上架：在法院、閱卷室就能掃描、查判決、整理卷證](https://sona-orbit.github.io/trial-toolbox/blog/trial-toolbox-iphone-ipad-launch/) (in zh-Hant): 審判工具箱的 iPhone・iPad 版已在台灣 App Store 上架，免費下載、十三個工具都能用。這篇整理手機和平板適合做的事：用相機掃描紙本、查判決、核對筆錄，以及輸出存在哪裡、廣告怎麼去除、和 Mac 版的差別。
+- [卷證要交給 AI 整理之前：先去識別化、再交出去、最後還原](https://sona-orbit.github.io/trial-toolbox/blog/case-files-to-ai-deidentify-restore/) (in zh-Hant): 想請 AI 整理時間軸、比對供述、擬詰問問題，卷證裡的姓名與身分證字號怎麼辦？這篇用審判工具箱示範三個步驟：去識別化換成代號、交給你用的 AI 工具、把 AI 回覆裡的代號換回原文，以及每一步要人工確認的地方。
+- [閱卷拿到的電子卷證怎麼整理：加書籤、依陳述人分開筆錄、幾卷一起搜尋](https://sona-orbit.github.io/trial-toolbox/blog/organize-case-files-after-inspection/) (in zh-Hant): 閱卷拿到的卷證 PDF 動輒幾百頁、沒有書籤，掃描頁也搜尋不到。這篇用審判工具箱示範四個步驟：替整卷加上書籤、依陳述人把筆錄分開、幾卷一起找關鍵字、把掃描頁做成可以搜尋的 PDF。
+- [第一次使用審判工具箱：放入 PDF、三個步驟與輸出位置](https://sona-orbit.github.io/trial-toolbox/guide/getting-started/) (in zh-Hant): 審判工具箱的入門教學。說明首頁的四組工具、放入 PDF 的三種方法、每個工具共通的三個步驟、輸出前的檔案清單、輸出的檔案存在哪裡，以及有密碼的檔案與掃描頁怎麼處理。
+- [替整卷卷證加上書籤：書籤形成教學](https://sona-orbit.github.io/trial-toolbox/guide/bookmarks/) (in zh-Hant): 用審判工具箱的「書籤形成」，把一整卷卷證分出起訴書、筆錄、書狀等每一份文件，依證據類型加上書籤。這篇說明放入、核對清單、改名與移除，以及三種輸出的差別。
+- [依陳述人分開筆錄：供述切割教學](https://sona-orbit.github.io/trial-toolbox/guide/testimony-split/) (in zh-Hant): 用審判工具箱的「供述切割」，把幾卷卷證裡的筆錄依陳述人分開，同一個人在不同卷裡的筆錄放進同一個 PDF。這篇說明放入幾卷、核對陳述人、修改與排除、四個分檔設定，以及輸出的檔案。
+- [幾卷一起找關鍵字：全文搜尋教學](https://sona-orbit.github.io/trial-toolbox/guide/full-text-search/) (in zh-Hant): 用審判工具箱的「全文搜尋」，把幾卷卷證放在一起找關鍵字，看每一處在哪一卷第幾頁，點一筆就顯示那一頁。這篇說明放入、建立搜尋資料、幾個詞一起找、看命中的頁面，以及搜尋資料存在哪裡、怎麼清除。
+- [把卷證轉成文字檔：PDF 轉 Markdown 教學](https://sona-orbit.github.io/trial-toolbox/guide/pdf-to-markdown/) (in zh-Hant): 用審判工具箱把卷證 PDF 轉成 Markdown 文字檔。這篇照順序說明放入卷證、對照原頁面預覽、四個轉換設定、輸出的檔案長什麼樣子，以及掃描頁要注意的地方。
+- [照章節標題把一份 PDF 切開：章節切割教學](https://sona-orbit.github.io/trial-toolbox/guide/chapter-split/) (in zh-Hant): 用審判工具箱的「章節切割」，照 PDF 的書籤或「壹、貳」「第一章」這類章節標題，把一份 PDF 切成每章一份 Markdown 文字檔，另附目錄索引。這篇說明切到第幾層、核對章節、不要某一段，以及輸出的格式。
+- [讓掃描的卷證可以搜尋、複製：可搜尋 PDF 教學](https://sona-orbit.github.io/trial-toolbox/guide/searchable-pdf/) (in zh-Hant): 用審判工具箱的「可搜尋 PDF」，把掃描頁辨識出的文字用看不見的文字層寫回 PDF。頁面看起來不變，但在 PDF 閱讀程式裡可以搜尋、反白、複製。這篇也說明辨識要多久、辨識錯時會怎樣。
+- [到司法院網站找判決並批次下載：判決下載教學](https://sona-orbit.github.io/trial-toolbox/guide/judgment-download/) (in zh-Hant): 用審判工具箱的「判決下載」，依法院、裁判日期、關鍵字搜尋司法院公開的判決，先看全文、勾選要的，再一次下載成 PDF、Markdown，或每幾份合併成一個 PDF。這篇也說明搜尋不到時可能的原因。
+- [把證物編號、合成一冊並加目錄：證物冊教學](https://sona-orbit.github.io/trial-toolbox/guide/exhibit-book/) (in zh-Hant): 用審判工具箱的「證物冊」，把幾份證物 PDF 排好順序，蓋上「原證 1」「被證 1」這類編號，合成一冊，最前面加證物目錄、全冊連續頁碼。這篇說明排順序、編號設定、目錄與每件各一份的輸出。
+- [把卷證裡的個資換成代號：去識別化教學](https://sona-orbit.github.io/trial-toolbox/guide/deidentify/) (in zh-Hant): 用審判工具箱找出卷證裡的姓名、身分證字號、電話、地址等個資，逐項確認後，輸出換成「姓名A」這類代號的文字檔；之後再用「還原」把含代號的文字換回原文。這篇也說明它會漏掉哪些個資。
+- [替 PDF 每一頁加頁碼、流水號或浮水印：頁碼與浮水印教學](https://sona-orbit.github.io/trial-toolbox/guide/page-numbers-watermark/) (in zh-Hant): 用審判工具箱的「頁碼與浮水印」，在 PDF 的每一頁加上「第 N 頁」或「ABC000001」這類流水號，也可以加上「僅供閱卷使用」這類浮水印。這篇說明各個選項、預覽，以及加上去之後要注意的地方。
+- [替 PDF 加上或拿掉開啟密碼：密碼教學](https://sona-orbit.github.io/trial-toolbox/guide/password/) (in zh-Hant): 用審判工具箱打開有開啟密碼的 PDF、替 PDF 加上開啟密碼（AES-256），或另存一份沒有密碼與限制的版本。這篇說明放入時怎麼輸入密碼、兩種用途的設定，以及忘記密碼時沒有辦法救回。
+- [合併、拆分、刪頁：頁面整理教學](https://sona-orbit.github.io/trial-toolbox/guide/page-tools/) (in zh-Hant): 用審判工具箱的「頁面整理」看縮圖合併幾份 PDF、拆開、重排、旋轉、刪頁，並找出疑似空白的頁。這篇說明每個按鈕的用法、四種輸出方式，以及找空白頁要人確認的原因。
+- [圖片轉 PDF、PDF 轉圖片：圖片與掃描教學](https://sona-orbit.github.io/trial-toolbox/guide/images-and-scan/) (in zh-Hant): 用審判工具箱把幾張圖片合成一份 PDF、把 PDF 每一頁存成圖片，或把大小不一的頁面縮放成 A4；iPhone・iPad 還可以用相機掃描紙本。這篇說明三種做法的設定與輸出。
+- [請 AI 工具整理輸出的卷證：交給 AI 教學（Mac）](https://sona-orbit.github.io/trial-toolbox/guide/hand-to-ai/) (in zh-Hant): 審判工具箱 Mac 版的「交給 AI」，會產生一段指示放進剪貼簿，讓你貼到自己用的 AI 工具，請它整理輸出的檔案。這篇說明怎麼選範圍與任務、個資提醒的意思，以及「去識別化 → 交給 AI → 還原」的做法。
+- [在手機與平板上整理卷證：iPhone・iPad 使用教學](https://sona-orbit.github.io/trial-toolbox/guide/iphone-ipad/) (in zh-Hant): 審判工具箱 iPhone・iPad 版的用法：首頁與相機掃描、從「檔案」App 放入 PDF、清單與整頁預覽、輸出的檔案在哪裡、iPad 的版面，以及廣告與「去除廣告」。
+
+## Shoo! Stickers guides
+
+- [Hide Windows and Desktop Files Before Sharing Your Mac Screen](https://sona-orbit.github.io/shoo/blog/hide-windows-before-screen-sharing-mac/): Sharing your Mac screen in a meeting? Here are 4 built-in macOS ways to hide chats, carts and a messy desktop, plus a one-click hide and restore. Also in 6 other languages.
+
+## Boyfriend Cam guides
+
+- [How to Compose Landscape and Food Photos on iPhone: 18 Guide Lines](https://sona-orbit.github.io/boyfriend-cam/blog/landscape-food-photo-composition-guides/): Landscape composition, food photos and flat lays on iPhone: 18 guide lines, from Level to Top-down table, with when to use each and what to line up. Also in 9 other languages.
+- [Couple Photo Poses That Don't Feel Awkward: 30 Things to Say to Her](https://sona-orbit.github.io/boyfriend-cam/blog/couple-photo-poses-not-awkward/): Taking photos of your girlfriend feels awkward when she doesn't know what to do. Try these simple things to say about where to look, how to move, and what to do with her hands. Also in 9 other languages.
+- [How to Make Legs Look Longer in Full-Body iPhone Photos](https://sona-orbit.github.io/boyfriend-cam/blog/full-body-photo-longer-legs/): Her legs look short in full-body photos? Try 5 phone camera tips: frame her feet near the bottom, lower your phone, avoid cutting at joints, adjust her pose, and crop. Also in 9 other languages.
+- [Taking Photos of Your Girlfriend: 5 Common Framing Problems and How to Fix Each](https://sona-orbit.github.io/boyfriend-cam/blog/girlfriend-photo-composition-tips/): Taking photos of your girlfriend? Here are 5 common framing mistakes, from tilted angles to awkward crops, and quick fixes before tapping the shutter. Also in 9 other languages.
+
+## Guomu guides
+
+- [How to Open a Markdown (.md) File on iPhone With Formatting](https://sona-orbit.github.io/guomu/blog/open-markdown-file-on-iphone/): A .md file on iPhone often shows only # and *. See why, how three ways to open it differ, and how Guomu shows headings, tables and lists, with a contents list and search. Also in 6 other languages.
+- [How to Write AI Revision Notes That Get the Right Fixes: 5 Tips](https://sona-orbit.github.io/guomu/blog/how-to-write-revision-notes-for-ai/): Need an AI to fix a report or document? These 5 tips show you how to write clear revision notes so it changes what you asked for. Also in 6 other languages.
+- [How to Run AI-Made HTML Mini Apps Offline on Your iPhone](https://sona-orbit.github.io/guomu/blog/run-ai-html-mini-apps-on-iphone/): Claude or Gemini can make an HTML timer, expense tracker, or checklist. Learn how to open it in Guomu, keep its data, and send fixes back to the AI. Also in 6 other languages.
+- [Review Claude and Gemini Files on iPhone, Then Ask for Fixes](https://sona-orbit.github.io/guomu/blog/review-ai-agent-files-on-iphone/): Review AI agent files on iPhone in 5 steps: export a file, read it full screen, note fixes as you go, send them back at once, then check version 2. Also in 6 other languages.
+
+## Lion on the Line guides
+
+- [Kids Stalling at Bedtime? A Set Routine and 6 Tips That Help](https://sona-orbit.github.io/lion-call/blog/kids-bedtime-stalling/): Water, one more game, one more story? Using AAP advice: sleep needs by age, a brush-book-bed routine, screens off an hour early, and how to handle stalling. Also in 6 other languages.
+- [Kids Won't Pick Up Toys or Brush Teeth? 5 Ways to Help](https://sona-orbit.github.io/lion-call/blog/kids-wont-tidy-up-or-brush-teeth/): Asked your child to pick up toys ten times? Try 5 ways to make everyday tasks easier, from asking for help to cheering each step. Also in 6 other languages.
+
+## Fudebo guides
+
+- [How Many Hiragana Are There? 46 Basic Kana and 104 Total](https://sona-orbit.github.io/fudebo/blog/how-many-hiragana/): There are 46 basic hiragana, 71 with voiced kana, and 104 with contracted sounds. Learn why the kana chart has fewer than 50 and what to study first. Also in 6 other languages.
+- [Hiragana Stroke Order: All 46 Kana and 12 Tricky Ones](https://sona-orbit.github.io/fudebo/blog/hiragana-stroke-order/): A stroke count chart for all 46 hiragana, 3 basic rules, and step-by-step stroke order diagrams for 12 kana that are easy to get wrong. Also in 6 other languages.
+- [Hiragana Origins: The Kanji Behind All 46 Characters](https://sona-orbit.github.io/fudebo/blog/hiragana-origins-from-kanji/): All 46 hiragana came from cursive kanji. See the full origins chart and use it to tell look-alike characters such as ぬ and め apart. Also in 6 other languages.
+- [Can't Memorize Kana? Try Writing Them From Memory](https://sona-orbit.github.io/fudebo/blog/memorize-kana-by-writing-from-memory/): Keep looking at a kana chart but still can't write the characters? Try 5 research-backed ways to practice, plus a 10-minute daily routine with pen and paper. Also in 6 other languages.
+
+## Chengshi guides
+
+- [How to Pick a Good Time to Move or Sign a Contract with Qimen Dunjia](https://sona-orbit.github.io/chengshi/en/blog/pick-a-time-for-moving-or-signing/): Start with the days you’re available, then compare each two-hour period with Qimen Dunjia. Here’s how to use Chengshi’s “Pick a Time” feature. Also in 9 other languages.
+- [How to Read a Qimen Dunjia Chart: Palaces, Doors, and Signs](https://sona-orbit.github.io/chengshi/en/blog/qimen-dunjia-chart-basics/): Learn to read an hour-based Qimen Dunjia chart, from the Nine Palaces and Eight Doors to the Chief, Void, Horse Star, and your birth-year stem. Also in 9 other languages.
+- [The 12 Chinese Hours of the Day: Times, Animals and How to Read Them](https://sona-orbit.github.io/chengshi/en/blog/twelve-chinese-hours-chart/): A chart of the twelve Chinese two-hour periods (shichen): Zi runs 23:00 to 01:00 and each period starts on an odd hour. Plus the 23:00 day change and true solar time. Also in 9 other languages.
+
+## 超好約 guides
+
+- [診所的 LINE 約診機器人，什麼時候不該回話](https://sona-orbit.github.io/chaohaoyue/blog/when-a-clinic-line-bot-should-not-reply/) (in zh-Hant): 患者說「謝謝」它也回、亂講話它也接，是約診機器人常見的問題。這篇寫超好約怎麼處理：先判斷是不是需求、有把握才動作、不該由它回的交給櫃檯。
+- [診所用 LINE 官方帳號接受線上預約：患者怎麼約、櫃檯怎麼確認、哪些要先設定](https://sona-orbit.github.io/chaohaoyue/blog/clinic-line-official-account-online-booking/) (in zh-Hant): 想讓患者在診所的 LINE 官方帳號上約診、改期、查約診？這篇用超好約說明一筆約從患者打字到櫃檯確認的過程、哪些項目要診所先確認、開始前要設定什麼，以及目前做不到的地方。
+
+## Work diary
+
+Notes from running the studio: building apps alone, App Review, AI agents and tools.
+
+- [Twenty days to the developer fee](https://sona-orbit.github.io/blog/twenty-days-to-the-developer-fee/): My first App Store sale came on November 7. On November 27 the running total passed the US$99 Apple Developer Program fee. Here are the numbers, where they came from, and what surprised me.
+- [A small lamp for the back of the cupboard](https://sona-orbit.github.io/blog/the-lamp-in-the-cupboard/): Why I made Stashlight (深藏), an iPhone app that remembers what's in my fridge, closets and shelves, and what it took to get through App Review under a new name.
+- [談事之前先看時間：我為什麼做「乘時」](https://sona-orbit.github.io/blog/why-i-made-chengshi/) (in zh-Hant): 我把電腦裡挑時辰的奇門遁甲程式做成 iPhone App「乘時」：每晚告訴你明天的能量和順的時辰，每一分怎麼來都攤開，也能用自己的紀錄對帳。
+- [Picking a time, on my phone](https://sona-orbit.github.io/blog/picking-a-time-on-my-phone/): Why I turned my own Qimen Dunjia timing script into Chengshi, an iPhone app that shows tomorrow's energy, the good hours, and every point behind them.
+- [Agent 越用越笨？記憶和技能要會留，也要會砍](https://sona-orbit.github.io/blog/agent-memory-keep-and-prune/) (in zh-Hant): 讓 AI agent 自己寫記憶、包技能，用久了反而變僵變脆：經驗污染、局部過擬合、能力退化。哪些經驗值得留、什麼時候該停下來檢查、三個讓記憶保持健康的做法，文末附一段請 agent 自我盤點的提示詞。
+- [Why agents get worse the more they remember](https://sona-orbit.github.io/blog/why-agents-get-worse-with-memory/): Agents that write their own memory and skills tend to get rigid over time: polluted lessons, local overfitting, capability decay. What's worth keeping, when to stop and check, three ways to keep memory healthy, and a prompt to have your agent audit itself.
+- [I only remember what I write](https://sona-orbit.github.io/blog/i-only-remember-what-i-write/): Why I built Fudebo, an iPhone app that only trains one thing: writing Japanese kana from memory, one checked stroke at a time.
+- [技能不放全域：用資料夾組織 AI agent 的技能](https://sona-orbit.github.io/blog/skills-in-folders-not-global/) (in zh-Hant): 同時用 Claude Code、Codex、Antigravity、DeepSeek 等多種 AI agent 時，技能和規則怎麼放：全域只放指標、用專案資料夾區分工作類型、通用技能集中按需讀取、做完寫紀錄。
+- [Keep your agent skills in folders, not global](https://sona-orbit.github.io/blog/keep-agent-skills-in-folders/): How to organize skills and rules when you use several AI agents (Claude Code, Codex, Antigravity, DeepSeek): pointers in global, one folder per kind of work, a shared skill library read on demand, and a log after every task.
+- [Nine apps were waiting for App Review. Here is what happened.](https://sona-orbit.github.io/blog/after-app-review/): A work diary from a one-person app studio: live apps went from 5 to 9, one Mac version was rejected, Google indexed 134 of 499 pages, and I built a twelfth app that only I use.
+- [A day of looking after 11 apps, alone](https://sona-orbit.github.io/blog/a-day-of-looking-after-11-apps/): A work diary from a one-person app studio: a day with no new features, 10 projects backed up, 9 versions waiting for App Review and 37 keyword sets rewritten.
+
+## Optional
+
+- [All apps](https://sona-orbit.github.io/apps/): the app list in English and Traditional Chinese
+- [All pages](https://sona-orbit.github.io/pages/): every page on the site, in every language
+- [New pages feed](https://sona-orbit.github.io/feed.xml): Atom feed of new and updated pages
+- [Sitemap](https://sona-orbit.github.io/sitemap.xml)

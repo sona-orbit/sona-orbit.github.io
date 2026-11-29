@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f4f3ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1f1e1c" media="(prefers-color-scheme: dark)">
+<title>Search articles · 搜尋文章 — Sona Orbit</title>
+<meta name="description" content="Search every guide and article on Sona Orbit's app sites, in each language. 搜尋 Sona Orbit 各 App 官網的教學與文章。">
+<link rel="canonical" href="https://sona-orbit.github.io/search/">
+<style>
+:root{--bg:#f4f3ef;--card:#fff;--ink:#141414;--muted:#5d5b57;--line:rgba(0,0,0,.12);--mark:#ffe58a;--accent:#2f5d8a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1f1e1c;--card:#2a2926;--ink:#ecebe7;--muted:#a9a6a0;--line:rgba(255,255,255,.14);--mark:#6b5a12;--accent:#9cc3ea}}
+:root[data-theme="dark"]{--bg:#1f1e1c;--card:#2a2926;--ink:#ecebe7;--muted:#a9a6a0;--line:rgba(255,255,255,.14);--mark:#6b5a12;--accent:#9cc3ea}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,-apple-system,"PingFang TC","Noto Sans TC","Hiragino Sans",sans-serif;-webkit-text-size-adjust:100%}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 48px}
+header{padding:20px 0 4px;display:flex;gap:14px;flex-wrap:wrap;align-items:baseline;font-size:.9375rem}
+header .brand{font-weight:700;text-decoration:none;font-size:1.0625rem}
+header .links{margin-left:auto;color:var(--muted)}
+h1{font-size:1.75rem;line-height:1.2;margin:16px 0 4px}
+.lead{margin:0 0 16px;color:var(--muted);font-size:.9375rem}
+form{position:sticky;top:0;background:var(--bg);padding:8px 0 10px;z-index:2}
+.box{display:flex;gap:8px}
+input[type=search]{flex:1;min-width:0;font:inherit;font-size:1.0625rem;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+input[type=search]:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+select{font:inherit;font-size:.9375rem;padding:0 10px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);max-width:42%}
+.status{margin:6px 2px 0;font-size:.875rem;color:var(--muted);min-height:1.4em}
+ol{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:10px}
+li a{display:block;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px;text-decoration:none}
+li a:hover{border-color:var(--ink)}
+li a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.src{font-size:.8125rem;color:var(--muted)}
+.t{display:block;font-weight:650;font-size:1.0625rem;line-height:1.35;margin:2px 0 4px;color:var(--accent)}
+.snip{font-size:.9375rem;color:var(--ink);overflow-wrap:anywhere}
+mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
+.empty{padding:24px 4px;color:var(--muted)}
+.empty button{font:inherit;color:var(--accent);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="/?cards=1">Sona Orbit</a><span class="links"><a href="/apps/">Apps · App 列表</a> · <a href="/blog/">Work diary · 工作日記</a></span></header>
+<main>
+<h1>Search articles · <span lang="zh-Hant">搜尋文章</span></h1>
+<p class="lead">272 guides and articles across every app site. <span lang="zh-Hant">各 App 官網的教學與文章，共 272 篇。</span></p>
+<form role="search" id="f">
+<div class="box">
+<label for="q" style="position:absolute;left:-9999px">Search · 搜尋</label>
+<input type="search" id="q" name="q" autocomplete="off" enterkeyhint="search" placeholder="Search · 搜尋">
+<label for="lang" style="position:absolute;left:-9999px">Language · 語言</label>
+<select id="lang" name="lang"></select>
+</div>
+<p class="status" id="st" aria-live="polite"></p>
+</form>
+<ol id="res"></ol>
+</main>
+</div>
+<script>
+(()=>{
+const LANGS=[{"id": "zh-Hant", "label": "繁體中文", "n": 60}, {"id": "zh-Hans", "label": "简体中文", "n": 36}, {"id": "en", "label": "English", "n": 44}, {"id": "ja", "label": "日本語", "n": 18}, {"id": "ko", "label": "한국어", "n": 7}, {"id": "es", "label": "Español", "n": 25}, {"id": "fr", "label": "Français", "n": 25}, {"id": "de", "label": "Deutsch", "n": 25}, {"id": "pt-BR", "label": "Português", "n": 25}, {"id": "vi", "label": "Tiếng Việt", "n": 3}, {"id": "th", "label": "ไทย", "n": 4}], cache={}, $=id=>document.getElementById(id);
+const q=$('q'), sel=$('lang'), res=$('res'), st=$('st');
+const ui={zh:/^zh/i.test(navigator.language||'')};
+const T=ui.zh?{load:'載入中…',none:'找不到符合的文章。',all:'改搜全部語言',n:(n,l)=>`${l}：${n} 篇`,hit:n=>`找到 ${n} 篇`,allLang:'全部語言'}
+             :{load:'Loading…',none:'No articles match.',all:'Search every language',n:(n,l)=>`${l}: ${n} articles`,hit:n=>`${n} found`,allLang:'All languages'};
+sel.innerHTML=LANGS.map(l=>`<option value="${l.id}">${l.label} (${l.n})</option>`).join('')+`<option value="*">${T.allLang}</option>`;
+const p=new URLSearchParams(location.search);
+const want=(p.get('lang')||navigator.language||'en'), wl=want.toLowerCase();
+const pick=want==='*'?'*':(LANGS.find(l=>l.id.toLowerCase()===wl)||LANGS.find(l=>wl.startsWith('zh')&&l.id===(/hans|cn|sg/.test(wl)?'zh-Hans':'zh-Hant'))||LANGS.find(l=>l.id.split('-')[0]===wl.split('-')[0])||LANGS.find(l=>l.id==='en')||LANGS[0]);
+sel.value=pick==='*'?'*':pick.id; q.value=p.get('q')||'';
+let F={};
+const norm=s=>{let o='';for(const c of (s||'')){let x=c.toLowerCase();if(x.length!==c.length)x=c;const k=x.normalize('NFKC');if(k.length===x.length)x=k;o+=F[x]||x}return o};
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let folded=null;
+function loadFold(){return folded||(folded=fetch('/search/fold.json').then(r=>r.json()).then(s=>{const a=[...s];for(let i=0;i<a.length;i+=2)F[a[i]]=a[i+1]}).catch(()=>{}))}
+async function load(id){
+  await loadFold();
+  if(cache[id])return cache[id];
+  const r=await fetch(`/search/${id}.json`); const docs=await r.json();
+  docs.forEach(d=>{d._t=norm(d.t);d._d=norm(d.d);d._x=norm(d.x);d._s=norm(d.s)}); return cache[id]=docs;
+}
+const cjk=/[぀-ヿ㐀-鿿가-힯฀-๿]/;
+function terms(s){
+  const out=[]; for(const w of norm(s).split(/[\s,，、。．.!?！？"「」]+/)){ if(!w)continue; out.push(w); }
+  return out;
+}
+function count(h,w){let n=0,i=h.indexOf(w);while(i>-1&&n<20){n++;i=h.indexOf(w,i+w.length)}return n}
+function score(d,ws){
+  let s=0;
+  for(const w of ws){
+    const t=count(d._t,w),de=count(d._d,w),x=count(d._x,w),si=count(d._s,w);
+    if(!(t||de||x||si))return 0;
+    s+=t*12+de*5+si*4+Math.min(x,10);
+  }
+  return s;
+}
+// 漢字長詞查不到時，拆成兩字一組再找（假名、韓文不拆，拆了會亂配）（例：「搬家吉時」→ 搬家、家吉、吉時）
+function loose(ws){const o=[];for(const w of ws){if(/^[\u3400-\u9fff]{3,}$/.test(w)){for(let i=0;i<w.length-1;i++)o.push(w.slice(i,i+2))}else o.push(w)}return o}
+function snippet(d,ws){
+  const src=[...(d.x||d.d)].join(''), low=norm(src); let at=-1, len=0;
+  for(const w of ws){const i=low.indexOf(w);if(i>-1&&(at<0||i<at)){at=i;len=w.length}}
+  if(at<0)return esc(d.d||src.slice(0,140));
+  const a=Math.max(0,at-50), b=Math.min(src.length,at+len+90);
+  return (a?'…':'')+mark(src.slice(a,b),ws)+(b<src.length?'…':'');
+}
+// 在轉換後的字串找位置，標回原文（norm 逐字轉換、長度不變，位置對得上）
+function mark(s,ws){
+  const low=norm(s), on=new Array(s.length).fill(false);
+  for(const w of ws){if(!w)continue;let i=low.indexOf(w);while(i>-1){for(let j=i;j<i+w.length;j++)on[j]=true;i=low.indexOf(w,i+w.length)}}
+  let o='',open=false;
+  for(let i=0;i<s.length;i++){if(on[i]&&!open){o+='<mark>';open=true}if(!on[i]&&open){o+='</mark>';open=false}o+=esc(s[i])}
+  return o+(open?'</mark>':'');
+}
+let seq=0;
+async function run(push){
+  const my=++seq, id=sel.value, raw=q.value.trim();
+  const u=new URL(location); raw?u.searchParams.set('q',raw):u.searchParams.delete('q'); u.searchParams.set('lang',id);
+  history[push?'pushState':'replaceState'](null,'',u);
+  st.textContent=T.load;
+  const ids=id==='*'?LANGS.map(l=>l.id):[id];
+  const docs=(await Promise.all(ids.map(load))).flat(); if(my!==seq)return;
+  const label=id==='*'?T.allLang:LANGS.find(l=>l.id===id).label;
+  if(!raw){st.textContent=T.n(docs.length,label);render(docs.slice(0,30),[]);return}
+  let ws=terms(raw), hits=docs.map(d=>[score(d,ws),d]).filter(x=>x[0]);
+  if(!hits.length){const lw=loose(ws); if(lw.join()!==ws.join()){hits=docs.map(d=>{let s=0;for(const w of lw){const t=count(d._t,w)*12+count(d._d,w)*5+Math.min(count(d._x,w),10);s+=t}return[s,d]}).filter(x=>x[0]>=lw.length*2);ws=lw}}
+  hits.sort((a,b)=>b[0]-a[0]||(b[1].dt>a[1].dt?1:-1));
+  st.textContent=hits.length?T.hit(hits.length):'';
+  if(!hits.length){res.innerHTML=`<li class="empty">${T.none}${id!=='*'?` <button type="button" id="all">${T.all}</button>`:''}</li>`;
+    const b=$('all'); if(b)b.onclick=()=>{sel.value='*';run(true)}; return}
+  render(hits.slice(0,50).map(x=>x[1]),ws);
+}
+function render(list,ws){
+  res.innerHTML=list.map(d=>`<li><a href="${esc(d.u)}" lang="${esc(d.l||'')}"><span class="src">${esc(d.s)}${d.dt?' · '+d.dt:''}</span><span class="t">${ws.length?mark(d.t,ws):esc(d.t)}</span><span class="snip">${ws.length?snippet(d,ws):esc(d.d)}</span></a></li>`).join('');
+}
+let timer; q.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(()=>run(false),180)});
+sel.addEventListener('change',()=>run(true));
+$('f').addEventListener('submit',e=>{e.preventDefault();q.blur();run(true)});
+addEventListener('popstate',()=>{const p=new URLSearchParams(location.search);q.value=p.get('q')||'';if(p.get('lang'))sel.value=p.get('lang');run(false)});
+run(false); if(!q.value&&matchMedia('(hover:hover)').matches)q.focus();
+})();
+</script>
+</body>
+</html>
