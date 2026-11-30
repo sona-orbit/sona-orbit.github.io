@@ -51,6 +51,7 @@ This file lists every app with a one-line description, then the guides and artic
 
 ## Stashlight guides
 
+- [Best Home Inventory App for iPhone: 4 Apps Compared](https://sona-orbit.github.io/deepstash/blog/home-inventory-app-iphone-comparison/): Compare Stashlight, Sorter, Under My Roof, Sortly, and spreadsheets for adding items, expiration alerts, sharing, syncing, and price. Also in 6 other languages.
 - [How to Track Moving Boxes and Seasonal Storage on iPhone](https://sona-orbit.github.io/deepstash/blog/moving-boxes-seasonal-storage-iphone/): Compare QR labels, lists, and photos for tracking moving boxes. See how I use Stashlight to find stored things, and where the app falls short. Also in 6 other languages.
 - [iPhone Home Inventory and Fridge Expiration Tracker](https://sona-orbit.github.io/deepstash/blog/home-inventory-fridge-expiry-tracker-iphone/): Meet Stashlight, an iPhone app I made to track what you have, where it is, how much is left, and when it expires. No account needed. Also in 6 other languages.
 

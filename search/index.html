@@ -47,7 +47,7 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
 <header><a class="brand" href="/?cards=1">Sona Orbit</a><span class="links"><a href="/apps/">Apps · App 列表</a> · <a href="/blog/">Work diary · 工作日記</a></span></header>
 <main>
 <h1>Search articles · <span lang="zh-Hant">搜尋文章</span></h1>
-<p class="lead">272 guides and articles across every app site. <span lang="zh-Hant">各 App 官網的教學與文章，共 272 篇。</span></p>
+<p class="lead">279 guides and articles across every app site. <span lang="zh-Hant">各 App 官網的教學與文章，共 279 篇。</span></p>
 <form role="search" id="f">
 <div class="box">
 <label for="q" style="position:absolute;left:-9999px">Search · 搜尋</label>
@@ -62,7 +62,7 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
 </div>
 <script>
 (()=>{
-const LANGS=[{"id": "zh-Hant", "label": "繁體中文", "n": 60}, {"id": "zh-Hans", "label": "简体中文", "n": 36}, {"id": "en", "label": "English", "n": 44}, {"id": "ja", "label": "日本語", "n": 18}, {"id": "ko", "label": "한국어", "n": 7}, {"id": "es", "label": "Español", "n": 25}, {"id": "fr", "label": "Français", "n": 25}, {"id": "de", "label": "Deutsch", "n": 25}, {"id": "pt-BR", "label": "Português", "n": 25}, {"id": "vi", "label": "Tiếng Việt", "n": 3}, {"id": "th", "label": "ไทย", "n": 4}], cache={}, $=id=>document.getElementById(id);
+const LANGS=[{"id": "zh-Hant", "label": "繁體中文", "n": 61}, {"id": "zh-Hans", "label": "简体中文", "n": 37}, {"id": "en", "label": "English", "n": 45}, {"id": "ja", "label": "日本語", "n": 18}, {"id": "ko", "label": "한국어", "n": 7}, {"id": "es", "label": "Español", "n": 26}, {"id": "fr", "label": "Français", "n": 26}, {"id": "de", "label": "Deutsch", "n": 26}, {"id": "pt-BR", "label": "Português", "n": 26}, {"id": "vi", "label": "Tiếng Việt", "n": 3}, {"id": "th", "label": "ไทย", "n": 4}], cache={}, $=id=>document.getElementById(id);
 const q=$('q'), sel=$('lang'), res=$('res'), st=$('st');
 const ui={zh:/^zh/i.test(navigator.language||'')};
 const T=ui.zh?{load:'載入中…',none:'找不到符合的文章。',all:'改搜全部語言',n:(n,l)=>`${l}：${n} 篇`,hit:n=>`找到 ${n} 篇`,allLang:'全部語言'}
