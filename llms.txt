@@ -115,6 +115,10 @@ This file lists every app with a one-line description, then the guides and artic
 - [How to Read a Qimen Dunjia Chart: Palaces, Doors, and Signs](https://sona-orbit.github.io/chengshi/en/blog/qimen-dunjia-chart-basics/): Learn to read an hour-based Qimen Dunjia chart, from the Nine Palaces and Eight Doors to the Chief, Void, Horse Star, and your birth-year stem. Also in 9 other languages.
 - [The 12 Chinese Hours of the Day: Times, Animals and How to Read Them](https://sona-orbit.github.io/chengshi/en/blog/twelve-chinese-hours-chart/): A chart of the twelve Chinese two-hour periods (shichen): Zi runs 23:00 to 01:00 and each period starts on an odd hour. Plus the 23:00 day change and true solar time. Also in 9 other languages.
 
+## Ripstub guides
+
+- [iPhone Habit Tracker Widget for Home Screen and Lock Screen](https://sona-orbit.github.io/ripstub/blog/habit-widget-iphone-home-screen/): Track habits from an iPhone Home Screen widget without opening the app. See what the Lock Screen and Live Activities can do, plus how to add them. Also in 9 other languages.
+
 ## 超好約 guides
 
 - [診所的 LINE 約診機器人，什麼時候不該回話](https://sona-orbit.github.io/chaohaoyue/blog/when-a-clinic-line-bot-should-not-reply/) (in zh-Hant): 患者說「謝謝」它也回、亂講話它也接，是約診機器人常見的問題。這篇寫超好約怎麼處理：先判斷是不是需求、有把握才動作、不該由它回的交給櫃檯。
