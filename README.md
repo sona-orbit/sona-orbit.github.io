@@ -21,6 +21,7 @@ Sona Orbit is an independent studio of one person (and one dog) making small app
 - [Fudo (不動修行)](https://sona-orbit.github.io/fudo/) — iPhone. A daily steadiness practice, a few minutes at a time.
 - [Pandays (盼日)](https://sona-orbit.github.io/pandays/) — iPhone and iPad. Countdown and anniversary widgets with your own character.
 - [Momo Dog (摸摸狗)](https://sona-orbit.github.io/momo-dog/) — iPhone. Stroke a sleeping dog with your finger; the fur bends, springs back, and the dog falls fast asleep.
+- [Hourblok (時塊)](https://sona-orbit.github.io/hourblok/) — iPhone. Geometric clocks for StandBy, and blocks you make yourself.
 - [Ear for Omi](https://sona-orbit.github.io/ear-for-omi/) — iPhone. A third-party iPhone app for the Omi pendant.
 
 ## From the work diary
