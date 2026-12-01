@@ -116,6 +116,8 @@ a{color:inherit;text-decoration:none}img{display:block;max-width:100%}h1,h2,p{ma
 .sp h2{font-size:1.375rem}.idx .row .nm{font-size:1.25rem;font-weight:400}.idx .row{grid-template-columns:2.5rem 15rem minmax(0,1fr) 7rem 17rem}.plane{column-gap:48px;row-gap:56px}.it:nth-child(n){margin-top:0}.it:nth-child(n) .st{padding:0}
 }
 @media (min-width:761px) and (max-width:1000px){.idx .row{grid-template-columns:2.5rem 10rem minmax(0,1fr) 8rem}}
+/* 481–760：分類大圖用橫式原圖，不裁角色；手機直式圖以底部為準，矮螢幕只裁上方空白 */
+@media (max-width:760px){.chap img,.fold .leaf img{object-position:50% 100%}}@media (min-width:481px) and (max-width:760px){.chap img{height:auto;min-height:0;aspect-ratio:1920/1351}.chap h2{top:32px;font-size:2.25rem}.chap span{top:calc(32px + 2.25rem + .75rem)}.fold .leaf img{object-position:100% 60%}}
 @supports (animation-timeline:view()){@media (min-width:761px){.fold .leaf{animation-name:unfoldw}}}
 @keyframes unfoldw{from{clip-path:inset(8svh 0 8svh calc(100% - 50svh))}to{clip-path:inset(0)}}
 </style>
