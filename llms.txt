@@ -85,6 +85,7 @@ This file lists every app with a one-line description, then the guides and artic
 
 ## Boyfriend Cam guides
 
+- [iPhone Photo Composition Apps: Built-In Grid, Level, or a Guidance App?](https://sona-orbit.github.io/boyfriend-cam/blog/iphone-composition-app-vs-grid/): For straight landscapes, the iPhone's Grid and Level are enough. If people shots go wrong, try a composition app. Comparison table, setup steps, 6 questions. Also in 9 other languages.
 - [How to Compose Landscape and Food Photos on iPhone: 18 Guide Lines](https://sona-orbit.github.io/boyfriend-cam/blog/landscape-food-photo-composition-guides/): Landscape composition, food photos and flat lays on iPhone: 18 guide lines, from Level to Top-down table, with when to use each and what to line up. Also in 9 other languages.
 - [Couple Photo Poses That Don't Feel Awkward: 30 Things to Say to Her](https://sona-orbit.github.io/boyfriend-cam/blog/couple-photo-poses-not-awkward/): Taking photos of your girlfriend feels awkward when she doesn't know what to do. Try these simple things to say about where to look, how to move, and what to do with her hands. Also in 9 other languages.
 - [How to Make Legs Look Longer in Full-Body iPhone Photos](https://sona-orbit.github.io/boyfriend-cam/blog/full-body-photo-longer-legs/): Her legs look short in full-body photos? Try 5 phone camera tips: frame her feet near the bottom, lower your phone, avoid cutting at joints, adjust her pose, and crop. Also in 9 other languages.
