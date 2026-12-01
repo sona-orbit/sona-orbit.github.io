@@ -103,6 +103,21 @@ a{color:inherit;text-decoration:none}img{display:block;max-width:100%}h1,h2,p{ma
 .plane{column-gap:clamp(16px,4vw,72px);row-gap:clamp(40px,5vw,80px);padding-inline:var(--m);grid-template-columns:repeat(3,minmax(0,1fr))}.it .st{border:0;height:auto;padding:0;display:block}.it img{width:100%;max-height:none}.it:nth-child(3n+2){margin-top:clamp(56px,9vw,150px)}.it:nth-child(3n){margin-top:clamp(20px,3vw,56px)}.it:nth-child(3n+1) .st{padding:0 12%}.it:nth-child(4n+2) .st{padding:0 22% 0 0}
 @media (max-width:760px){.plane{grid-template-columns:repeat(2,minmax(0,1fr))}.it:nth-child(n){margin-top:0}.it:nth-child(2n){margin-top:56px}}
 @media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+/* 固定內容寬 1120px 置中（John 12-01「資源頁面目前這樣滿版 有點不好閱讀 可以固定一個寬嗎」）：底色可延伸，字和圖都收在同一欄；手機不變。 */
+@media (min-width:761px){
+:root{--m:max(40px,calc((100vw - 1120px)/2))}
+.open{height:clamp(540px,78svh,720px)}.open h1{font-size:clamp(3.6rem,2rem + 5vw,6.5rem);top:clamp(120px,17vh,170px)}.sun img{right:var(--m);width:min(40vw,480px);top:auto;bottom:-130px}
+.land{height:clamp(540px,78svh,700px)}.far{left:var(--m);right:var(--m);overflow:hidden}.far .d3{right:0;width:36%}.land h2,.langs h2{font-size:clamp(2.25rem,1.4rem + 2.4vw,3.5rem)}.langs h2{font-size:1.5rem}
+.page h1{font-size:clamp(2.75rem,1.6rem + 3.4vw,4.5rem);padding-top:40px;padding-bottom:40px}.note2{margin-top:-20px;padding-bottom:36px}
+.fold .leaf{left:var(--m);right:var(--m);top:7svh;bottom:7svh}.fold .leaf img{object-position:70% 60%}.fold h2,.fold .h2{font-size:clamp(2.75rem,1.6rem + 3.4vw,4.5rem);top:56px;left:48px}.fold h2{left:calc(var(--m) + 48px);top:calc(7svh + 56px)}.fold .c{left:calc(var(--m) + 48px);top:calc(7svh + 56px + clamp(2.75rem,1.6rem + 3.4vw,4.5rem) + 1rem)}
+.chaps{display:grid;gap:32px;padding:40px var(--m) 0}.chap img{height:auto;aspect-ratio:16/9;object-position:70% 62%}.chap h2{left:48px;top:48px;font-size:clamp(2.25rem,1.4rem + 2.4vw,3.5rem)}.chap span{left:48px;top:calc(48px + clamp(2.25rem,1.4rem + 2.4vw,3.5rem) + .75rem)}
+.gal{column-gap:32px;padding-top:40px}.sp{margin-top:88px}.s0{margin:88px 0 0}.s0:first-child{margin-top:0}.s0 .cap{padding-inline:0}.s0 img{height:auto}
+.s1{grid-column:1/6}.s2{grid-column:6/13;margin-right:0;margin-top:88px}.s2 .cap{padding-right:0}.s3{grid-column:1/5;margin-top:88px}.s4{grid-column:5/13;margin-left:0;margin-top:88px}.s4 .cap{padding-left:0}.s5{grid-column:4/10}
+.sp h2{font-size:1.375rem}.idx .row .nm{font-size:1.25rem;font-weight:400}.idx .row{grid-template-columns:2.5rem 15rem minmax(0,1fr) 7rem 17rem}.plane{column-gap:48px;row-gap:56px}.it:nth-child(n){margin-top:0}.it:nth-child(n) .st{padding:0}
+}
+@media (min-width:761px) and (max-width:1000px){.idx .row{grid-template-columns:2.5rem 10rem minmax(0,1fr) 8rem}}
+@supports (animation-timeline:view()){@media (min-width:761px){.fold .leaf{animation-name:unfoldw}}}
+@keyframes unfoldw{from{clip-path:inset(8svh 0 8svh calc(100% - 50svh))}to{clip-path:inset(0)}}
 </style>
 </head>
 <body class="page mode-list" data-mode="list"><header class="top"><a href="/">Sona Orbit</a><a class="sub" href="/resources/">Resources</a><nav class="r" aria-label="Resources"><a href="/resources/all/">All</a><a class="sub" href="/resources/zh-Hant/all/" lang="zh-Hant" hreflang="zh-Hant">中文</a></nav></header><main><h1>All<span class="num">86</span></h1><div class="low"><div class="bar"><nav aria-label="All"><a href="/resources/all/" aria-current=page>All<sup>86</sup></a><a href="/resources/coloring-pages/">Coloring pages<sup>26</sup></a><a href="/resources/wallpapers/">Wallpapers<sup>60</sup></a></nav><div class="v"><label for="find">Find<input id="find" type="search" autocomplete="off"></label><span class="m"><button type="button" data-m="list">List</button><button type="button" data-m="grid">Pictures</button></span></div></div>
