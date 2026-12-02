@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "updated": "2026-12-02",
+ "default": "parroting",
+ "rules": [
+  {
+   "from": [
+    "parroting"
+   ],
+   "show": "konjac"
+  }
+ ],
+ "apps": {
+  "parroting": {
+   "name": {
+    "zh-Hant": "學舌鳥 Parroting",
+    "zh-Hans": "学舌鸟 Parroting",
+    "default": "Parroting"
+   },
+   "tagline": {
+    "zh-Hant": "按住就能用說的打字，Mac 與 iPhone 都有",
+    "zh-Hans": "按住就能用说的打字，Mac 和 iPhone 都有",
+    "en": "Hold to type by speaking. On Mac and iPhone",
+    "ja": "長押しで声で入力。MacにもiPhoneにも対応",
+    "ko": "길게 누르면 말로 입력해요. Mac과 iPhone 모두 지원",
+    "es": "Mantén pulsado para escribir hablando, en Mac y iPhone",
+    "de": "Gedrückt halten, um per Sprache zu tippen – auf Mac und iPhone",
+    "fr": "Maintenez pour saisir à la voix, sur Mac et iPhone",
+    "pt-BR": "Pressione e segure para digitar falando, no Mac e no iPhone",
+    "vi": "Nhấn giữ để nhập bằng giọng nói, trên cả Mac và iPhone"
+   },
+   "url": {
+    "zh-Hant": "https://sonaorbit.app/parroting/",
+    "zh-Hans": "https://sonaorbit.app/parroting/zh-Hans/",
+    "ja": "https://sonaorbit.app/parroting/ja/",
+    "default": "https://sonaorbit.app/parroting/en/"
+   },
+   "app_store_id": "6828834904",
+   "icon": "https://sonaorbit.app/promo/icons/parroting.png?v=39745"
+  },
+  "konjac": {
+   "name": {
+    "zh-Hant": "翻譯蒟蒻",
+    "zh-Hans": "翻译蒟蒻",
+    "ja": "こんにゃく翻訳",
+    "default": "Konjac Translate"
+   },
+   "tagline": {
+    "zh-Hant": "面對面翻譯、翻譯鍵盤，沒網路也能用",
+    "zh-Hans": "面对面翻译、翻译键盘，没网络也能用",
+    "en": "Face-to-face translation and a translation keyboard, offline too",
+    "ja": "対面翻訳と翻訳キーボード。オフラインでも使えます"
+   },
+   "url": {
+    "zh-Hant": "https://sonaorbit.app/konjac/zh-Hant/",
+    "zh-Hans": "https://sonaorbit.app/konjac/zh-Hans/",
+    "ja": "https://sonaorbit.app/konjac/ja/",
+    "default": "https://sonaorbit.app/konjac/"
+   },
+   "app_store_id": "6827317482",
+   "icon": "https://sonaorbit.app/promo/icons/konjac.png?v=44074"
+  }
+ }
+}
