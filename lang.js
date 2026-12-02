@@ -77,6 +77,16 @@
     var tops = D.querySelectorAll("details.lang,details.langs,details.lang-menu,details.top-lang,nav.top-lang,div.langs,select.lang,#language,select.g");
     [].forEach.call(tops, function (el) { if (!foot.contains(el) && el.getBoundingClientRect().top + scrollY < 240) el.classList.add("so-hide-lang"); });
 
+    // Long language lists already in the footer collapse into ours (only blocks that hold nothing but language links).
+    var fl = [].filter.call(foot.querySelectorAll("a[href]"), function (a) { for (var k in alts) if (alts[k] === a.href) return true; return false; });
+    if (fl.length >= 3) {
+      var p = fl[0].parentElement;
+      while (p && p !== foot && !fl.every(function (a) { return p.contains(a); })) p = p.parentElement;
+      if (p && p !== foot) {
+        var all = p.querySelectorAll("a[href]").length;
+        if (all - fl.length <= 1) p.classList.add("so-hide-lang");
+      }
+    }
     // 4. Footer language list (collapsed): current language name, open to see all.
     var order = ["en", "zh-hant", "zh-hans", "ja", "ko", "es", "de", "fr", "pt-br", "it", "nl", "vi", "th", "id", "ms", "tr", "pl", "ru", "uk", "ar", "hi", "sv"];
     keys.sort(function (a, b) { return (order.indexOf(a) + 99) % 199 - (order.indexOf(b) + 99) % 199; });
