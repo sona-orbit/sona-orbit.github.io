@@ -4,8 +4,10 @@ https://sona-orbit.github.io/apps/
 https://sona-orbit.github.io/blog/
 https://sona-orbit.github.io/blog/a-character-for-every-day-you-wait/
 https://sona-orbit.github.io/blog/a-day-of-looking-after-11-apps/
+https://sona-orbit.github.io/blog/a-desk-clock-for-standby/
 https://sona-orbit.github.io/blog/after-app-review/
 https://sona-orbit.github.io/blog/agent-memory-keep-and-prune/
+https://sona-orbit.github.io/blog/every-stub-you-tear/
 https://sona-orbit.github.io/blog/i-only-remember-what-i-write/
 https://sona-orbit.github.io/blog/keep-agent-skills-in-folders/
 https://sona-orbit.github.io/blog/picking-a-time-on-my-phone/
