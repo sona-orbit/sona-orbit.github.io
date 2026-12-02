@@ -22,8 +22,8 @@ This file lists every app with a one-line description, then the guides and artic
 - [Pandays (盼日)](https://sona-orbit.github.io/pandays/): Countdown and anniversary widgets with your own character. Pick one of 34 styles, have ChatGPT or Gemini draw your pet or your partner as a sticker set with numbers, and use it on the Home Screen, Lock Screen and Apple Watch. Platforms: iPhone, iPad.
 - [Momo Dog (摸摸狗)](https://sona-orbit.github.io/momo-dog/): Stroke a sleeping dog with your finger; the fur bends, springs back, and the dog falls fast asleep. Platforms: iPhone. (in App Review)
 - [Linchi (臨池)](https://sona-orbit.github.io/linchi/): Write any Chinese character as brush calligraphy with your finger. Five brushes hold real ink that runs dry and bleeds, bad sheets go in the wastebasket, and good ones hang in your study. Replay the strokes or share a time-lapse. Platforms: iPhone. (in App Review)
-- [Ripstub (日日)](https://sona-orbit.github.io/ripstub/): Habit tracker where every habit is a ticket: do it, then tear off the stub and keep it. Platforms: iPhone. (in App Review)
-- [Hourblok (時塊)](https://sona-orbit.github.io/hourblok/): Geometric clock widgets for StandBy, with 12 faces and blocks you make yourself. Platforms: iPhone. (in App Review)
+- [Ripstub (日日)](https://sona-orbit.github.io/ripstub/): Habit tracker where every habit is a ticket: do it, then tear off the stub and keep it. Platforms: iPhone.
+- [Hourblok (時塊)](https://sona-orbit.github.io/hourblok/): Geometric clock widgets for StandBy, with 12 faces and blocks you make yourself. Platforms: iPhone.
 - [Ear for Omi](https://sona-orbit.github.io/ear-for-omi/): A third-party iPhone app for the Omi pendant. Recordings go to a server you run and come back as topics, to-dos and memories. You'll need an Omi pendant and your own server. Taiwan only · US$139, one-time. Platforms: iPhone.
 - [超好約｜診所的 LINE 約診](https://sona-orbit.github.io/chaohaoyue/)
 
