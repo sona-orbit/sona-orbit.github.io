@@ -2,7 +2,7 @@
 
 Sona Orbit is an independent studio of one person (and one dog) making small apps for iPhone, iPad and Mac. Design, code, the websites and the support inbox are all done by the same person, with care for where your data goes. This repository is the source of the Sona Orbit home page.
 
-[Website](https://sonaorbit.app/) · [All apps](https://sonaorbit.app/apps/) · [Work diary](https://sonaorbit.app/blog/) · Contact: sona.orbit.hi@gmail.com
+[Website](https://sonaorbit.app/) · [All apps](https://sonaorbit.app/apps/) · [Work diary](https://sonaorbit.app/blog/) · Contact: hello@sonaorbit.app
 
 ## Apps
 
