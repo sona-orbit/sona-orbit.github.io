@@ -139,6 +139,7 @@ This file lists every app with a one-line description, then the guides and artic
 Notes from running the studio: building apps alone, App Review, AI agents and tools.
 
 - [A character for every day you're waiting for](https://sona-orbit.github.io/blog/a-character-for-every-day-you-wait/): Why I made Pandays (盼日), a countdown and anniversary widget app for iPhone, iPad and Apple Watch where the days are drawn as your own character, and the one thing App Review sent back.
+- [Every stub you tear, and a line on the back](https://sona-orbit.github.io/blog/every-stub-you-tear/): Ripstub (日日) is a habit tracker for iPhone where every habit is a ticket. You tear off the stub when it's done, write a line on the back, and get a receipt each week to look back on.
 - [Twenty days to the developer fee](https://sona-orbit.github.io/blog/twenty-days-to-the-developer-fee/): My first App Store sale came on November 7. On November 27 the running total passed the US$99 Apple Developer Program fee. Here are the numbers, where they came from, and what surprised me.
 - [A small lamp for the back of the cupboard](https://sona-orbit.github.io/blog/the-lamp-in-the-cupboard/): Why I made Stashlight (深藏), an iPhone app that remembers what's in my fridge, closets and shelves, and what it took to get through App Review under a new name.
 - [談事之前先看時間：我為什麼做「乘時」](https://sona-orbit.github.io/blog/why-i-made-chengshi/) (in zh-Hant): 我把電腦裡挑時辰的奇門遁甲程式做成 iPhone App「乘時」：每晚告訴你明天的能量和順的時辰，每一分怎麼來都攤開，也能用自己的紀錄對帳。
