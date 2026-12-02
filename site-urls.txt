@@ -2,6 +2,7 @@ https://sona-orbit.github.io/
 https://sona-orbit.github.io/about/
 https://sona-orbit.github.io/apps/
 https://sona-orbit.github.io/blog/
+https://sona-orbit.github.io/blog/a-character-for-every-day-you-wait/
 https://sona-orbit.github.io/blog/a-day-of-looking-after-11-apps/
 https://sona-orbit.github.io/blog/after-app-review/
 https://sona-orbit.github.io/blog/agent-memory-keep-and-prune/
