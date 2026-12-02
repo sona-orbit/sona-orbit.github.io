@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sona-orbit.github.io/sitemap.xml
-Sitemap: https://sona-orbit.github.io/feed.xml
-Sitemap: https://sona-orbit.github.io/site-urls.txt
+Sitemap: https://sonaorbit.app/sitemap.xml
+Sitemap: https://sonaorbit.app/feed.xml
+Sitemap: https://sonaorbit.app/site-urls.txt

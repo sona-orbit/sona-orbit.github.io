@@ -20,7 +20,7 @@
     return o;
   };
   const PAPER = { a4: [210, 297], letter: [215.9, 279.4] };
-  const foot = (W, H) => `<text x="${W / 2}" y="${H - 6}" font-size="2.6" fill="#8a857b" text-anchor="middle" font-family="Helvetica,Arial,sans-serif">sona-orbit.github.io/tools${kind === 'sheet' ? ' · strokes: KanjiVG, CC BY-SA 3.0' : ''}</text>`;
+  const foot = (W, H) => `<text x="${W / 2}" y="${H - 6}" font-size="2.6" fill="#8a857b" text-anchor="middle" font-family="Helvetica,Arial,sans-serif">sonaorbit.app/tools${kind === 'sheet' ? ' · strokes: KanjiVG, CC BY-SA 3.0' : ''}</text>`;
   const show = (pages, paper) => {
     const [W, H] = PAPER[paper];
     $('#sheets').innerHTML = pages.map(p => `<svg class="sheet" viewBox="0 0 ${W} ${H}" xmlns="${NS}"><rect width="${W}" height="${H}" fill="#fff"/>${p}${foot(W, H)}</svg>`).join('');
