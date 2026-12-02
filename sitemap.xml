@@ -13,6 +13,11 @@
 <url><loc>https://board.sonaorbit.app/fr/privacy/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://board.sonaorbit.app/fr/refund/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://board.sonaorbit.app/fr/terms/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://board.sonaorbit.app/guide/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://board.sonaorbit.app/guide/classroom-noise-meter/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://board.sonaorbit.app/guide/classroom-timer/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://board.sonaorbit.app/guide/phone-poll-qr-code/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://board.sonaorbit.app/guide/random-name-picker-and-groups/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://board.sonaorbit.app/ja/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://board.sonaorbit.app/ja/privacy/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://board.sonaorbit.app/ja/refund/</loc><lastmod>2026-12-03</lastmod></url>
@@ -37,6 +42,11 @@
 <url><loc>https://board.sonaorbit.app/zh-Hans/refund/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://board.sonaorbit.app/zh-Hans/terms/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://board.sonaorbit.app/zh-Hant/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://board.sonaorbit.app/zh-Hant/guide/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://board.sonaorbit.app/zh-Hant/guide/classroom-noise-meter/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://board.sonaorbit.app/zh-Hant/guide/classroom-timer/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://board.sonaorbit.app/zh-Hant/guide/phone-poll-qr-code/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://board.sonaorbit.app/zh-Hant/guide/random-name-picker-and-groups/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://board.sonaorbit.app/zh-Hant/privacy/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://board.sonaorbit.app/zh-Hant/refund/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://board.sonaorbit.app/zh-Hant/terms/</loc><lastmod>2026-12-03</lastmod></url>
@@ -115,6 +125,8 @@
 <url><loc>https://sonaorbit.app/blog/agent-memory-keep-and-prune/</loc><lastmod>2026-11-22</lastmod></url>
 <url><loc>https://sonaorbit.app/blog/chengshi-compass-zh/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://sonaorbit.app/blog/chengshi-compass/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://sonaorbit.app/blog/class-board-zh/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://sonaorbit.app/blog/class-board/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://sonaorbit.app/blog/every-stub-you-tear/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://sonaorbit.app/blog/i-only-remember-what-i-write/</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://sonaorbit.app/blog/keep-agent-skills-in-folders/</loc><lastmod>2026-11-20</lastmod></url>

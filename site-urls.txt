@@ -11,6 +11,11 @@ https://board.sonaorbit.app/fr/
 https://board.sonaorbit.app/fr/privacy/
 https://board.sonaorbit.app/fr/refund/
 https://board.sonaorbit.app/fr/terms/
+https://board.sonaorbit.app/guide/
+https://board.sonaorbit.app/guide/classroom-noise-meter/
+https://board.sonaorbit.app/guide/classroom-timer/
+https://board.sonaorbit.app/guide/phone-poll-qr-code/
+https://board.sonaorbit.app/guide/random-name-picker-and-groups/
 https://board.sonaorbit.app/ja/
 https://board.sonaorbit.app/ja/privacy/
 https://board.sonaorbit.app/ja/refund/
@@ -35,6 +40,11 @@ https://board.sonaorbit.app/zh-Hans/privacy/
 https://board.sonaorbit.app/zh-Hans/refund/
 https://board.sonaorbit.app/zh-Hans/terms/
 https://board.sonaorbit.app/zh-Hant/
+https://board.sonaorbit.app/zh-Hant/guide/
+https://board.sonaorbit.app/zh-Hant/guide/classroom-noise-meter/
+https://board.sonaorbit.app/zh-Hant/guide/classroom-timer/
+https://board.sonaorbit.app/zh-Hant/guide/phone-poll-qr-code/
+https://board.sonaorbit.app/zh-Hant/guide/random-name-picker-and-groups/
 https://board.sonaorbit.app/zh-Hant/privacy/
 https://board.sonaorbit.app/zh-Hant/refund/
 https://board.sonaorbit.app/zh-Hant/terms/
@@ -113,6 +123,8 @@ https://sonaorbit.app/blog/after-app-review/
 https://sonaorbit.app/blog/agent-memory-keep-and-prune/
 https://sonaorbit.app/blog/chengshi-compass-zh/
 https://sonaorbit.app/blog/chengshi-compass/
+https://sonaorbit.app/blog/class-board-zh/
+https://sonaorbit.app/blog/class-board/
 https://sonaorbit.app/blog/every-stub-you-tear/
 https://sonaorbit.app/blog/i-only-remember-what-i-write/
 https://sonaorbit.app/blog/keep-agent-skills-in-folders/
