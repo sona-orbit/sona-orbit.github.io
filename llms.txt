@@ -6,7 +6,7 @@ This file lists every app with a one-line description, then the guides and artic
 
 ## Apps
 
-- [Rong Zhuyin (融注音)](https://sonaorbit.app/rong-zhuyin/): A Zhuyin (Bopomofo) input method for Mac. Type Chinese in Zhuyin and English words as they are, without Shift or switching; a small model on your Mac decides, key by key. Tab flips a wrong guess and remembers it. Platforms: Mac.
+- [Rong Zhuyin (融注音)](https://sonaorbit.app/rong-zhuyin/): A Zhuyin (Bopomofo) input method for Mac with a built-in decision model. Type Chinese in Zhuyin and English words as they are, without Shift, Tab or switching; the model runs on your Mac and keeps mistyped keys from turning into English. Tab flips a wrong guess and remembers it. Platforms: Mac.
 - [Parroting (學舌鳥)](https://sonaorbit.app/parroting/): Hold a key, speak, and type into any app. The text comes out tidy, and slowly learns your words and tone. Recognition happens on your device. Platforms: Mac, iPhone.
 - [Konjac Translate (翻譯蒟蒻)](https://sonaorbit.app/konjac/): Offline translation for travel and work: face-to-face, phrase cards and a translation keyboard. Platforms: iPhone.
 - [Yoga Glow (瑜光 30)](https://sonaorbit.app/yoga-glow/): Folds a whole yoga class video into about 30 seconds of time-lapse, on your iPhone. Plus a practice timer. Nothing is uploaded. Platforms: iPhone.
@@ -117,6 +117,7 @@ This file lists every app with a one-line description, then the guides and artic
 
 ## Chengshi guides
 
+- [Qimen Dunjia Directions: Degrees and iPhone Compass Guide](https://sonaorbit.app/chengshi/en/blog/qimen-direction-iphone-compass/): Match the eight Qimen directions to compass degrees, check true north on your iPhone, and see what to do when the compass is unstable. Also in 9 other languages.
 - [Qimen Dunjia Eight Doors: Meanings, Directions, Elements](https://sonaorbit.app/chengshi/en/blog/qimen-eight-doors-meaning/): A guide to the Eight Doors of Qimen Dunjia: their directions, elements, traditional uses, ways to classify them, and Door Clash in the Nine Palaces. Also in 9 other languages.
 - [Qimen Dunjia Nine Palaces: Bagua Directions, Numbers, Elements](https://sonaorbit.app/chengshi/en/blog/qimen-nine-palaces-bagua/): A guide to the Qimen Nine Palaces, with Later Heaven bagua directions, Lo Shu numbers, elements, solar terms, and a south-up chart. Also in 9 other languages.
 - [Qimen Dunjia Nine Stars and Eight Spirits: Meanings and Order](https://sonaorbit.app/chengshi/en/blog/qimen-nine-stars-eight-spirits/): A guide to the Nine Stars and Eight Spirits in Qimen Dunjia, including traditional ratings, rotating-plate placement, and Yang Dun and Yin Dun order. Also in 9 other languages.
