@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Page not found — Sona Orbit</title>
+<link rel="icon" href="https://sonaorbit.app/favicon.ico">
+<style>
+:root{--sky:#e4e2dd;--gnd:#d0cdc5;--ink:#141414;--sub:#55514a;--line:rgba(0,0,0,.18);--acc:#2848b8}
+@media (prefers-color-scheme:dark){:root{--sky:#1f1e1c;--gnd:#161514;--ink:#ecebe7;--sub:#b3afa8;--line:rgba(255,255,255,.2);--acc:#9db0ff}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--sky);color:var(--ink);font:400 1rem/1.7 "Helvetica Neue",Arial,"PingFang TC","Noto Sans TC",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.sky{min-height:62svh;padding:clamp(28px,6vw,72px) max(20px,6vw) 0;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.top{position:absolute;top:20px;left:max(20px,6vw);right:max(20px,6vw);display:flex;gap:1.5rem}
+.top a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.top .r{margin-left:auto;color:var(--sub)}
+.num{font-weight:200;font-size:clamp(6rem,4rem + 16vw,16rem);line-height:.8;letter-spacing:-.06em;margin:0}
+.moon{position:absolute;right:max(24px,10vw);top:22%;width:clamp(90px,16vw,180px);aspect-ratio:1;border-radius:50%;background:var(--ink);opacity:.9;
+  -webkit-mask:radial-gradient(circle at 70% 40%,transparent 38%,#000 39%);mask:radial-gradient(circle at 70% 40%,transparent 38%,#000 39%)}
+.ground{background:var(--gnd);border-top:1px solid var(--line);padding:clamp(28px,5vw,56px) max(20px,6vw) clamp(48px,8vw,96px)}
+h1{font-weight:400;font-size:clamp(1.5rem,1.2rem + 1.4vw,2.25rem);margin:0 0 .4rem;line-height:1.3}
+.zh{color:var(--sub);margin:0 0 1.5rem}
+.guess{margin:0 0 1.75rem}.guess:empty{display:none}
+.guess a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--sky);text-decoration:none;font-weight:500}
+form{display:flex;gap:8px;max-width:520px;margin:0 0 2rem}
+input{flex:1;min-width:0;font:inherit;color:inherit;background:var(--sky);border:1px solid var(--line);border-radius:10px;min-height:48px;padding:0 14px}
+button{font:inherit;color:var(--sky);background:var(--acc);border:0;border-radius:10px;min-height:48px;padding:0 18px;cursor:pointer}
+@media (prefers-color-scheme:dark){button{color:#10131f}}
+ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 28px}ul a{min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="sky">
+  <nav class="top"><a href="https://sonaorbit.app/">Sona Orbit</a><span class="r" id="path"></span></nav>
+  <div class="moon" aria-hidden="true"></div>
+  <p class="num" aria-hidden="true">404</p>
+</div>
+<main class="ground">
+  <h1>This page drifted out of orbit.</h1>
+  <p class="zh" lang="zh-Hant">這一頁不在了，可能搬了家，或網址打錯了一個字。</p>
+  <p class="guess" id="guess"></p>
+  <form action="https://sonaorbit.app/search/" method="get" role="search">
+    <input name="q" id="q" type="search" placeholder="Search articles · 搜尋文章" aria-label="Search articles">
+    <button type="submit">Search · 搜尋</button>
+  </form>
+  <ul>
+    <li><a href="https://sonaorbit.app/">Home · 首頁</a></li>
+    <li><a href="https://sonaorbit.app/apps/">Apps · App 列表</a></li>
+    <li><a href="https://res.sonaorbit.app/">Resources · 資源</a></li>
+    <li><a href="https://res.sonaorbit.app/tools/">Tools · 工具</a></li>
+    <li><a href="https://board.sonaorbit.app/">Class Board · 教室白板</a></li>
+    <li><a href="https://sonaorbit.app/blog/">Diary · 工作日記</a></li>
+  </ul>
+</main>
+<script>
+(function () {
+  var p = location.pathname, seg = p.split("/").filter(Boolean);
+  var APPS = { parroting: "Parroting · 學舌鳥", konjac: "Konjac Translate · 翻譯蒟蒻", "yoga-glow": "Yoga Glow · 瑜光", deepstash: "Deepstash · 深藏",
+    shoo: "Shoo", "boyfriend-cam": "Boyfriend Camera · 男朋友相機", guomu: "Guomu · 過目", "lion-call": "Lion on the Line · 有獅找你", fudebo: "Fudebo",
+    chengshi: "Chengshi · 乘時", ringside: "Ringside · 圈拍", fudo: "Fudo", pandays: "Pandays · 盼日", "momo-dog": "Momo Dog · 摸摸狗", linchi: "Linchi · 臨池",
+    ripstub: "Ripstub · 日日", hourblok: "Hourblok · 時塊", "ear-for-omi": "Ear for Omi", "trial-toolbox": "Trial Toolbox · 審判工具箱", chaohaoyue: "超好約" };
+  document.getElementById("path").textContent = p.length > 40 ? p.slice(0, 40) + "…" : p;
+  var g = document.getElementById("guess"), a = document.createElement("a"), home = location.hostname === "res.sonaorbit.app" ? "https://res.sonaorbit.app/" : "https://sonaorbit.app/";
+  if (seg[0] && APPS[seg[0]] && location.hostname !== "res.sonaorbit.app") { a.href = "https://sonaorbit.app/" + seg[0] + "/"; a.textContent = "→ " + APPS[seg[0]]; }
+  else if (seg[0] === "tools" || location.hostname === "res.sonaorbit.app") { a.href = home + (seg[0] === "tools" ? "tools/" : ""); a.textContent = seg[0] === "tools" ? "→ Tools · 工具" : "→ Resources · 資源"; }
+  if (a.href) g.appendChild(a);
+  var words = seg.slice(-1)[0]; if (words) document.getElementById("q").value = decodeURIComponent(words).replace(/[-_]+/g, " ").replace(/\.\w+$/, "");
+})();
+</script>
+</body>
+</html>
