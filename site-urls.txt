@@ -677,6 +677,7 @@ https://sonaorbit.app/konjac/ar/
 https://sonaorbit.app/konjac/ar/privacy/
 https://sonaorbit.app/konjac/ar/support/
 https://sonaorbit.app/konjac/blog/
+https://sonaorbit.app/konjac/blog/delete-iphone-translation-languages/
 https://sonaorbit.app/konjac/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/blog/japan-trip-offline-translation/
@@ -685,6 +686,7 @@ https://sonaorbit.app/konjac/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/blog/translation-keyboard-privacy/
 https://sonaorbit.app/konjac/de/
 https://sonaorbit.app/konjac/de/blog/
+https://sonaorbit.app/konjac/de/blog/delete-iphone-translation-languages/
 https://sonaorbit.app/konjac/de/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/de/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/de/blog/japan-trip-offline-translation/
@@ -695,6 +697,7 @@ https://sonaorbit.app/konjac/de/privacy/
 https://sonaorbit.app/konjac/de/support/
 https://sonaorbit.app/konjac/es/
 https://sonaorbit.app/konjac/es/blog/
+https://sonaorbit.app/konjac/es/blog/delete-iphone-translation-languages/
 https://sonaorbit.app/konjac/es/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/es/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/es/blog/japan-trip-offline-translation/
@@ -705,6 +708,7 @@ https://sonaorbit.app/konjac/es/privacy/
 https://sonaorbit.app/konjac/es/support/
 https://sonaorbit.app/konjac/fr/
 https://sonaorbit.app/konjac/fr/blog/
+https://sonaorbit.app/konjac/fr/blog/delete-iphone-translation-languages/
 https://sonaorbit.app/konjac/fr/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/fr/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/fr/blog/japan-trip-offline-translation/
@@ -737,6 +741,7 @@ https://sonaorbit.app/konjac/pl/support/
 https://sonaorbit.app/konjac/privacy/
 https://sonaorbit.app/konjac/pt-BR/
 https://sonaorbit.app/konjac/pt-BR/blog/
+https://sonaorbit.app/konjac/pt-BR/blog/delete-iphone-translation-languages/
 https://sonaorbit.app/konjac/pt-BR/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/pt-BR/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/pt-BR/blog/japan-trip-offline-translation/
@@ -763,6 +768,7 @@ https://sonaorbit.app/konjac/vi/privacy/
 https://sonaorbit.app/konjac/vi/support/
 https://sonaorbit.app/konjac/zh-Hans/
 https://sonaorbit.app/konjac/zh-Hans/blog/
+https://sonaorbit.app/konjac/zh-Hans/blog/delete-iphone-translation-languages/
 https://sonaorbit.app/konjac/zh-Hans/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/zh-Hans/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/zh-Hans/blog/japan-trip-offline-translation/
@@ -773,6 +779,7 @@ https://sonaorbit.app/konjac/zh-Hans/privacy/
 https://sonaorbit.app/konjac/zh-Hans/support/
 https://sonaorbit.app/konjac/zh-Hant/
 https://sonaorbit.app/konjac/zh-Hant/blog/
+https://sonaorbit.app/konjac/zh-Hant/blog/delete-iphone-translation-languages/
 https://sonaorbit.app/konjac/zh-Hant/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/zh-Hant/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/zh-Hant/blog/japan-trip-offline-translation/
@@ -1144,12 +1151,18 @@ https://sonaorbit.app/rong-zhuyin/
 https://sonaorbit.app/rong-zhuyin/guide/
 https://sonaorbit.app/rong-zhuyin/model/
 https://sonaorbit.app/rong-zhuyin/privacy/
+https://sonaorbit.app/rong-zhuyin/pro/
+https://sonaorbit.app/rong-zhuyin/refund/
 https://sonaorbit.app/rong-zhuyin/support/
+https://sonaorbit.app/rong-zhuyin/terms/
 https://sonaorbit.app/rong-zhuyin/zh-Hant/
 https://sonaorbit.app/rong-zhuyin/zh-Hant/guide/
 https://sonaorbit.app/rong-zhuyin/zh-Hant/model/
 https://sonaorbit.app/rong-zhuyin/zh-Hant/privacy/
+https://sonaorbit.app/rong-zhuyin/zh-Hant/pro/
+https://sonaorbit.app/rong-zhuyin/zh-Hant/refund/
 https://sonaorbit.app/rong-zhuyin/zh-Hant/support/
+https://sonaorbit.app/rong-zhuyin/zh-Hant/terms/
 https://sonaorbit.app/shoo/
 https://sonaorbit.app/shoo/blog/
 https://sonaorbit.app/shoo/blog/hide-windows-before-screen-sharing-mac/
