@@ -28,6 +28,7 @@ This file lists every app with a one-line description, then the guides and artic
 - [Class Board (教室白板)](https://board.sonaorbit.app/): A whiteboard for teaching from a projector: timers, dice, name picker, noise meter, and students voting from their phones. Free in the browser, nothing to install, and what you put on the board stays on your computer. Platforms: Web.
 - [Ear for Omi](https://sonaorbit.app/ear-for-omi/): A third-party iPhone app for the Omi pendant. Recordings go to a server you run and come back as topics, to-dos and memories. You'll need an Omi pendant and your own server. Taiwan only · US$139, one-time. Platforms: iPhone.
 - [超好約｜診所的 LINE 約診](https://sonaorbit.app/chaohaoyue/)
+- [Dialtrail: your own watch ticking on your iPhone, with where you bought it on the back](https://sonaorbit.app/dialtrail/)
 
 ## Parroting guides
 
@@ -143,6 +144,10 @@ This file lists every app with a one-line description, then the guides and artic
 
 - [診所的 LINE 約診機器人，什麼時候不該回話](https://sonaorbit.app/chaohaoyue/blog/when-a-clinic-line-bot-should-not-reply/) (in zh-Hant): 患者說「謝謝」它也回、亂講話它也接，是約診機器人常見的問題。這篇寫超好約怎麼處理：先判斷是不是需求、有把握才動作、不該由它回的交給櫃檯。
 - [診所用 LINE 官方帳號接受線上預約：患者怎麼約、櫃檯怎麼確認、哪些要先設定](https://sonaorbit.app/chaohaoyue/blog/clinic-line-official-account-online-booking/) (in zh-Hant): 想讓患者在診所的 LINE 官方帳號上約診、改期、查約診？這篇用超好約說明一筆約從患者打字到櫃檯確認的過程、哪些項目要診所先確認、開始前要設定什麼，以及目前做不到的地方。
+
+## Dialtrail: your own watch ticking on your iPhone, with where you bought it on the back guides
+
+- [How to Track Where You Bought Each Watch: Shop, Rate, Tax](https://sonaorbit.app/dialtrail/blog/record-where-you-bought-each-watch/): Own several watches? Here's what to record about each purchase: shop, city, currency, exchange rate, tax refund, and how Dialtrail keeps it on the watch back. Also in 9 other languages.
 
 ## Work diary
 
