@@ -608,8 +608,10 @@ https://sonaorbit.app/konjac/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/blog/japan-trip-offline-translation/
 https://sonaorbit.app/konjac/blog/keyboard-full-access/
+https://sonaorbit.app/konjac/blog/learn-phrases-with-translation-keyboard/
 https://sonaorbit.app/konjac/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/blog/translation-keyboard-privacy/
+https://sonaorbit.app/konjac/blog/zhuyin-english-word-lookup-keyboard/
 https://sonaorbit.app/konjac/de/
 https://sonaorbit.app/konjac/de/blog/
 https://sonaorbit.app/konjac/de/blog/delete-iphone-translation-languages/
@@ -617,8 +619,10 @@ https://sonaorbit.app/konjac/de/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/de/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/de/blog/japan-trip-offline-translation/
 https://sonaorbit.app/konjac/de/blog/keyboard-full-access/
+https://sonaorbit.app/konjac/de/blog/learn-phrases-with-translation-keyboard/
 https://sonaorbit.app/konjac/de/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/de/blog/translation-keyboard-privacy/
+https://sonaorbit.app/konjac/de/blog/zhuyin-english-word-lookup-keyboard/
 https://sonaorbit.app/konjac/de/privacy/
 https://sonaorbit.app/konjac/de/support/
 https://sonaorbit.app/konjac/es/
@@ -628,8 +632,10 @@ https://sonaorbit.app/konjac/es/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/es/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/es/blog/japan-trip-offline-translation/
 https://sonaorbit.app/konjac/es/blog/keyboard-full-access/
+https://sonaorbit.app/konjac/es/blog/learn-phrases-with-translation-keyboard/
 https://sonaorbit.app/konjac/es/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/es/blog/translation-keyboard-privacy/
+https://sonaorbit.app/konjac/es/blog/zhuyin-english-word-lookup-keyboard/
 https://sonaorbit.app/konjac/es/privacy/
 https://sonaorbit.app/konjac/es/support/
 https://sonaorbit.app/konjac/fr/
@@ -639,8 +645,10 @@ https://sonaorbit.app/konjac/fr/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/fr/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/fr/blog/japan-trip-offline-translation/
 https://sonaorbit.app/konjac/fr/blog/keyboard-full-access/
+https://sonaorbit.app/konjac/fr/blog/learn-phrases-with-translation-keyboard/
 https://sonaorbit.app/konjac/fr/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/fr/blog/translation-keyboard-privacy/
+https://sonaorbit.app/konjac/fr/blog/zhuyin-english-word-lookup-keyboard/
 https://sonaorbit.app/konjac/fr/privacy/
 https://sonaorbit.app/konjac/fr/support/
 https://sonaorbit.app/konjac/hi/
@@ -672,8 +680,10 @@ https://sonaorbit.app/konjac/pt-BR/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/pt-BR/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/pt-BR/blog/japan-trip-offline-translation/
 https://sonaorbit.app/konjac/pt-BR/blog/keyboard-full-access/
+https://sonaorbit.app/konjac/pt-BR/blog/learn-phrases-with-translation-keyboard/
 https://sonaorbit.app/konjac/pt-BR/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/pt-BR/blog/translation-keyboard-privacy/
+https://sonaorbit.app/konjac/pt-BR/blog/zhuyin-english-word-lookup-keyboard/
 https://sonaorbit.app/konjac/pt-BR/privacy/
 https://sonaorbit.app/konjac/pt-BR/support/
 https://sonaorbit.app/konjac/ru/
@@ -699,8 +709,10 @@ https://sonaorbit.app/konjac/zh-Hans/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/zh-Hans/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/zh-Hans/blog/japan-trip-offline-translation/
 https://sonaorbit.app/konjac/zh-Hans/blog/keyboard-full-access/
+https://sonaorbit.app/konjac/zh-Hans/blog/learn-phrases-with-translation-keyboard/
 https://sonaorbit.app/konjac/zh-Hans/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/zh-Hans/blog/translation-keyboard-privacy/
+https://sonaorbit.app/konjac/zh-Hans/blog/zhuyin-english-word-lookup-keyboard/
 https://sonaorbit.app/konjac/zh-Hans/privacy/
 https://sonaorbit.app/konjac/zh-Hans/support/
 https://sonaorbit.app/konjac/zh-Hant/
@@ -710,8 +722,10 @@ https://sonaorbit.app/konjac/zh-Hant/blog/iphone-face-to-face-translation/
 https://sonaorbit.app/konjac/zh-Hant/blog/iphone-translation-keyboard/
 https://sonaorbit.app/konjac/zh-Hant/blog/japan-trip-offline-translation/
 https://sonaorbit.app/konjac/zh-Hant/blog/keyboard-full-access/
+https://sonaorbit.app/konjac/zh-Hant/blog/learn-phrases-with-translation-keyboard/
 https://sonaorbit.app/konjac/zh-Hant/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/zh-Hant/blog/translation-keyboard-privacy/
+https://sonaorbit.app/konjac/zh-Hant/blog/zhuyin-english-word-lookup-keyboard/
 https://sonaorbit.app/konjac/zh-Hant/privacy/
 https://sonaorbit.app/konjac/zh-Hant/support/
 https://sonaorbit.app/linchi/
