@@ -45,6 +45,8 @@ This file lists every app with a one-line description, then the guides and artic
 
 ## Konjac Translate guides
 
+- [iPhone Photo Translation: Menus, Signs, Manuals, Offline Too](https://sonaorbit.app/konjac/blog/iphone-photo-translation-offline/): Snap a photo in Konjac Translate's Translate tab. Text is recognized on your iPhone, the photo isn't saved, and the result is translated right away. Works offline once languages are downloaded. Also in 6 other languages.
+- [Konjac Translate: Learn Key Phrases From Every Translation](https://sonaorbit.app/konjac/blog/learn-key-phrases-from-translations/): Konjac Translate 1.5.0 highlights key phrases in translations. Tap for meaning and examples, save as cards. Also get Casual, Polite, or Short AI phrasing. Also in 6 other languages.
 - [Should You Allow Full Access for a Translation Keyboard?](https://sonaorbit.app/konjac/blog/keyboard-full-access/): Konjac Translate works without Full Access, but needs it to read copied text or use your AI key. See what changes and how to adjust the setting. Also in 6 other languages.
 - [Can a Translation Keyboard Read What I Type? Konjac Privacy](https://sonaorbit.app/konjac/blog/translation-keyboard-privacy/): What does the Konjac Translate keyboard read? Translation stays on your iPhone. Text goes to an AI service only if you add your own AI key. Also in 6 other languages.
 - [How to Delete iPhone Translation and Speech Language Packs](https://sonaorbit.app/konjac/blog/delete-iphone-translation-languages/): Learn where to delete speech and translation language packs on iPhone, what happens afterward, and how speech downloads work without Wi‑Fi. Also in 6 other languages.
