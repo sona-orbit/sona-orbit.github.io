@@ -165,7 +165,7 @@ Notes from running the studio: building apps alone, App Review, AI agents and to
 
 ## Optional
 
-- [All apps](https://sonaorbit.app/apps/): the app list in English and Traditional Chinese
+- [All apps](https://sonaorbit.app/all/): the app list in English and Traditional Chinese
 - [All pages](https://sonaorbit.app/pages/): every page on the site, in every language
 - [New pages feed](https://sonaorbit.app/feed.xml): Atom feed of new and updated pages
 - [Sitemap](https://sonaorbit.app/sitemap.xml)
