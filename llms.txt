@@ -106,6 +106,18 @@ This file lists every app with a one-line description, then the guides and artic
 - [How to Run AI-Made HTML Mini Apps Offline on Your iPhone](https://sonaorbit.app/guomu/blog/run-ai-html-mini-apps-on-iphone/): Claude or Gemini can make an HTML timer, expense tracker, or checklist. Learn how to open it in Guomu, keep its data, and send fixes back to the AI. Also in 6 other languages.
 - [Review Claude and Gemini Files on iPhone, Then Ask for Fixes](https://sonaorbit.app/guomu/blog/review-ai-agent-files-on-iphone/): Review AI agent files on iPhone in 5 steps: export a file, read it full screen, note fixes as you go, send them back at once, then check version 2. Also in 6 other languages.
 
+## Lion on the Line guides
+
+- [Kids Stalling at Bedtime? A Set Routine and 6 Tips That Help](https://sonaorbit.app/lion-call/blog/kids-bedtime-stalling/): Water, one more game, one more story? Using AAP advice: sleep needs by age, a brush-book-bed routine, screens off an hour early, and how to handle stalling. Also in 6 other languages.
+- [Kids Won't Pick Up Toys or Brush Teeth? 5 Ways to Help](https://sonaorbit.app/lion-call/blog/kids-wont-tidy-up-or-brush-teeth/): Asked your child to pick up toys ten times? Try 5 ways to make everyday tasks easier, from asking for help to cheering each step. Also in 6 other languages.
+
+## Fudebo guides
+
+- [How Many Hiragana Are There? 46 Basic Kana and 104 Total](https://sonaorbit.app/fudebo/blog/how-many-hiragana/): There are 46 basic hiragana, 71 with voiced kana, and 104 with contracted sounds. Learn why the kana chart has fewer than 50 and what to study first. Also in 6 other languages.
+- [Hiragana Stroke Order: All 46 Kana and 12 Tricky Ones](https://sonaorbit.app/fudebo/blog/hiragana-stroke-order/): A stroke count chart for all 46 hiragana, 3 basic rules, and step-by-step stroke order diagrams for 12 kana that are easy to get wrong. Also in 6 other languages.
+- [Hiragana Origin Chart: The Kanji Behind All 46 Characters](https://sonaorbit.app/fudebo/blog/hiragana-origins-from-kanji/): All 46 hiragana came from cursive kanji. See the full origins chart and use it to tell look-alike characters such as ぬ and め apart. Also in 6 other languages.
+- [Can't Memorize Kana? Try Writing Them From Memory](https://sonaorbit.app/fudebo/blog/memorize-kana-by-writing-from-memory/): Keep looking at a kana chart but still can't write the characters? Try 5 research-backed ways to practice, plus a 10-minute daily routine with pen and paper. Also in 6 other languages.
+
 ## Chengshi guides
 
 - [Qimen Dunjia Directions: Degrees and iPhone Compass Guide](https://sonaorbit.app/chengshi/en/blog/qimen-direction-iphone-compass/): Match the eight Qimen directions to compass degrees, check true north on your iPhone, and see what to do when the compass is unstable. Also in 9 other languages.
@@ -116,6 +128,10 @@ This file lists every app with a one-line description, then the guides and artic
 - [How to Pick a Good Time to Move or Sign a Contract with Qimen Dunjia](https://sonaorbit.app/chengshi/en/blog/pick-a-time-for-moving-or-signing/): Start with the days you’re available, then compare each two-hour period with Qimen Dunjia. Here’s how to use Chengshi’s “Pick a Time” feature. Also in 9 other languages.
 - [How to Read a Qimen Dunjia Chart: Palaces, Doors, and Signs](https://sonaorbit.app/chengshi/en/blog/qimen-dunjia-chart-basics/): Learn to read an hour-based Qimen Dunjia chart, from the Nine Palaces and Eight Doors to the Chief, Void, Horse Star, and your birth-year stem. Also in 9 other languages.
 - [The 12 Chinese Hours of the Day: Times, Animals and How to Read Them](https://sonaorbit.app/chengshi/en/blog/twelve-chinese-hours-chart/): A chart of the twelve Chinese two-hour periods (shichen): Zi runs 23:00 to 01:00 and each period starts on an odd hour. Plus the 23:00 day change and true solar time. Also in 9 other languages.
+
+## Ripstub guides
+
+- [iPhone Habit Tracker Widget for Home Screen and Lock Screen](https://sonaorbit.app/ripstub/blog/habit-widget-iphone-home-screen/): Track habits from an iPhone Home Screen widget without opening the app. See what the Lock Screen and Live Activities can do, plus how to add them. Also in 9 other languages.
 
 ## Hourblok guides
 
