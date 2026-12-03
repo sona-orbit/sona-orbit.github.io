@@ -2,460 +2,239 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="google-adsense-account" content="ca-pub-2171305625964601"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2171305625964601" crossorigin="anonymous"></script><script async src="https://www.googletagmanager.com/gtag/js?id=G-FJGRNJFB15"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-FJGRNJFB15");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.href;if(/\/releases\/.*\/download\/|\.dmg(\?|$)|apps\.apple\.com\/|testflight\.apple\.com\//.test(h)){gtag("event","download_click",{link_url:h,link_text:(a.textContent||"").trim().slice(0,60)});}},true);</script>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<script>/* 手機打開主頁 → 轉到 /apps/ 簡單列表（John 11-21）。?cards=1 或從列表點「首頁」回來就留在卡片桌；搜尋引擎爬蟲不轉。
-   站內點過來的（日記、/apps/ 等頁的「Sona Orbit」「首頁」連結）不轉，只轉從站外進來的（John 11-29：「無法到首頁 都會到apps」）。 */
-(()=>{try{const q=new URLSearchParams(location.search),k='so-cards';if(q.has('cards')){sessionStorage.setItem(k,'1');return}
-let inside=false;try{inside=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
-if(inside||sessionStorage.getItem(k)||q.has('view')||/bot|crawl|spider|slurp|Lighthouse|Google-InspectionTool/i.test(navigator.userAgent)||navigator.webdriver)return;
-const phone=/iPhone|iPod|Android.+Mobile|Windows Phone/i.test(navigator.userAgent)||(matchMedia('(pointer:coarse)').matches&&Math.min(screen.width,screen.height)<600);
-if(phone)location.replace('/all/'+location.hash)}catch(e){}})();</script>
-<meta name="color-scheme" content="light dark">
-<meta name="text-scale" content="scale">
-<meta name="theme-color" content="#e4e2dd" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1f1e1c" media="(prefers-color-scheme: dark)">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark"><meta name="text-scale" content="scale">
+<meta name="theme-color" content="#f2f0ea" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#161614" media="(prefers-color-scheme: dark)">
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[download],[target=_blank],.no-prerender"}}]},"eagerness":"moderate"}]}</script>
-<title>Sona Orbit — small apps for Mac, iPhone and iPad</title>
-<meta name="description" content="Sona Orbit is an independent developer making small apps for Mac, iPhone and iPad: Parroting, Konjac Translate, Yoga Glow, Stashlight, Trial Toolbox and more. Your data stays on your device.">
+<title>Sona Orbit — small, useful things, made one at a time</title>
+<meta name="description" content="Sona Orbit is an independent studio making small apps for iPhone, iPad and Mac, tools that open in a browser, and free things to print. Every card on the table is one of them.">
 <link rel="canonical" href="https://sonaorbit.app/">
 <link rel="alternate" type="application/atom+xml" title="Sona Orbit — new and updated pages" href="https://sonaorbit.app/feed.xml">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Sona Orbit">
-<meta property="og:title" content="Sona Orbit — small apps for Mac, iPhone and iPad"><meta property="og:description" content="Sona Orbit is an independent developer making small apps for Mac, iPhone and iPad: Parroting, Konjac Translate, Yoga Glow, Stashlight, Trial Toolbox and more. Your data stays on your device."><meta property="og:url" content="https://sonaorbit.app/">
-<meta property="og:image" content="https://sonaorbit.app/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Sona Orbit"><meta property="og:title" content="Sona Orbit — small, useful things, made one at a time"><meta property="og:description" content="Sona Orbit is an independent studio making small apps for iPhone, iPad and Mac, tools that open in a browser, and free things to print. Every card on the table is one of them."><meta property="og:url" content="https://sonaorbit.app/"><meta property="og:image" content="https://sonaorbit.app/og.png"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://sonaorbit.app/#website", "name": "Sona Orbit", "alternateName": ["sona-orbit"], "url": "https://sonaorbit.app/", "inLanguage": "en", "publisher": {"@id": "https://sonaorbit.app/#person"}}, {"@type": "Person", "@id": "https://sonaorbit.app/#person", "name": "Sona Orbit", "url": "https://sonaorbit.app/", "jobTitle": "Independent developer", "image": "https://sonaorbit.app/cards/me.webp", "email": "mailto:hello@sonaorbit.app", "sameAs": ["https://www.threads.com/@sona.orbit.hi", "https://github.com/sona-orbit"]}, {"@type": "ItemList", "name": "Apps by Sona Orbit", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://sonaorbit.app/parroting/", "name": "Parroting"}, {"@type": "ListItem", "position": 2, "url": "https://sonaorbit.app/konjac/", "name": "Konjac Translate"}, {"@type": "ListItem", "position": 3, "url": "https://sonaorbit.app/yoga-glow/", "name": "Yoga Glow"}, {"@type": "ListItem", "position": 4, "url": "https://sonaorbit.app/deepstash/", "name": "Stashlight"}, {"@type": "ListItem", "position": 5, "url": "https://sonaorbit.app/trial-toolbox/", "name": "Trial Toolbox"}, {"@type": "ListItem", "position": 6, "url": "https://sonaorbit.app/shoo/", "name": "Shoo! Stickers"}, {"@type": "ListItem", "position": 7, "url": "https://sonaorbit.app/boyfriend-cam/", "name": "Boyfriend Cam"}, {"@type": "ListItem", "position": 8, "url": "https://sonaorbit.app/guomu/", "name": "Guomu"}, {"@type": "ListItem", "position": 9, "url": "https://sonaorbit.app/lion-call/", "name": "Lion on the Line"}, {"@type": "ListItem", "position": 10, "url": "https://sonaorbit.app/fudebo/", "name": "Fudebo"}, {"@type": "ListItem", "position": 11, "url": "https://sonaorbit.app/chengshi/", "name": "Chengshi"}, {"@type": "ListItem", "position": 12, "url": "https://sonaorbit.app/ringside/", "name": "Ringside"}, {"@type": "ListItem", "position": 13, "url": "https://sonaorbit.app/fudo/", "name": "Fudo"}, {"@type": "ListItem", "position": 14, "url": "https://sonaorbit.app/pandays/", "name": "Pandays"}, {"@type": "ListItem", "position": 15, "url": "https://sonaorbit.app/momo-dog/", "name": "Momo Dog"}, {"@type": "ListItem", "position": 16, "url": "https://sonaorbit.app/linchi/", "name": "Linchi"}, {"@type": "ListItem", "position": 17, "url": "https://sonaorbit.app/ripstub/", "name": "Ripstub"}, {"@type": "ListItem", "position": 18, "url": "https://sonaorbit.app/hourblok/", "name": "Hourblok"}, {"@type": "ListItem", "position": 19, "url": "https://board.sonaorbit.app/", "name": "Class Board"}, {"@type": "ListItem", "position": 20, "url": "https://sonaorbit.app/rong-zhuyin/", "name": "Rong Zhuyin"}, {"@type": "ListItem", "position": 21, "url": "https://sonaorbit.app/ear-for-omi/", "name": "Ear for Omi"}, {"@type": "ListItem", "position": 22, "url": "https://sonaorbit.app/chaohaoyue/", "name": "Chaohaoyue"}]}]}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect x=%226%22 y=%223%22 width=%2220%22 height=%2226%22 rx=%222%22 fill=%22white%22 stroke=%22black%22 stroke-width=%222%22 transform=%22rotate(-8 16 16)%22/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:ital,wght@0,400;0,600;1,800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Caveat:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-:root{--table:#e4e2dd;--paper:#ffffff;--ink:#141414;--muted:#5d5b57;--line:rgba(0,0,0,.12);--shadow:0 1px 2px rgba(0,0,0,.12),0 8px 22px rgba(0,0,0,.10);--lift:0 2px 4px rgba(0,0,0,.12),0 26px 50px rgba(0,0,0,.22);--note:#fff3a6;--note2:#ffd9cf;--note3:#d7ecff;--note-ink:#2b2a1d;--tape:rgba(255,255,255,.55)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--table:#1f1e1c;--paper:#f7f6f2;--ink:#141414;--muted:#a9a6a0;--line:rgba(255,255,255,.14);--shadow:0 1px 2px rgba(0,0,0,.5),0 10px 24px rgba(0,0,0,.45);--lift:0 2px 6px rgba(0,0,0,.5),0 30px 60px rgba(0,0,0,.6);--note:#e8dc8a;--note2:#e8c3b8;--note3:#bfd6ea;--note-ink:#2b2a1d;--tape:rgba(255,255,255,.35)}}
-:root[data-theme="dark"]{--table:#1f1e1c;--paper:#f7f6f2;--ink:#141414;--muted:#a9a6a0;--line:rgba(255,255,255,.14);--shadow:0 1px 2px rgba(0,0,0,.5),0 10px 24px rgba(0,0,0,.45);--lift:0 2px 6px rgba(0,0,0,.5),0 30px 60px rgba(0,0,0,.6);--note:#e8dc8a;--note2:#e8c3b8;--note3:#bfd6ea;--note-ink:#2b2a1d;--tape:rgba(255,255,255,.35)}
-*{box-sizing:border-box}
-html,body{margin:0}
-body{background:var(--table);color:var(--ink);font:1rem/1.55 Inter,system-ui,-apple-system,"PingFang TC",sans-serif;min-height:100vh;overflow-x:hidden}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body{color:#ecebe7}}
-:root[data-theme="dark"] body{color:#ecebe7}
-.top{display:flex;align-items:center;gap:12px;padding:18px 20px;max-width:1200px;margin:0 auto}
-.brand{font:700 1.75rem/1 Caveat,cursive;letter-spacing:.01em;margin:0}
-.top p{margin:0;color:var(--muted);font-size:.9375rem}
-.tools{margin-left:auto;display:flex;gap:6px}
-.tools button{font:500 1.125rem/1 Caveat,cursive;padding:7px 14px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:inherit;cursor:pointer}
-.tools button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tools button[aria-pressed="true"]{background:#ecebe7;color:#141414;border-color:#ecebe7}}
-.headline{font:700 clamp(1.75rem,1.2rem + 2vw,2.6rem)/1.15 Caveat,cursive;text-align:center;margin:6px 16px 2px;text-wrap:balance}
-.hint{text-align:center;font:500 1.25rem/1.3 Caveat,cursive;color:var(--muted);margin:0 16px 4px}
-/* stage */
-.deck{list-style:none;margin:0 auto;padding:0;position:relative;max-width:1100px}
-.card{--w:clamp(150px,13vw,172px);width:var(--w);container-type:inline-size;aspect-ratio:2/3;perspective:1200px;touch-action:none;user-select:none;-webkit-user-select:none}
-.face{position:absolute;inset:0;border:0;border-radius:6px;background:var(--paper);color:var(--ink);box-shadow:var(--shadow);backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .6s cubic-bezier(.2,.7,.2,1),box-shadow .25s;overflow:hidden}
-.front{padding:0;cursor:grab;display:block}
-.front img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
-.front .ph{display:grid;place-items:center;height:100%;font:700 1.6rem Caveat,cursive}
-.tag{position:absolute;left:10px;bottom:8px;font:600 1.15rem/1 Caveat,cursive;color:#141414;opacity:.75}
-.back{transform:rotateY(180deg);padding:8cqw 8cqw 7cqw;overflow:hidden auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;display:flex;flex-direction:column;gap:2.4cqw;text-align:left}
-.back h2{font:800 italic 10cqw/1.1 Inter,sans-serif;margin:0;letter-spacing:-.01em}
-.back .zh{display:block;font:500 6cqw/1.3 "PingFang TC",sans-serif;font-style:normal;color:#5d5b57;margin-top:1cqw}
-.back p{margin:0;font-size:5.6cqw;line-height:1.45;color:#2a2926}
-.back .st{font:600 6.4cqw/1.1 Caveat,cursive;color:#5d5b57}
-.back .price{font-weight:600;margin-top:auto;padding-top:2cqw;font-size:5cqw}
-.back .cnote{color:#5d5b57;font-size:4.8cqw}
-.go{display:inline-flex;gap:1.5cqw;align-self:flex-start;margin-top:2.5cqw;padding:2.6cqw 5cqw;border-radius:999px;background:#141414;color:#fff;text-decoration:none;font-weight:600;font-size:5.2cqw}
-.mine .tag{opacity:1;color:#8a4b2a}
-.back .mail{display:flex;align-items:center;gap:2cqw;flex-wrap:wrap;font-weight:600;font-size:5.4cqw;user-select:text;-webkit-user-select:text}
-.copy{font:600 5.6cqw/1 Caveat,cursive;border:1.5px solid #141414;border-radius:999px;background:transparent;color:#141414;padding:1.2cqw 3cqw;cursor:pointer}
-.back .links a{color:#141414}
-.stage{position:relative;max-width:1180px;margin:0 auto}
-.note{width:min(250px,calc(100% - 40px));margin:6px auto 14px;background:var(--note);color:var(--note-ink);padding:14px 16px 12px;border-radius:2px;box-shadow:var(--shadow);transform:rotate(-2deg);font:500 1.2rem/1.3 Caveat,cursive;position:relative;z-index:5}
-.note::before{content:"";position:absolute;top:-9px;left:50%;width:70px;height:20px;margin-left:-35px;background:var(--tape);transform:rotate(3deg)}
-.note p{margin:0}.note .now{font-weight:700;font-size:1.35rem}.note .howto{margin-top:8px;font-size:1.05rem;opacity:.8}
-@media (min-width:900px){.js .stage:has(.deck.spread) .note{position:absolute;left:12px;top:18px;margin:0}}
-.guest{max-width:760px;margin:20px auto 0;padding:0 20px}
-.guest h2{font:700 1.6rem/1 Caveat,cursive;margin:0 0 12px}
-.gnotes{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:18px}
-.gnote,.gform{background:var(--note);color:var(--note-ink);border-radius:2px;box-shadow:var(--shadow);padding:12px 14px;width:200px;min-height:120px;font:500 1.2rem/1.3 Caveat,cursive;transform:rotate(var(--t,-1.5deg));display:flex;flex-direction:column;gap:6px}
-.gnote:nth-child(3n+2){--t:2deg;background:var(--note2)}.gnote:nth-child(3n){--t:-3deg;background:var(--note3)}
-.gnote .by{margin-top:auto;font-size:1rem;opacity:.75}.gnote .wait{font-size:.95rem;opacity:.7}
-.gform{width:min(320px,100%);--t:1deg;background:var(--paper);color:#141414}
-.gform textarea,.gform input{font:500 1.2rem/1.3 Caveat,cursive;border:0;border-bottom:1.5px dashed rgba(0,0,0,.25);background:transparent;color:inherit;resize:none;padding:4px 2px;width:100%}
-.gform textarea:focus,.gform input:focus{outline:2px solid #141414;outline-offset:2px}
-.grow{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.gcount{font-size:.95rem;opacity:.6}
-.gform button{font:700 1.1rem/1 Caveat,cursive;padding:7px 16px;border-radius:999px;border:0;background:#141414;color:#fff;cursor:pointer}
-.gform button[disabled]{opacity:.5}
-.gmsg{margin:0;font-size:1rem;min-height:1.2em}
-.gfine{font-size:.8125rem;color:var(--muted);margin:14px 0 0}
-.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);opacity:0}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.lately{max-width:640px;margin:32px auto 0;padding:0 20px}
-.lately h2{font:700 1.6rem/1 Caveat,cursive;margin:0 0 8px}
-.lately ul{list-style:none;margin:0;padding:0}
-.lately li{display:grid;grid-template-columns:4.5em 1fr;gap:12px;padding:9px 0;border-top:1.5px dashed var(--line);font-size:.9375rem}
-.lately .k{font:600 1.05rem/1.3 Caveat,cursive;color:var(--muted)}
-.lately a{color:inherit;font-weight:600}
-.js .deck.spread .card.open,.js .deck.spread .card.open .back{touch-action:pan-y}
-.flipped .front{transform:rotateY(-180deg)}.flipped .back{transform:rotateY(0)}
-.me .front{display:flex;flex-direction:column;justify-content:center;padding:22px;text-align:left;background:#d6d4cf}
-.back .pet{display:block;width:56%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 42%;margin:-3cqw auto 0;flex:none}
-.deck.list .back .pet{display:none}
-.me .title{font:800 italic 1.55rem/1.05 Inter,sans-serif;letter-spacing:-.02em}
-.me .sub{font:500 1.15rem/1.2 Caveat,cursive;color:#5d5b57;margin-top:10px}
-/* spread mode (JS) */
-.js .deck.spread{height:var(--h,760px)}
-.js .deck.spread .card{position:absolute;left:50%;top:50%;margin:calc(var(--w)*-0.75) 0 0 calc(var(--w)*-0.5);transform:translate(var(--x,0),var(--y,0)) rotate(var(--r,0deg));transition:transform .7s cubic-bezier(.2,.8,.2,1);z-index:var(--z,1)}
-.js .deck.spread .card.dragging{transition:none}
-.js .deck.spread .card:hover .face{box-shadow:var(--lift)}
-.js .deck.spread .card.open{z-index:1000;transform:translate(var(--ox,0),var(--oy,0)) rotate(0) scale(var(--os,1.5))}
-.js .deck.spread .card.open .face{box-shadow:var(--lift)}
-.scrim{position:fixed;inset:0;background:rgba(20,20,20,.28);opacity:0;pointer-events:none;transition:opacity .3s;z-index:900}
-.scrim.on{opacity:1;pointer-events:auto}
-/* list mode */
-.deck.list{display:grid;gap:14px;padding:8px 20px 40px;max-width:760px}
-.deck.list .card{--w:100%;aspect-ratio:auto;display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:start;perspective:none}
-.deck.list .face{position:relative;inset:auto;transform:none!important;backface-visibility:visible;box-shadow:none;background:transparent;color:inherit}
-.deck.list .front{width:96px;aspect-ratio:2/3;background:var(--paper);box-shadow:var(--shadow);transform:rotate(-3deg)!important;cursor:pointer}
-.deck.list .card:nth-child(even) .front{transform:rotate(2.5deg)!important}
-.deck.list .tag{display:none}
-.deck.list .me .front{padding:8px}.deck.list .me .title{font-size:.85rem}.deck.list .me .sub{display:none}
-.deck.list .back{padding:2px 0;overflow:visible;gap:6px}
-.deck.list .back h2{font-size:1.25rem}.deck.list .back .zh{font-size:.875rem;display:inline;margin-left:6px}.deck.list .back p{font-size:.9375rem}.deck.list .back .st{font-size:1.05rem}.deck.list .back .price{font-size:.875rem;margin-top:2px}.deck.list .back .cnote{font-size:.8125rem}.deck.list .back .mail{font-size:.9375rem}.deck.list .copy{font-size:1rem;padding:2px 10px;border-color:currentColor;color:inherit}.deck.list .back .links a{color:inherit}.deck.list .go{font-size:.875rem;padding:6px 12px;gap:6px}
-.deck.list .back p,.deck.list .back .zh,.deck.list .back .st,.deck.list .back .cnote{color:inherit}
-.deck.list .back .st,.deck.list .back .cnote,.deck.list .back .zh{opacity:.7}
-.deck.list .go{background:transparent;color:inherit;border:1.5px solid currentColor;padding:6px 12px}
-foot,footer{display:block;text-align:center;color:var(--muted);font:500 1.15rem Caveat,cursive;padding:24px 16px 40px}
-footer a{color:inherit}
-@media (max-width:719px){.top{flex-wrap:wrap;padding:14px 16px}.tools{margin-left:0}.card{--w:150px}}
+@font-face{font-family:'SO Quotes';src:local('Helvetica Neue'),local('HelveticaNeue'),local('Arial'),local('Roboto');unicode-range:U+2018-201F,U+2026}
+:root{--bg:#f2f0ea;--surface:#fbfaf6;--ink:#1d1c19;--sub:#66635b;--line:#dcd9d0;--accent:#a8462a;--note:#fbe98a;--paper:#fff;--chip:#e8e5dd;
+--shadow:0 1px 2px rgba(40,36,28,.08),0 6px 18px rgba(40,36,28,.08);--lift:0 2px 6px rgba(40,36,28,.14),0 22px 44px rgba(40,36,28,.18);
+--serif:'Instrument Serif','Noto Serif TC',Georgia,serif;--hand:Caveat,'Comic Sans MS',cursive;--mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+--sans:'SO Quotes','Noto Sans TC',-apple-system,'PingFang TC',system-ui,sans-serif;--gut:clamp(20px,5.5vw,80px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161614;--surface:#1f1e1b;--ink:#ebe9e3;--sub:#a29e94;--line:#34332f;--accent:#e08a68;--note:#e9d77a;--paper:#f1eee6;--chip:#2b2a26;
+--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);--lift:0 2px 8px rgba(0,0,0,.5),0 26px 50px rgba(0,0,0,.55);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#161614;--surface:#1f1e1b;--ink:#ebe9e3;--sub:#a29e94;--line:#34332f;--accent:#e08a68;--note:#e9d77a;--paper:#f1eee6;--chip:#2b2a26;
+--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);--lift:0 2px 8px rgba(0,0,0,.5),0 26px 50px rgba(0,0,0,.55);color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:1rem/1.7 var(--sans);overflow-x:hidden}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{text-wrap:balance;margin:0}p{margin:0;text-wrap:pretty}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.top{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px max(var(--gut),env(safe-area-inset-right,0px)) 18px max(var(--gut),env(safe-area-inset-left,0px))}
+.top.rule{border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none;color:var(--ink)}
+.brand b{font:700 1.9rem/1 var(--hand)}.brand small{font:.72rem var(--mono);color:var(--sub);letter-spacing:.04em}
+.nav{display:flex;gap:28px;font-size:.95rem;white-space:nowrap}
+.nav a{text-decoration:none}.nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
+.nav .work{color:var(--accent)}
+.menu{display:none;position:relative}
+.menu summary{list-style:none;font:500 .85rem var(--sans);color:var(--bg);background:var(--ink);border-radius:999px;padding:8px 16px;min-height:40px;display:flex;align-items:center;cursor:pointer}
+.menu summary::-webkit-details-marker{display:none}
+.menu nav{position:absolute;right:0;top:calc(100% + 8px);z-index:50;display:grid;min-width:210px;padding:8px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--lift)}
+.menu nav a{padding:10px 12px;border-radius:8px;text-decoration:none}.menu nav a:hover{background:var(--chip);color:inherit}
+@media (max-width:900px){.nav,.brand small{display:none}.menu{display:block}}
+.pill{font:500 .78rem var(--mono);border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink)}
+.pill[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.eyebrow{font:500 .75rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--sub)}
+.mono{font-family:var(--mono)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:500}
+.btn.dark{background:var(--ink);color:var(--bg)}.btn.dark:hover{color:var(--bg);opacity:.9}.btn.line{border:1px solid var(--line);color:var(--ink)}
+.foot{padding:48px var(--gut) 32px;border-top:1px solid var(--line);display:grid;gap:40px;font-size:.92rem}
+.foot .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:28px}
+.foot .cols div{display:grid;gap:6px;align-content:start}.foot .cols a{text-decoration:none}.foot .cols a:hover{text-decoration:underline}
+.foot .k{font:500 .7rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--sub)}
+.foot .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--sub);font-size:.82rem;border-top:1px solid var(--line);padding-top:20px}
 @media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
-h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}
-@media (prefers-reduced-motion:reduce){.face,.js .deck.spread .card{transition:none!important}}
+
+.hero{display:grid;justify-items:center;text-align:center;gap:10px;padding:clamp(20px,3vw,40px) var(--gut) clamp(16px,2.4vw,32px)}
+.hero h1{font:400 clamp(2.4rem,4.6vw,4.4rem)/1.08 var(--serif);letter-spacing:-.01em}
+.hint{font:1.35rem/1.3 var(--hand);color:var(--sub);min-height:1.3em}
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 18px;padding:0 var(--gut) clamp(20px,2.6vw,36px)}
+.modes{display:flex;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.modes button,.acts button{font:700 1.15rem var(--hand);border:0;border-radius:999px;padding:4px 16px;min-height:38px;cursor:pointer;background:transparent;color:var(--ink)}
+.modes button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.acts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.acts button{border:1px solid var(--line);padding:4px 18px;min-height:46px}.acts .deal{background:var(--ink);color:var(--bg);border-color:var(--ink);padding:4px 20px}
+.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.wrap{padding:0 var(--gut)}
+.table{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:20px;max-width:1440px}
+.card{position:relative;aspect-ratio:2/3;perspective:900px;cursor:grab;user-select:none;-webkit-user-select:none;touch-action:none}
+.table.on{display:block;position:relative;transition:height .45s ease}
+.table.on .card{position:absolute;aspect-ratio:auto;transition:left .5s cubic-bezier(.2,.7,.2,1),top .5s cubic-bezier(.2,.7,.2,1),transform .4s ease,opacity .25s ease,width .45s ease,height .45s ease}
+.table.on .card.drag{transition:none}
+.flip{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.card.over .flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:10px;overflow:hidden;box-shadow:var(--shadow)}
+.card:hover .face{box-shadow:var(--lift)}
+.front{background:var(--paper)}
+.front img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:6% 6% 18%;pointer-events:none}
+.front .draw{position:absolute;inset:10px 10px 40px;border:1.5px dashed #c9c5ba;border-radius:6px;display:grid;place-items:center;text-align:center;font:500 .62rem var(--mono);color:#8a867c;padding:6px}
+.front .lab{position:absolute;left:9px;right:6px;bottom:6px;font:700 clamp(13px,calc(var(--cw,140px)*.12),20px)/1.05 var(--hand);color:#1d1c19}
+.work .front .lab{color:#a8462a}
+.back{transform:rotateY(180deg);background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column;gap:4px;padding:clamp(8px,calc(var(--cw,140px)*.085),12px);color:var(--ink)}
+.back .pf{font:500 .6rem var(--mono);color:var(--sub)}
+.back h2{font:400 clamp(13px,calc(var(--cw,140px)*.13),20px)/1.05 var(--serif)}
+.back .zh{font-size:.74rem;color:var(--sub);line-height:1.2}
+.back p{font-size:clamp(10.5px,calc(var(--cw,140px)*.085),12.5px);line-height:1.35;flex:1;overflow:hidden}
+.back a{font-size:.74rem;font-weight:500;color:var(--accent)}
+.card.dim{opacity:.2}
+.hfoot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;margin-top:clamp(32px,4vw,56px);padding:22px var(--gut);border-top:1px solid var(--line);font-size:.9rem;color:var(--sub)}
+.hfoot span:last-child{display:flex;flex-wrap:wrap;gap:18px}.hfoot a{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.table.on .card,.flip{transition:none!important}}
 </style>
 </head>
 <body>
-<header class="top"><p class="brand">Sona Orbit</p>
-<div class="tools" hidden><button type="button" data-view="spread" aria-pressed="true">spread</button><button type="button" data-view="list" aria-pressed="false">list</button><button type="button" data-shuffle>shuffle</button></div></header>
-<h1 class="headline">I make small apps, one at a time, by myself.</h1>
-<div class="stage">
-<aside class="note" aria-label="A note from me"><p class="hi">Hi! Everything here is made by one person (and one dog).</p><p class="now">Now making: Hourblok, clocks made of big plain blocks.</p><p class="howto" hidden>tap a card to turn it over · drag them around, it's fine · shuffle if you like</p></aside>
-<ul class="deck list" id="deck">
-<li class="card me" data-id="me" style="--i:21">
-<button class="face front" type="button" aria-label="Sona Orbit: turn the card over"><span class="title">This is<br>Sona Orbit</span><span class="sub">21 small apps, one person</span></button>
-<div class="face back" aria-hidden="true"><img class="pet" src="cards/me.webp" alt="Sona Orbit&#x27;s avatar: a curly black dog in round glasses and a hoodie, sitting at a laptop" width="560" height="840" loading="lazy" decoding="async">
-<p class="st">About me</p><h2>Hello.</h2><p class="blurb">I&#x27;m a digital nomad and I work alone. Design, code, the websites and the support inbox are all me. I care about where your data goes, and I fuss over small details.</p>
-<p class="cnote">Every other card is one app I made: tap to turn it over, drag it anywhere, or press shuffle.</p></div>
-</li>
-<li class="card" data-id="rong-zhuyin" style="--i:0">
-<button class="face front" type="button" aria-label="Rong Zhuyin: turn the card over"><img src="cards/rong-zhuyin.webp" alt="Rong Zhuyin 融注音 app card illustration" width="560" height="840" loading="eager" decoding="async"><span class="tag">Rong Zhuyin</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · Mac</p>
-<h2>Rong Zhuyin <span class="zh">融注音</span></h2><p class="blurb">A Zhuyin (Bopomofo) input method for Mac with a built-in decision model.</p><p class="price">Mac · free download from the website</p><p class="cnote">Traditional Chinese · Dachen layout</p>
-<a class="go" href="https://sonaorbit.app/rong-zhuyin/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="parroting" style="--i:1">
-<button class="face front" type="button" aria-label="Parroting: turn the card over"><img src="cards/parroting.webp" alt="Parroting 學舌鳥 app card illustration" width="560" height="840" loading="eager" decoding="async"><span class="tag">Parroting</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · Mac · iPhone</p>
-<h2>Parroting <span class="zh">學舌鳥</span></h2><p class="blurb">Hold a key, speak, and type into any app. The text comes out tidy, and slowly learns your words and tone. Recognition happens on your device.</p><p class="price">Mac: free from the website · iPhone keyboard: paid</p><p class="cnote">繁中 · 简中 · English · 日本語</p>
-<a class="go" href="https://sonaorbit.app/parroting/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="konjac" style="--i:2">
-<button class="face front" type="button" aria-label="Konjac Translate: turn the card over"><img src="cards/konjac.webp" alt="Konjac Translate 翻譯蒟蒻 app card illustration" width="560" height="840" loading="eager" decoding="async"><span class="tag">Konjac Translate</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · iPhone</p>
-<h2>Konjac Translate <span class="zh">翻譯蒟蒻</span></h2><p class="blurb">For travel and work: face-to-face conversation, your own phrase cards, and a translation keyboard.</p><p class="price">Free with ads · Pro available</p>
-<a class="go" href="https://sonaorbit.app/konjac/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="yoga-glow" style="--i:3">
-<button class="face front" type="button" aria-label="Yoga Glow: turn the card over"><img src="cards/yoga-glow.webp" alt="Yoga Glow 瑜光 30 app card illustration" width="560" height="840" loading="eager" decoding="async"><span class="tag">Yoga Glow</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · iPhone</p>
-<h2>Yoga Glow <span class="zh">瑜光 30</span></h2><p class="blurb">Folds a whole yoga class video into about 30 seconds of time-lapse, on your iPhone. Plus a practice timer. Nothing is uploaded.</p><p class="price">Free with ads · US$0.99 removes ads</p>
-<a class="go" href="https://sonaorbit.app/yoga-glow/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="deepstash" style="--i:4">
-<button class="face front" type="button" aria-label="Stashlight: turn the card over"><img src="cards/deepstash.webp" alt="Stashlight 深藏 app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Stashlight</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · iPhone</p>
-<h2>Stashlight <span class="zh">深藏</span></h2><p class="blurb">Home inventory and keepsakes. One photo saves an item, with where it is, how many are left and when it expires.</p><p class="price">Free download · 3 places free</p>
-<a class="go" href="https://sonaorbit.app/deepstash/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="trial-toolbox" style="--i:5">
-<button class="face front" type="button" aria-label="Trial Toolbox: turn the card over"><img src="cards/trial-toolbox.webp" alt="Trial Toolbox 審判工具箱 app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Trial Toolbox</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · Mac · iPhone · iPad</p>
-<h2>Trial Toolbox <span class="zh">審判工具箱</span></h2><p class="blurb">Thirteen case-file tools for lawyers and paralegals in Taiwan: bookmarks, transcripts by speaker, search, exhibit books, de-identification, judgments.</p><p class="price">Mac US$14.99 one-time · iPhone/iPad free with ads</p><p class="cnote">Traditional Chinese only · Taiwan only</p>
-<a class="go" href="https://sonaorbit.app/trial-toolbox/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="shoo" style="--i:6">
-<button class="face front" type="button" aria-label="Shoo! Stickers: turn the card over"><img src="cards/shoo.webp" alt="Shoo! Stickers Shoo app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Shoo! Stickers</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · Mac</p>
-<h2>Shoo! Stickers <span class="zh">Shoo</span></h2><p class="blurb">A hand-drawn sticker book for your Mac desktop. Click a sticker and the windows you chose hide; click again and they’re back.</p><p class="price">Mac App Store</p>
-<a class="go" href="https://sonaorbit.app/shoo/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="boyfriend-cam" style="--i:7">
-<button class="face front" type="button" aria-label="Boyfriend Cam: turn the card over"><img src="cards/boyfriend-cam.webp" alt="Boyfriend Cam 男朋友相機 app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Boyfriend Cam</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · iPhone</p>
-<h2>Boyfriend Cam <span class="zh">男朋友相機</span></h2><p class="blurb">A camera for taking her photo. It coaches you the way a photographer directs a model: one composition move at a time, plus a line to say to her.</p><p class="price">iPhone · iOS 17 or later</p><p class="cnote">11 languages</p>
-<a class="go" href="https://sonaorbit.app/boyfriend-cam/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="guomu" style="--i:8">
-<button class="face front" type="button" aria-label="Guomu: turn the card over"><img src="cards/guomu.webp" alt="Guomu 過目 app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Guomu</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · iPhone</p>
-<h2>Guomu <span class="zh">過目</span></h2><p class="blurb">Opens the files your iPhone can’t: Markdown, HTML, JSON, CSV, ZIP, subtitles, fonts and more.</p><p class="price">Free with ads, up to 10 items · Pro available</p><p class="cnote">10 languages</p>
-<a class="go" href="https://sonaorbit.app/guomu/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="lion-call" style="--i:9">
-<button class="face front" type="button" aria-label="Lion on the Line: turn the card over"><img src="cards/lion-call.webp" alt="Lion on the Line 有獅找你 app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Lion on the Line</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · iPhone · iPad</p>
-<h2>Lion on the Line <span class="zh">有獅找你</span></h2><p class="blurb">For parents.</p><p class="price">iPhone and iPad · iOS 17 or later</p><p class="cnote">9 languages</p>
-<a class="go" href="https://sonaorbit.app/lion-call/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="fudebo" style="--i:10">
-<button class="face front" type="button" aria-label="Fudebo: turn the card over"><img src="cards/fudebo.webp" alt="Fudebo app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Fudebo</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · iPhone</p>
-<h2>Fudebo</h2><p class="blurb">Japanese kana handwriting, nothing else.</p><p class="price">Free: 46 basic hiragana · Pro available</p><p class="cnote">10 languages</p>
-<a class="go" href="https://sonaorbit.app/fudebo/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="chengshi" style="--i:11">
-<button class="face front" type="button" aria-label="Chengshi: turn the card over"><img src="cards/chengshi.webp" alt="Chengshi 乘時 app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Chengshi</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · iPhone</p>
-<h2>Chengshi <span class="zh">乘時</span></h2><p class="blurb">Personal timing with the traditional Chinese calendar.</p><p class="price">Free · Pro for any-day charts, full check-in conclusions and all 17 lessons</p><p class="cnote">App in Traditional Chinese for now</p>
-<a class="go" href="https://sonaorbit.app/chengshi/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="ringside" style="--i:12">
-<button class="face front" type="button" aria-label="Ringside: turn the card over"><img src="cards/ringside.webp" alt="Ringside 圈拍 app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Ringside</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · iPhone</p>
-<h2>Ringside <span class="zh">圈拍</span></h2><p class="blurb">Taiwan&#x27;s court and enforcement-agency property auctions on one map.</p><p class="price">iPhone · Taiwan only · free 21-day trial, then lifetime or subscription</p><p class="cnote">繁中 · English</p>
-<a class="go" href="https://sonaorbit.app/ringside/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="fudo" style="--i:13">
-<button class="face front" type="button" aria-label="Fudo: turn the card over"><img src="cards/fudo.webp" alt="Fudo 不動修行 app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Fudo</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Coming soon · iPhone</p>
-<h2>Fudo <span class="zh">不動修行</span></h2><p class="blurb">A daily steadiness practice, a few minutes at a time. Hold the flame and sit, or practice while you walk, wash up or commute.</p><p class="price">iPhone · pay once, no subscription · coming soon</p><p class="cnote">10 languages</p>
-<a class="go" href="https://sonaorbit.app/fudo/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="pandays" style="--i:14">
-<button class="face front" type="button" aria-label="Pandays: turn the card over"><img src="cards/pandays.webp" alt="Pandays 盼日 app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Pandays</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · iPhone · iPad</p>
-<h2>Pandays <span class="zh">盼日</span></h2><p class="blurb">Countdown and anniversary widgets with your own character.</p><p class="price">iPhone · iPad · Apple Watch · free with ads · remove ads for US$1</p><p class="cnote">9 languages</p>
-<a class="go" href="https://sonaorbit.app/pandays/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="momo-dog" style="--i:15">
-<button class="face front" type="button" aria-label="Momo Dog: turn the card over"><img src="cards/momo-dog.webp" alt="Momo Dog 摸摸狗 app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Momo Dog</span></button>
-<div class="face back" aria-hidden="true"><p class="st">In review · iPhone</p>
-<h2>Momo Dog <span class="zh">摸摸狗</span></h2><p class="blurb">A calming iPhone app: stroke a sleeping dog with your finger.</p><p class="price">iPhone · free with 5 dogs · one-time membership for all 20, no ads</p><p class="cnote">9 languages</p>
-<a class="go" href="https://sonaorbit.app/momo-dog/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="linchi" style="--i:16">
-<button class="face front" type="button" aria-label="Linchi: turn the card over"><img src="cards/linchi.webp" alt="Linchi 臨池 app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Linchi</span></button>
-<div class="face back" aria-hidden="true"><p class="st">In review · iPhone</p>
-<h2>Linchi <span class="zh">臨池</span></h2><p class="blurb">Write any Chinese character as brush calligraphy with your finger.</p><p class="price">iPhone · free with ads, never while you write</p><p class="cnote">10 languages</p>
-<a class="go" href="https://sonaorbit.app/linchi/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="ripstub" style="--i:17">
-<button class="face front" type="button" aria-label="Ripstub: turn the card over"><img src="cards/ripstub.webp" alt="Ripstub 日日 app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Ripstub</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · iPhone</p>
-<h2>Ripstub <span class="zh">日日</span></h2><p class="blurb">Every habit is a ticket. Do it, then pull the stub until it rips.</p><p class="price">iPhone · free with one banner ad · one-time purchase removes it</p><p class="cnote">10 languages</p>
-<a class="go" href="https://sonaorbit.app/ripstub/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="hourblok" style="--i:18">
-<button class="face front" type="button" aria-label="Hourblok: turn the card over"><img src="cards/hourblok.webp" alt="Hourblok 時塊 app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Hourblok</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · iPhone</p>
-<h2>Hourblok <span class="zh">時塊</span></h2><p class="blurb">Geometric clocks for StandBy: 12 faces in big blocks of color, four of them running across both widget slots.</p><p class="price">iPhone · US$1.99, one-time · no ads, no subscription</p><p class="cnote">10 languages</p>
-<a class="go" href="https://sonaorbit.app/hourblok/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="board" style="--i:19">
-<button class="face front" type="button" aria-label="Class Board: turn the card over"><img src="cards/board.webp" alt="Class Board 教室白板 app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Class Board</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · Web</p>
-<h2>Class Board <span class="zh">教室白板</span></h2><p class="blurb">A whiteboard for teaching from a projector: timers, dice, name picker, noise meter, and students voting from their phones.</p><p class="price">Free · in the browser</p><p class="cnote">10 languages</p>
-<a class="go" href="https://board.sonaorbit.app/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card" data-id="ear-for-omi" style="--i:20">
-<button class="face front" type="button" aria-label="Ear for Omi: turn the card over"><img src="cards/ear-for-omi.webp" alt="Ear for Omi app card illustration" width="560" height="840" loading="lazy" decoding="async"><span class="tag">Ear for Omi</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Available · iPhone</p>
-<h2>Ear for Omi</h2><p class="blurb">A third-party iPhone app for the Omi pendant. Recordings go to a server you run and come back as topics, to-dos and memories.</p><p class="price">Taiwan only · US$139, one-time</p>
-<a class="go" href="https://sonaorbit.app/ear-for-omi/">Visit the site <span aria-hidden="true">→</span></a></div>
-</li>
-<li class="card mine" data-id="contact" style="--i:22">
-<button class="face front" type="button" aria-label="Contact · Commissions: turn the card over"><img src="cards/work.webp" alt="Contact · Commissions" width="560" height="840" decoding="async"><span class="tag">say hi · work with me</span></button>
-<div class="face back" aria-hidden="true"><p class="st">Contact · Commissions</p><h2>Say hi.</h2><p class="blurb">I read and reply to every email myself.</p><p class="mail"><span>hello@sonaorbit.app</span><button type="button" class="copy" data-copy="hello@sonaorbit.app">copy</button></p><p class="links"><a href="https://www.threads.com/@sona.orbit.hi">Threads</a> · <a href="https://github.com/sona-orbit">GitHub</a></p><p class="blurb">Have an app in mind? I build native apps for Mac, iPhone and iPad, and take on a few projects at a time.</p><a class="go" href="mailto:hello@sonaorbit.app?subject=Project%20enquiry">Tell me about it <span aria-hidden="true">→</span></a></div>
-</li>
-</ul>
-</div>
-<div class="scrim" id="scrim"></div>
-<section class="guest" id="guest" aria-labelledby="guest-h" data-url="https://script.google.com/macros/s/AKfycbyXL2BKiq1sasfBu2CdUTOkhsfz4v3B0LKKO_QOwmX0T1vSRxnM1448mtomARy5uHdx/exec" hidden>
-<h2 id="guest-h">notes on the table</h2>
-<div class="gnotes" aria-live="polite"></div>
-<form class="gform" id="gform" novalidate>
-<label for="g-text" class="sr">Your note</label><textarea id="g-text" name="text" maxlength="100" rows="3" placeholder="Leave me a note…" required></textarea>
-<label for="g-name" class="sr">Your name (optional)</label><input id="g-name" name="name" maxlength="24" placeholder="your name (optional)" autocomplete="nickname">
-<input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-<div class="grow"><span class="gcount" aria-live="polite">0/100</span><button type="submit">stick it</button></div>
-<p class="gmsg" role="status"></p>
-</form>
-<p class="gfine">Notes are public, and I read each one before it goes up. Please don't write anything private.</p>
-</section>
-<section class="lately" aria-labelledby="lately-h"><h2 id="lately-h">lately</h2><ul><li><span class="k">Diary</span><span><a href="https://sonaorbit.app/blog/chengshi-1-4-zh/">乘時 1.4：小工具、時段提醒，和幾個人一起挑時間</a></span></li><li><span class="k">Diary</span><span><a href="https://sonaorbit.app/blog/chengshi-1-4/">Chengshi 1.4: widgets, reminders, and picking a time together</a></span></li><li><span class="k">New</span><span><a href="#rong-zhuyin">Rong Zhuyin</a> (融注音) is out for Mac: a Zhuyin input method with a built-in model that tells Chinese from English as you type.</span></li><li><span class="k">New</span><span><a href="#ripstub">Ripstub</a> (日日) is on the App Store: habits as tickets you tear off, with a note on the back and a weekly receipt to look back on.</span></li><li><span class="k">Soon</span><span><a href="#linchi">Linchi</a> (臨池) is in App Store review: brush calligraphy with your finger, with ink that really runs dry.</span></li><li><span class="k">Soon</span><span><a href="#momo-dog">Momo Dog</a> (摸摸狗) is in App Store review: stroke a sleeping dog and watch its fur move under your finger.</span></li><li><span class="k">Soon</span><span><a href="#fudo">Fudo</a> (不動修行) is coming to iPhone: a few steady minutes a day, sitting or on the move.</span></li><li><span class="k">New</span><span><a href="#hourblok">Hourblok</a> (時塊) is on the App Store: geometric clocks for StandBy, and a block you put together yourself.</span></li><li><span class="k">New</span><span><a href="#pandays">Pandays</a> (盼日) is on the App Store: countdown widgets for iPhone, iPad and Apple Watch, drawn as your own character.</span></li><li><span class="k">New</span><span><a href="#deepstash">Stashlight</a> (深藏) is on the App Store: one photo saves what you have at home, and a little lamp helps you find it.</span></li><li><span class="k">New</span><span><a href="#chengshi">Chengshi</a> (乘時) is on the App Store: tomorrow&#x27;s energy and the good hours, on the traditional Chinese calendar.</span></li><li><span class="k">New</span><span><a href="https://sonaorbit.app/konjac/blog/iphone-translation-keyboard/">Konjac Translate’s translation keyboard</a>: write the reply in your own language first, then pick a casual, polite or concise phrasing.</span></li><li><span class="k">New</span><span><a href="#fudebo">Fudebo</a> is on the App Store: Japanese kana handwriting practice that checks every stroke.</span></li><li><span class="k">New</span><span><a href="#lion-call">Lion on the Line</a> is on the App Store: animal-village characters that phone your child.</span></li><li><span class="k">New</span><span><a href="#guomu">Guomu</a> is out for iPhone: it opens the files your iPhone can’t.</span></li><li><span class="k">New</span><span><a href="#boyfriend-cam">Boyfriend Cam</a> is on the App Store for iPhone.</span></li><li><span class="k">New</span><span><a href="#trial-toolbox">Trial Toolbox</a> is out for Mac, iPhone and iPad, in Traditional Chinese for Taiwan.</span></li><li><span class="k">New</span><span><a href="#shoo">Shoo! Stickers</a> is on the Mac App Store.</span></li><li><span class="k">New</span><span><a href="https://sonaorbit.app/chaohaoyue/">Chaohaoyue</a>&#x27;s website is up. It handles LINE booking for clinics.</span></li></ul></section>
-<!--latest-root:start--><section class="lr" aria-labelledby="lr-h"><style>.lr{max-width:980px;margin:36px auto 8px;padding:0 20px;font:400 .95rem/1.5 system-ui,-apple-system,'PingFang TC','Noto Sans TC',sans-serif;text-align:left}.lr h2{font:600 1.05rem/1.3 system-ui,-apple-system,'PingFang TC',sans-serif;margin:0 0 10px;letter-spacing:0}.lr ul{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:28px}.lr li{break-inside:avoid;padding:5px 0;border-bottom:1px solid rgba(128,128,128,.25)}.lr a{color:inherit;text-decoration:none}.lr a:hover{text-decoration:underline}.lr time{opacity:.6;font-size:.8rem;margin-right:8px;font-variant-numeric:tabular-nums}</style><h2 id="lr-h">New guides · 最新文章</h2><ul><li><time datetime="2026-12-03">12-03</time><a href="/konjac/zh-Hant/blog/translation-keyboard-privacy/" hreflang="zh-Hant" lang="zh-Hant">翻譯鍵盤會偷看我打的字嗎？翻譯蒟蒻鍵盤讀什麼、送到哪裡 | 翻譯蒟蒻</a></li><li><time datetime="2026-12-03">12-03</time><a href="/konjac/zh-Hant/blog/keyboard-full-access/" hreflang="zh-Hant" lang="zh-Hant">翻譯鍵盤要不要開「允許完整取用」？開與不開差在哪 | 翻譯蒟蒻</a></li><li><time datetime="2026-12-03">12-03</time><a href="/konjac/zh-Hant/blog/delete-iphone-translation-languages/" hreflang="zh-Hant" lang="zh-Hant">iPhone 翻譯語言包怎麼刪除？語音包、翻譯包分開刪，沒 Wi‑Fi 怎麼下載 | 翻譯蒟蒻</a></li><li><time datetime="2026-12-03">12-03</time><a href="/chengshi/blog/qimen-direction-iphone-compass/" hreflang="zh-Hant" lang="zh-Hant">奇門遁甲方位怎麼看？八方度數表與 iPhone 指南針用法 | 乘時</a></li><li><time datetime="2026-12-03">12-03</time><a href="/blog/goldstash-zh/" hreflang="zh-Hant" lang="zh-Hant">藏金：把每一件金飾記下來，知道現在賣掉大約拿回多少 — Sona Orbit</a></li><li><time datetime="2026-12-03">12-03</time><a href="/blog/class-board-zh/" hreflang="zh-Hant" lang="zh-Hant">教室白板：給教室大螢幕用的免費白板 — Sona Orbit</a></li><li><time datetime="2026-12-03">12-03</time><a href="/blog/chengshi-compass-zh/" hreflang="zh-Hant" lang="zh-Hant">轉手機就好：乘時 1.2 的指南針 — Sona Orbit</a></li><li><time datetime="2026-12-03">12-03</time><a href="/blog/chengshi-1-4-zh/" hreflang="zh-Hant" lang="zh-Hant">乘時 1.4：小工具、時段提醒，和幾個人一起挑時間 — Sona Orbit</a></li><li><time datetime="2026-12-03">12-03</time><a href="/blog/goldstash/" hreflang="en" lang="en">Goldstash: log every piece of gold jewelry and know what it would fetch today — Sona Orbit</a></li><li><time datetime="2026-12-03">12-03</time><a href="/blog/class-board/" hreflang="en" lang="en">Class Board: a free board for the classroom screen — Sona Orbit</a></li><li><time datetime="2026-12-03">12-03</time><a href="/blog/chengshi-compass/" hreflang="en" lang="en">Turn the phone, not the map — Sona Orbit</a></li><li><time datetime="2026-12-03">12-03</time><a href="/blog/chengshi-1-4/" hreflang="en" lang="en">Chengshi 1.4: widgets, reminders, and picking a time together — Sona Orbit</a></li><li><time datetime="2026-12-02">12-02</time><a href="/chengshi/blog/qimen-yin-yang-dun-ju-table/" hreflang="zh-Hant" lang="zh-Hant">奇門遁甲局數怎麼定？二十四節氣局數表、陽遁陰遁、拆補與置閏 | 乘時</a></li><li><time datetime="2026-12-02">12-02</time><a href="/chengshi/blog/qimen-nine-stars-eight-spirits/" hreflang="zh-Hant" lang="zh-Hant">奇門遁甲九星與八神：意思、吉凶分級、陽遁陰遁排法差在哪 | 乘時</a></li></ul></section><!--latest-root:end-->
-<footer>made by hand, one card at a time · <a href="/all/">all apps · App 列表</a> · <a href="https://res.sonaorbit.app/">resources · 資源區</a> · <a href="https://res.sonaorbit.app/tools/">tools · 工具</a> · <a href="/pages/">all pages · 全部頁面</a> · <a href="/search/">search articles · 搜尋文章</a> · <a href="/blog/">work diary</a> · <a href="/about/">about</a> · <a href="/privacy/">privacy</a> · <a href="mailto:hello@sonaorbit.app">hello@sonaorbit.app</a> · <a href="https://www.threads.com/@sona.orbit.hi">Threads</a> · <a href="https://github.com/sona-orbit">GitHub</a></footer>
-
-<script>
+<header class="top"><a class="brand" href="/"><b>Sona Orbit</b><small>independent studio</small></a><nav class="nav" aria-label="Main"><a href="/all/">Apps &amp; tools</a><a href="https://res.sonaorbit.app/">Resources ↗</a><a href="/blog/">Writing</a><a href="/about/">About</a><a class="work" href="/about/#work">Work with me</a></nav><details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="/all/">Apps &amp; tools</a><a href="https://res.sonaorbit.app/">Resources ↗</a><a href="/blog/">Writing</a><a href="/about/">About</a><a class="work" href="/about/#work">Work with me</a></nav></details></header><main><section class="hero"><h1>Small, useful things, made one at a time.</h1><p class="hint">a mess on the table · drag them around · tap a card to turn it over</p></section><div class="ctrl" hidden><div class="modes" role="group" aria-label="How to lay out the cards"><button type="button" data-mode="deck" aria-pressed="false">deck</button><button type="button" data-mode="spread" aria-pressed="false">spread</button><button type="button" data-mode="orbit" aria-pressed="false">orbit</button><button type="button" data-mode="pile" aria-pressed="true">pile</button></div><div class="acts"><button type="button" class="deal" data-act="deal" data-deck hidden>deal one</button><button type="button" data-act="cut" data-deck hidden>cut</button><button type="button" data-act="shuffle">shuffle</button><button type="button" data-act="gather" data-deck hidden>gather</button></div><div class="filters" role="group" aria-label="Show apps for"><button type="button" class="pill" data-filter="all" aria-pressed="true">All</button><button type="button" class="pill" data-filter="iphone" aria-pressed="false">iPhone &amp; iPad</button><button type="button" class="pill" data-filter="mac" aria-pressed="false">Mac</button><button type="button" class="pill" data-filter="web" aria-pressed="false">Web</button></div></div><div class="wrap"><ul class="table" id="table">
+<li class="card" data-id="me" data-p="Sona Orbit" aria-label="John &amp; Momo"><div class="flip"><div class="face front"><img src="/cards/me.webp" alt="John &amp; Momo card illustration" width="560" height="840" draggable="false" fetchpriority="high" decoding="async"><span class="lab">John &amp; Momo</span></div><div class="face back"><span class="pf">Sona Orbit</span><h2>John &amp; Momo</h2><span class="zh">約翰與狗</span><p>The person (and dog) making all of this.</p><a href="/about/">About me →</a></div></div></li>
+<li class="card" data-id="rong-zhuyin" data-p="Mac" aria-label="Rong Zhuyin"><div class="flip"><div class="face front"><img src="/cards/rong-zhuyin.webp" alt="Rong Zhuyin card illustration" width="560" height="840" draggable="false" fetchpriority="high" decoding="async"><span class="lab">Rong Zhuyin</span></div><div class="face back"><span class="pf">Mac</span><h2>Rong Zhuyin</h2><span class="zh">融注音</span><p>Zhuyin input that tells Chinese from English as you type.</p><a href="/rong-zhuyin/">Visit →</a></div></div></li>
+<li class="card" data-id="parroting" data-p="Mac · iPhone" aria-label="Parroting"><div class="flip"><div class="face front"><img src="/cards/parroting.webp" alt="Parroting card illustration" width="560" height="840" draggable="false" fetchpriority="high" decoding="async"><span class="lab">Parroting</span></div><div class="face back"><span class="pf">Mac · iPhone</span><h2>Parroting</h2><span class="zh">學舌鳥</span><p>Hold a key, speak, and type into any app.</p><a href="/parroting/">Visit →</a></div></div></li>
+<li class="card" data-id="konjac" data-p="iPhone" aria-label="Konjac Translate"><div class="flip"><div class="face front"><img src="/cards/konjac.webp" alt="Konjac Translate card illustration" width="560" height="840" draggable="false" fetchpriority="high" decoding="async"><span class="lab">Konjac Translate</span></div><div class="face back"><span class="pf">iPhone</span><h2>Konjac Translate</h2><span class="zh">翻譯蒟蒻</span><p>Face-to-face conversation, phrase cards and a translation keyboard.</p><a href="/konjac/">Visit →</a></div></div></li>
+<li class="card" data-id="yoga-glow" data-p="iPhone" aria-label="Yoga Glow"><div class="flip"><div class="face front"><img src="/cards/yoga-glow.webp" alt="Yoga Glow card illustration" width="560" height="840" draggable="false" fetchpriority="high" decoding="async"><span class="lab">Yoga Glow</span></div><div class="face back"><span class="pf">iPhone</span><h2>Yoga Glow</h2><span class="zh">瑜光 30</span><p>Folds a yoga class video into about 30 seconds of time-lapse.</p><a href="/yoga-glow/">Visit →</a></div></div></li>
+<li class="card" data-id="deepstash" data-p="iPhone" aria-label="Stashlight"><div class="flip"><div class="face front"><img src="/cards/deepstash.webp" alt="Stashlight card illustration" width="560" height="840" draggable="false" fetchpriority="high" decoding="async"><span class="lab">Stashlight</span></div><div class="face back"><span class="pf">iPhone</span><h2>Stashlight</h2><span class="zh">深藏</span><p>Home inventory and keepsakes: one photo saves an item.</p><a href="/deepstash/">Visit →</a></div></div></li>
+<li class="card" data-id="trial-toolbox" data-p="Mac · iPhone · iPad" aria-label="Trial Toolbox"><div class="flip"><div class="face front"><img src="/cards/trial-toolbox.webp" alt="Trial Toolbox card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Trial Toolbox</span></div><div class="face back"><span class="pf">Mac · iPhone · iPad</span><h2>Trial Toolbox</h2><span class="zh">審判工具箱</span><p>Case-file tools for lawyers and paralegals in Taiwan.</p><a href="/trial-toolbox/">Visit →</a></div></div></li>
+<li class="card" data-id="shoo" data-p="Mac" aria-label="Shoo! Stickers"><div class="flip"><div class="face front"><img src="/cards/shoo.webp" alt="Shoo! Stickers card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Shoo! Stickers</span></div><div class="face back"><span class="pf">Mac</span><h2>Shoo! Stickers</h2><span class="zh">Shoo</span><p>Click a sticker and the windows you chose hide.</p><a href="/shoo/">Visit →</a></div></div></li>
+<li class="card" data-id="boyfriend-cam" data-p="iPhone" aria-label="Boyfriend Cam"><div class="flip"><div class="face front"><img src="/cards/boyfriend-cam.webp" alt="Boyfriend Cam card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Boyfriend Cam</span></div><div class="face back"><span class="pf">iPhone</span><h2>Boyfriend Cam</h2><span class="zh">男朋友相機</span><p>Coaches you one composition move at a time.</p><a href="/boyfriend-cam/">Visit →</a></div></div></li>
+<li class="card" data-id="guomu" data-p="iPhone" aria-label="Guomu"><div class="flip"><div class="face front"><img src="/cards/guomu.webp" alt="Guomu card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Guomu</span></div><div class="face back"><span class="pf">iPhone</span><h2>Guomu</h2><span class="zh">過目</span><p>Opens the files your iPhone can’t.</p><a href="/guomu/">Visit →</a></div></div></li>
+<li class="card" data-id="lion-call" data-p="iPhone · iPad" aria-label="Lion on the Line"><div class="flip"><div class="face front"><img src="/cards/lion-call.webp" alt="Lion on the Line card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Lion on the Line</span></div><div class="face back"><span class="pf">iPhone · iPad</span><h2>Lion on the Line</h2><span class="zh">有獅找你</span><p>A character phones your child to ask for help.</p><a href="/lion-call/">Visit →</a></div></div></li>
+<li class="card" data-id="fudebo" data-p="iPhone" aria-label="Fudebo"><div class="flip"><div class="face front"><img src="/cards/fudebo.webp" alt="Fudebo card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Fudebo</span></div><div class="face back"><span class="pf">iPhone</span><h2>Fudebo</h2><span class="zh">筆寶</span><p>Japanese kana handwriting, checked stroke by stroke.</p><a href="/fudebo/">Visit →</a></div></div></li>
+<li class="card" data-id="chengshi" data-p="iPhone" aria-label="Chengshi"><div class="flip"><div class="face front"><img src="/cards/chengshi.webp" alt="Chengshi card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Chengshi</span></div><div class="face back"><span class="pf">iPhone</span><h2>Chengshi</h2><span class="zh">乘時</span><p>Personal timing with the traditional Chinese calendar.</p><a href="/chengshi/">Visit →</a></div></div></li>
+<li class="card" data-id="ringside" data-p="iPhone" aria-label="Ringside"><div class="flip"><div class="face front"><img src="/cards/ringside.webp" alt="Ringside card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Ringside</span></div><div class="face back"><span class="pf">iPhone</span><h2>Ringside</h2><span class="zh">圈拍</span><p>Taiwan’s property auctions on one map.</p><a href="/ringside/">Visit →</a></div></div></li>
+<li class="card" data-id="fudo" data-p="iPhone" aria-label="Fudo"><div class="flip"><div class="face front"><img src="/cards/fudo.webp" alt="Fudo card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Fudo</span></div><div class="face back"><span class="pf">iPhone · Coming soon</span><h2>Fudo</h2><span class="zh">不動修行</span><p>A few steady minutes a day, sitting or on the move.</p><a href="/fudo/">Visit →</a></div></div></li>
+<li class="card" data-id="pandays" data-p="iPhone · iPad" aria-label="Pandays"><div class="flip"><div class="face front"><img src="/cards/pandays.webp" alt="Pandays card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Pandays</span></div><div class="face back"><span class="pf">iPhone · iPad</span><h2>Pandays</h2><span class="zh">盼日</span><p>Countdown widgets with your own character.</p><a href="/pandays/">Visit →</a></div></div></li>
+<li class="card" data-id="momo-dog" data-p="iPhone" aria-label="Momo Dog"><div class="flip"><div class="face front"><img src="/cards/momo-dog.webp" alt="Momo Dog card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Momo Dog</span></div><div class="face back"><span class="pf">iPhone · In review</span><h2>Momo Dog</h2><span class="zh">摸摸狗</span><p>Pet a sleeping dog before bed.</p><a href="/momo-dog/">Visit →</a></div></div></li>
+<li class="card" data-id="linchi" data-p="iPhone" aria-label="Linchi"><div class="flip"><div class="face front"><img src="/cards/linchi.webp" alt="Linchi card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Linchi</span></div><div class="face back"><span class="pf">iPhone · In review</span><h2>Linchi</h2><span class="zh">臨池</span><p>Brush calligraphy with your finger.</p><a href="/linchi/">Visit →</a></div></div></li>
+<li class="card" data-id="ripstub" data-p="iPhone" aria-label="Ripstub"><div class="flip"><div class="face front"><img src="/cards/ripstub.webp" alt="Ripstub card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Ripstub</span></div><div class="face back"><span class="pf">iPhone</span><h2>Ripstub</h2><span class="zh">日日</span><p>Every habit is a ticket. Do it, then pull the stub.</p><a href="/ripstub/">Visit →</a></div></div></li>
+<li class="card" data-id="hourblok" data-p="iPhone" aria-label="Hourblok"><div class="flip"><div class="face front"><img src="/cards/hourblok.webp" alt="Hourblok card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Hourblok</span></div><div class="face back"><span class="pf">iPhone</span><h2>Hourblok</h2><span class="zh">時塊</span><p>Geometric clocks for StandBy.</p><a href="/hourblok/">Visit →</a></div></div></li>
+<li class="card" data-id="board" data-p="Web" aria-label="Class Board"><div class="flip"><div class="face front"><img src="/cards/board.webp" alt="Class Board card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Class Board</span></div><div class="face back"><span class="pf">Web</span><h2>Class Board</h2><span class="zh">教室白板</span><p>A whiteboard for teaching from a projector.</p><a href="https://board.sonaorbit.app/">Visit →</a></div></div></li>
+<li class="card" data-id="ear-for-omi" data-p="iPhone" aria-label="Ear for Omi"><div class="flip"><div class="face front"><img src="/cards/ear-for-omi.webp" alt="Ear for Omi card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">Ear for Omi</span></div><div class="face back"><span class="pf">iPhone</span><h2>Ear for Omi</h2><span class="zh">&nbsp;</span><p>What your pendant hears becomes your day.</p><a href="/ear-for-omi/">Visit →</a></div></div></li>
+<li class="card" data-id="goldstash" data-p="iPhone" aria-label="Goldstash"><div class="flip"><div class="face front"><span class="draw">card still being drawn</span><span class="lab">Goldstash</span></div><div class="face back"><span class="pf">iPhone · In review</span><h2>Goldstash</h2><span class="zh">藏金</span><p>A gold jewelry log: what you paid, and what it’s worth now.</p><a href="/goldstash/">Visit →</a></div></div></li>
+<li class="card work" data-id="work" data-p="hello@sonaorbit.app" aria-label="say hi · work with me"><div class="flip"><div class="face front"><img src="/cards/work.webp" alt="say hi · work with me card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="lab">say hi · work with me</span></div><div class="face back"><span class="pf">hello@sonaorbit.app</span><h2>say hi · work with me</h2><span class="zh">合作</span><p>Apps, internal tools and AI workflows for your team.</p><a href="/about/#work">Get in touch →</a></div></div></li>
+</ul></div></main><footer class="hfoot"><span>One person, one dog. <a href="/about/">About the studio, lately &amp; notes →</a></span><span><a href="mailto:hello@sonaorbit.app">hello@sonaorbit.app</a><a href="https://x.com/SonaOrbit">X @SonaOrbit</a><a href="/all/">All apps</a><a href="/blog/">Writing</a><a href="/privacy/">Privacy</a></span></footer><script>
 (() => {
-  document.documentElement.classList.add('js');
-  const deck = document.getElementById('deck'), scrim = document.getElementById('scrim');
-  const cards = [...deck.children], still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const tools = document.querySelector('.tools');
-  tools.hidden = false; document.querySelector('.howto').hidden = false;
-  let view = 'spread', z = 10, open = null;
-
-  function layout(shuffle) {
-    const W = deck.clientWidth, narrow = W < 720, cw = cards[0].offsetWidth;
-    const others = cards.filter(c => !c.classList.contains('me') && !c.classList.contains('mine'));
-    const mine = cards.filter(c => c.classList.contains('mine'));
-    if (shuffle) others.sort(() => Math.random() - .5);
-    const me = cards.find(c => c.classList.contains('me'));
-    if (narrow) {               // phone: a loose two-column pile
-      const rows = Math.ceil(cards.length / 2), gapY = cw * 1.56;
-      deck.style.setProperty('--h', (rows * gapY + cw * .6) + 'px');
-      [me, ...mine, ...others].forEach((c, i) => {
-        const col = i % 2, row = Math.floor(i / 2);
-        place(c, (col ? 1 : -1) * cw * .56 + (Math.random() - .5) * 10, (row - (rows - 1) / 2) * gapY, (Math.random() - .5) * 14, i);
+  const T = document.getElementById('table'); if (!T || !window.ResizeObserver) return;
+  const els = [...T.children], N = els.length, ids = els.map(e => e.dataset.id), plats = els.map(e => e.dataset.p || '');
+  const ROT = [-2.2, 1.4, -0.8, 2.4, -1.6, 0.6, -2.6, 1.8, -0.4, 2, -1.2, 0.9, -2, 1.5, -0.7, 2.3, -1.8, 0.5, -2.4, 1.1, -1, 2.6, -1.5, 0.8], still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const HINTS = { deck: 'tap the deck to deal a card · cut it · give it a riffle shuffle', spread: 'tap a card to turn it over · drag them around',
+                  orbit: 'everything, in orbit · tap a card to turn it over', pile: 'a mess on the table · drag them around · tap a card to turn it over' };
+  const me = ids.indexOf('me'), work = ids.indexOf('work');
+  const S = { mode: 'pile', order: [...ids.keys()].filter(i => i !== me).concat(me), dealt: [], anim: null, seed: 7, over: {}, filter: 'all', pos: {}, z: {}, top: 300, W: 0 };
+  const $ = s => document.querySelector(s), hint = $('.hint'), acts = document.querySelectorAll('[data-deck]');
+  const rng = seed => { let s = seed >>> 0; return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296; };
+  const timers = []; const later = (ms, f) => timers.push(setTimeout(f, still ? 0 : ms));
+  const stack = () => S.order.filter(i => !S.dealt.includes(i));
+  function match(p) { const f = S.filter; return f === 'all' || (f === 'iphone' ? /iPhone|iPad/.test(p) : f === 'mac' ? /Mac/.test(p) : /Web/.test(p)); }
+  function layout(W) {
+    const mobile = W < 700, gap = mobile ? 12 : 20, cols = mobile ? 3 : 8, rows = Math.ceil(N / cols);
+    let cw = (W - gap * (cols - 1)) / cols, ch = cw * 1.5; const out = {};
+    if (S.mode === 'deck') {
+      cw = mobile ? cw * .95 : cw * 1.15; ch = cw * 1.5;
+      const H = mobile ? W * 2.1 : Math.max(720, W * .6), cx = W / 2, cy = H / 2, rx = (W - cw) / 2, ry = (H - ch) / 2;
+      const st = stack(), half = Math.floor(st.length / 2);
+      st.forEach((i, k) => {
+        let x = cx - cw / 2 + k * .35, y = cy - ch / 2 - k * .9, rot = ((i * 37) % 7 - 3) * .7;
+        if (S.anim === 'split') { const L = k < half; x += (L ? -1 : 1) * cw * .62; y += 12; rot += L ? -7 : 7; }
+        if (S.anim === 'cut' && k >= half) { x += cw * .78; y -= 26; rot += 9; }
+        out[i] = { x, y, rot, z: 10 + k, delay: S.anim === 'merge' ? k * 22 : 0 };
       });
-    } else {                    // desk: a ring around "This is Sona Orbit"
-      const ch = cw * 1.5, rx = Math.min(W * .44, cw * 3.1), ry = ch * 1.4;
-      deck.style.setProperty('--h', (ry * 2 + ch + 40) + 'px');
-      // the two cards about me, side by side in the middle
-      [me, ...mine].forEach((c, k) => {
-        const t = k - (mine.length) / 2;
-        place(c, t * cw * 1.08, Math.abs(t) * 8, t * 6 + (Math.random() - .5) * 3, k);
-        c.style.setProperty('--z', c === me ? 6 : 2 + k);
-      });
-      others.forEach((c, i) => {
-        const a = (i / others.length) * Math.PI * 2 - Math.PI / 2 - Math.PI / others.length;
-        place(c, Math.cos(a) * rx, Math.sin(a) * ry, Math.cos(a) * 16 + (Math.random() - .5) * 8, i + 1);
-      });
+      S.dealt.forEach((i, k) => { const a = (k / N) * Math.PI * 2 - Math.PI / 2; out[i] = { x: cx + Math.cos(a) * rx - cw / 2, y: cy + Math.sin(a) * ry - ch / 2, rot: Math.cos(a) * 9, z: 100 + k }; });
+      return { out, cw, ch, H, left: st.length };
     }
+    if (S.mode === 'spread') {
+      S.order.forEach((i, k) => { out[i] = { x: (k % cols) * (cw + gap), y: Math.floor(k / cols) * (ch + gap), rot: ROT[i % ROT.length] }; });
+      return { out, cw, ch, H: rows * ch + (rows - 1) * gap + 12 };
+    }
+    if (S.mode === 'orbit') {
+      cw = mobile ? cw * .78 : cw * .9; ch = cw * 1.5;
+      const H = mobile ? W * 2.1 : Math.max(760, W * .62), cx = W / 2, cy = H / 2, rx = (W - cw) / 2, ry = (H - ch) / 2;
+      const ring = S.order.filter(i => i !== me && i !== work);
+      ring.forEach((i, k) => { const a = (k / ring.length) * Math.PI * 2 - Math.PI / 2; out[i] = { x: cx + Math.cos(a) * rx - cw / 2, y: cy + Math.sin(a) * ry - ch / 2, rot: Math.cos(a) * (mobile ? 6 : 10) }; });
+      out[me] = { x: cx - cw - gap / 2, y: cy - ch / 2, rot: -3 }; out[work] = { x: cx + gap / 2, y: cy - ch / 2, rot: 2.5 };
+      return { out, cw, ch, H };
+    }
+    const H = mobile ? 980 : 640, r = rng(S.seed);
+    S.order.forEach(i => { out[i] = { x: r() * (W - cw), y: r() * (H - ch), rot: (r() - .5) * 28 }; });
+    return { out, cw, ch, H };
   }
-  function place(c, x, y, r, i) {
-    c.dataset.x = x; c.dataset.y = y; c.dataset.r = r;
-    c.style.setProperty('--x', x + 'px'); c.style.setProperty('--y', y + 'px'); c.style.setProperty('--r', r + 'deg');
-    c.style.transitionDelay = still ? '0s' : (i * 0.05) + 's';
-  }
-  function deal(shuffle) {     // gather at the centre, then spread out
-    close();
-    if (!still) cards.forEach(c => { c.style.transitionDelay = '0s'; c.style.setProperty('--x', '0px'); c.style.setProperty('--y', '0px'); c.style.setProperty('--r', ((Math.random() - .5) * 10) + 'deg'); });
-    requestAnimationFrame(() => setTimeout(() => layout(shuffle), still ? 0 : 380));
-  }
-  function setView(v) {
-    view = v; close();
-    tools.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === v));
-    deck.classList.toggle('spread', v === 'spread'); deck.classList.toggle('list', v === 'list');
-    cards.forEach(c => { c.classList.remove('flipped'); c.querySelector('.back').setAttribute('aria-hidden', v === 'spread'); });
-    if (v === 'spread') deal(false);
-  }
-  function openCard(c) {
-    if (open && open !== c) close();
-    open = c; c.style.transitionDelay = '0s';
-    const r = c.getBoundingClientRect(), vw = document.documentElement.clientWidth, vh = innerHeight, w = c.offsetWidth, h = c.offsetHeight;
-    const s = Math.min(2.1, (vw - 32) / w, (vh - 110) / h);
-    const cx = +c.dataset.x + vw / 2 - (r.left + r.width / 2), cy = +c.dataset.y + vh / 2 - (r.top + r.height / 2);
-    c.style.setProperty('--ox', cx + 'px'); c.style.setProperty('--oy', cy + 'px'); c.style.setProperty('--os', s);
-    c.classList.add('open'); scrim.classList.add('on');
-    setTimeout(() => { c.classList.add('flipped'); c.querySelector('.back').setAttribute('aria-hidden', 'false'); c.querySelector('.back a, .back button')?.focus({ preventScroll: true }); }, still ? 0 : 260);
-  }
-  function close() {
-    if (!open) return;
-    const c = open; open = null;
-    c.classList.remove('flipped'); c.querySelector('.back').setAttribute('aria-hidden', 'true');
-    setTimeout(() => c.classList.remove('open'), still ? 0 : 200);
-    scrim.classList.remove('on');
-  }
-  // drag + tap
-  cards.forEach(c => {
-    const f = c.querySelector('.front');
-    let sx, sy, ox, oy, moved = false, down = false;
-    f.addEventListener('pointerdown', e => {
-      if (view !== 'spread' || c.classList.contains('open')) return;
-      down = true; moved = false; sx = e.clientX; sy = e.clientY; ox = +c.dataset.x; oy = +c.dataset.y;
-      f.setPointerCapture(e.pointerId); c.style.setProperty('--z', ++z);
+  function render() {
+    const W = S.W || T.clientWidth, { out, cw, ch, H, left } = layout(W);
+    T.style.height = H + 'px'; T.style.setProperty('--cw', cw + 'px');
+    els.forEach((el, i) => {
+      const id = ids[i], o = out[i], p = S.pos[id] || o, drag = S.drag && S.drag.id === id, over = !!S.over[id];
+      el.style.left = p.x + 'px'; el.style.top = p.y + 'px'; el.style.width = cw + 'px'; el.style.height = ch + 'px';
+      el.style.transform = 'rotate(' + (drag || over ? 0 : o.rot) + 'deg)';
+      el.style.zIndex = drag ? 999 : (S.pos[id] || o.z == null ? (S.z[id] || 1) : o.z);
+      el.style.transitionDelay = (o.delay || 0) + 'ms';
+      el.classList.toggle('dim', !match(plats[i])); el.classList.toggle('drag', !!drag); el.classList.toggle('over', over);
+      el.querySelector('.back').inert = !over; el.setAttribute('aria-pressed', over);
     });
-    f.addEventListener('pointermove', e => {
-      if (!down) return;
-      const dx = e.clientX - sx, dy = e.clientY - sy;
-      if (!moved && Math.hypot(dx, dy) < 6) return;
-      moved = true; c.classList.add('dragging');
-      c.dataset.x = ox + dx; c.dataset.y = oy + dy;
-      c.style.setProperty('--x', (ox + dx) + 'px'); c.style.setProperty('--y', (oy + dy) + 'px');
-    });
-    const up = () => { if (!down) return; down = false; c.classList.remove('dragging'); };
-    f.addEventListener('pointerup', up); f.addEventListener('pointercancel', up);
-    f.addEventListener('click', () => {
-      if (moved) { moved = false; return; }
-      if (view === 'list') { const g = c.querySelector('.go'); if (g) location.href = g.href; return; }
-      c.classList.contains('open') ? close() : openCard(c);
-    });
-    c.querySelector('.back').addEventListener('click', e => { if (!e.target.closest('a,button')) close(); });
-  });
-  scrim.addEventListener('click', close);
-  deck.querySelectorAll('.copy').forEach(b => b.addEventListener('click', e => {
-    e.stopPropagation();
-    const done = () => { b.textContent = 'copied'; setTimeout(() => b.textContent = 'copy', 1600); };
-    const pick = () => { const r = document.createRange(); r.selectNodeContents(b.previousElementSibling); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
-    try { navigator.clipboard.writeText(b.dataset.copy).then(done, pick); } catch (_) { pick(); }
-  }));
-  const alias = { about: 'me', work: 'contact' };            // the four cards about me became two (11-16)
-  const byHash = h => { h = decodeURIComponent(h); h = alias[h] || h; return cards.find(x => x.dataset.id === h); };
-  addEventListener('hashchange', () => {
-    const c = byHash(location.hash.slice(1));
-    if (!c) return;
-    if (view !== 'spread') setView('spread');
-    deck.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'center' });
-    setTimeout(() => openCard(c), still ? 0 : 500);
-  });
-  addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
-  tools.querySelectorAll('[data-view]').forEach(b => b.onclick = () => setView(b.dataset.view));
-  tools.querySelector('[data-shuffle]').onclick = () => { if (view !== 'spread') setView('spread'); deal(true); };
-  let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => view === 'spread' && layout(false), 150); });
-  setView(new URLSearchParams(location.search).get('view') === 'list' ? 'list' : 'spread');
-  const want = decodeURIComponent(location.hash.slice(1));      // #parroting opens that card (shareable)
-  const wc = want && byHash(want);
-  if (wc) setTimeout(() => openCard(wc), still ? 0 : 1700);
-})();
-// Visitors' sticky notes: read the shown ones, post a new one (it shows after John reads it).
-(() => {
-  const g = document.getElementById('guest');
-  if (!g || !g.dataset.url || !window.fetch) return;
-  g.hidden = false;
-  const url = g.dataset.url, box = g.querySelector('.gnotes'), f = document.getElementById('gform');
-  const ta = f.querySelector('textarea'), nm = f.querySelector('[name=name]'), msg = f.querySelector('.gmsg'), cnt = f.querySelector('.gcount');
-  const store = { get(k) { try { return localStorage.getItem(k); } catch (_) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (_) {} } };
-  let visitor = store.get('so-visitor');
-  if (!visitor) { visitor = Math.random().toString(36).slice(2) + Date.now().toString(36); store.set('so-visitor', visitor); }
-  let mine = []; try { mine = JSON.parse(store.get('so-mine') || '[]'); } catch (_) {}
-  const note = (n, wait) => {
-    const d = document.createElement('div'); d.className = 'gnote';
-    const p = document.createElement('p'); p.style.margin = 0; p.textContent = n.text; d.append(p);
-    const by = document.createElement('span'); by.className = wait ? 'wait' : 'by';
-    by.textContent = wait ? 'waiting for me to read it' : '— ' + (n.name || 'someone') + (n.date ? ', ' + n.date : '');
-    d.append(by); return d;
-  };
-  function render(shown) {
-    box.textContent = '';
-    const ids = new Set(shown.map(n => n.id));
-    mine = mine.filter(n => !ids.has(n.id)); store.set('so-mine', JSON.stringify(mine));
-    mine.forEach(n => box.append(note(n, true)));
-    shown.forEach(n => box.append(note(n, false)));
+    hint.textContent = S.mode === 'deck' ? (left ? HINTS.deck : 'all dealt · tap a card to turn it over, or gather them up') : HINTS[S.mode];
+    document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === S.mode));
+    document.querySelectorAll('[data-filter]').forEach(b => b.setAttribute('aria-pressed', b.dataset.filter === S.filter));
+    acts.forEach(b => b.hidden = S.mode !== 'deck');
   }
-  render([]);
-  fetch(url).then(r => r.json()).then(j => render(j.notes || [])).catch(() => {});
-  ta.addEventListener('input', () => { cnt.textContent = ta.value.length + '/100'; });
-  f.addEventListener('submit', e => {
-    e.preventDefault();
-    const text = ta.value.trim();
-    if (!text) { msg.textContent = 'Write something first.'; ta.focus(); return; }
-    const btn = f.querySelector('button'); btn.disabled = true; msg.textContent = 'Sticking it on…';
-    fetch(url, { method: 'POST', body: JSON.stringify({ text, name: nm.value.trim(), visitor, hp: f.hp.value, lang: navigator.language }) })
-      .then(r => r.json()).then(j => {
-        if (j.ok) {
-          mine.unshift({ id: j.id, text, name: nm.value.trim() }); store.set('so-mine', JSON.stringify(mine.slice(0, 5)));
-          box.prepend(note({ text }, !j.shown)); ta.value = ''; cnt.textContent = '0/100';
-          msg.textContent = j.shown ? 'Stuck! Thank you.' : 'Stuck! It goes up for everyone after I read it.';
-        } else msg.textContent = { rate: "That's a lot of notes for one hour. Try again later.", link: "Links can't go on a note.", empty: 'Write something first.' }[j.error] || "The note didn't stick. Try again in a moment.";
-      }).catch(() => { msg.textContent = "The note didn't stick. Try again in a moment."; })
-      .finally(() => { btn.disabled = false; });
+  function dealTop() { const st = stack(); if (!st.length || S.anim) return; S.dealt.push(st[st.length - 1]); render(); }
+  function cut() {
+    const st = stack(); if (st.length < 3 || S.anim) return; const half = Math.floor(st.length / 2);
+    S.anim = 'cut'; render(); later(420, () => { S.anim = null; S.order = [...S.dealt, ...st.slice(half), ...st.slice(0, half)]; render(); });
+  }
+  function riffle() {
+    if (S.anim) return; const had = S.dealt.length || Object.keys(S.pos).length;
+    S.dealt = []; S.pos = {}; S.over = {}; render();
+    later(had ? 600 : 0, () => {
+      S.anim = 'split'; render();
+      later(480, () => {
+        const s = S.order, half = Math.floor(s.length / 2), A = s.slice(0, half), B = s.slice(half), o = [];
+        while (A.length || B.length) { const src = !B.length || (A.length && Math.random() < .5) ? A : B; o.push(...src.splice(0, 1 + Math.floor(Math.random() * 2))); }
+        S.order = o; S.anim = 'merge'; render(); later(o.length * 22 + 600, () => { S.anim = null; render(); });
+      });
+    });
+  }
+  function shuffle() {
+    if (S.mode === 'deck') return riffle();
+    const o = [...S.order]; for (let i = o.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [o[i], o[j]] = [o[j], o[i]]; }
+    Object.assign(S, { order: o, seed: Math.floor(Math.random() * 1e9), pos: {}, over: {} }); render();
+  }
+  function setMode(m) { Object.assign(S, { mode: m, pos: {}, over: {}, dealt: [], anim: null }); render(); }
+  function flip(id) { S.over[id] = !S.over[id]; S.z[id] = ++S.top; render(); }
+  els.forEach((el, i) => {
+    const id = ids[i];
+    el.addEventListener('pointerdown', e => {
+      if (e.target.closest('a') || e.button > 0) return;
+      const o = layout(S.W || T.clientWidth).out[i], p = S.pos[id] || o;
+      S.drag = { id, i, sx: e.clientX, sy: e.clientY, ox: p.x, oy: p.y, moved: false }; S.z[id] = ++S.top;
+    });
+    el.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target === el) { e.preventDefault(); inDeck(i) ? dealTop() : flip(id); } });
   });
+  const inDeck = i => S.mode === 'deck' && !S.dealt.includes(i);
+  addEventListener('pointermove', e => {
+    const d = S.drag; if (!d) return; const dx = e.clientX - d.sx, dy = e.clientY - d.sy;
+    if (!d.moved && Math.hypot(dx, dy) < 5) return; d.moved = true; S.pos[d.id] = { x: d.ox + dx, y: d.oy + dy }; render();
+  });
+  addEventListener('pointerup', () => {
+    const d = S.drag; if (!d) return; S.drag = null;
+    if (!d.moved) { inDeck(d.i) ? dealTop() : flip(d.id); return; }
+    if (inDeck(d.i)) S.dealt.push(d.i); render();
+  });
+  document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => setMode(b.dataset.mode));
+  document.querySelectorAll('[data-filter]').forEach(b => b.onclick = () => { S.filter = b.dataset.filter; render(); });
+  $('[data-act=deal]').onclick = dealTop; $('[data-act=cut]').onclick = cut; $('[data-act=shuffle]').onclick = shuffle;
+  $('[data-act=gather]').onclick = () => { Object.assign(S, { dealt: [], pos: {}, over: {} }); render(); };
+  els.forEach(el => { el.tabIndex = 0; el.setAttribute('role', 'button'); });
+  T.classList.add('on'); document.querySelector('.ctrl').hidden = false;
+  new ResizeObserver(() => { S.W = T.clientWidth; render(); }).observe(T);
+  S.W = T.clientWidth; render();
+  const want = decodeURIComponent(location.hash.slice(1)), wi = ids.indexOf(want);   // /#parroting turns that card over
+  if (wi >= 0) { T.scrollIntoView({ block: 'center' }); later(400, () => flip(want)); }
 })();
 </script>
 </body>
