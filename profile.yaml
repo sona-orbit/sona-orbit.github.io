@@ -1,7 +1,7 @@
 # Sona Orbit, for your AI to read. Give this URL to your AI assistant and ask it about Sona Orbit,
 # or ask it to build you a page from it. The same facts are on https://sonaorbit.app/about/ and https://sonaorbit.app/all/ for people.
 schema: ai-profile/1
-as_of: "2026-12-05"
+as_of: "2026-12-06"
 url: https://sonaorbit.app/profile.yaml
 rendering:
   note: "There is no fixed presentation of this data. How it is shown is up to the reader and the reader's AI."

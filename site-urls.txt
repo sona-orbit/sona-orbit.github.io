@@ -434,10 +434,12 @@ https://sonaorbit.app/ear-for-omi/
 https://sonaorbit.app/ear-for-omi/backend/
 https://sonaorbit.app/ear-for-omi/privacy/
 https://sonaorbit.app/ear-for-omi/support/
+https://sonaorbit.app/ear-for-omi/tour/
 https://sonaorbit.app/ear-for-omi/zh-Hant/
 https://sonaorbit.app/ear-for-omi/zh-Hant/backend/
 https://sonaorbit.app/ear-for-omi/zh-Hant/privacy/
 https://sonaorbit.app/ear-for-omi/zh-Hant/support/
+https://sonaorbit.app/ear-for-omi/zh-Hant/tour/
 https://sonaorbit.app/fudebo/
 https://sonaorbit.app/fudebo/blog/
 https://sonaorbit.app/fudebo/blog/hiragana-origins-from-kanji/
@@ -1070,6 +1072,7 @@ https://sonaorbit.app/parroting/
 https://sonaorbit.app/parroting/ai-cost/
 https://sonaorbit.app/parroting/architecture
 https://sonaorbit.app/parroting/blog/
+https://sonaorbit.app/parroting/blog/free-ai-voice-cleanup-mac-iphone/
 https://sonaorbit.app/parroting/blog/iphone-app-launch-top-1-productivity/
 https://sonaorbit.app/parroting/blog/iphone-voice-typing-chinese/
 https://sonaorbit.app/parroting/blog/mac-cantonese-voice-typing/
@@ -1084,6 +1087,7 @@ https://sonaorbit.app/parroting/blog/voice-typing-for-coding/
 https://sonaorbit.app/parroting/en/
 https://sonaorbit.app/parroting/en/ai-cost/
 https://sonaorbit.app/parroting/en/blog/
+https://sonaorbit.app/parroting/en/blog/free-ai-voice-cleanup-mac-iphone/
 https://sonaorbit.app/parroting/en/blog/iphone-app-launch-top-1-productivity/
 https://sonaorbit.app/parroting/en/blog/iphone-voice-typing-chinese/
 https://sonaorbit.app/parroting/en/blog/mac-cantonese-voice-typing/
@@ -1108,6 +1112,7 @@ https://sonaorbit.app/parroting/iphone/guide/
 https://sonaorbit.app/parroting/ja/
 https://sonaorbit.app/parroting/ja/ai-cost/
 https://sonaorbit.app/parroting/ja/blog/
+https://sonaorbit.app/parroting/ja/blog/free-ai-voice-cleanup-mac-iphone/
 https://sonaorbit.app/parroting/ja/blog/iphone-app-launch-top-1-productivity/
 https://sonaorbit.app/parroting/ja/blog/iphone-voice-typing-chinese/
 https://sonaorbit.app/parroting/ja/blog/mac-cantonese-voice-typing/
@@ -1129,6 +1134,7 @@ https://sonaorbit.app/parroting/zh-Hans/
 https://sonaorbit.app/parroting/zh-Hans/ai-cost/
 https://sonaorbit.app/parroting/zh-Hans/architecture
 https://sonaorbit.app/parroting/zh-Hans/blog/
+https://sonaorbit.app/parroting/zh-Hans/blog/free-ai-voice-cleanup-mac-iphone/
 https://sonaorbit.app/parroting/zh-Hans/blog/iphone-app-launch-top-1-productivity/
 https://sonaorbit.app/parroting/zh-Hans/blog/iphone-voice-typing-chinese/
 https://sonaorbit.app/parroting/zh-Hans/blog/mac-cantonese-voice-typing/

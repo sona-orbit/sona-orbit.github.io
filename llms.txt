@@ -32,6 +32,7 @@ This file lists every app with a one-line description, then the guides and artic
 
 ## Parroting guides
 
+- [Free AI Voice Cleanup on Mac and iPhone: Apple vs. Gemini](https://sonaorbit.app/parroting/en/blog/free-ai-voice-cleanup-mac-iphone/): Remove filler words and fix mid-sentence corrections without a subscription. Compare Apple Intelligence and a free Gemini API key on Mac and iPhone. Also in 3 other languages.
 - [Cantonese Voice Typing on Mac: Dictation and Local Models](https://sonaorbit.app/parroting/en/blog/mac-cantonese-voice-typing/): Add Cantonese to Mac Dictation, switch languages, and choose a local speech model. Learn how to set Traditional Chinese output. Also in 3 other languages.
 - [iPhone Dictation in Chinese: Setup, Punctuation and Limits](https://sonaorbit.app/parroting/en/blog/iphone-voice-typing-chinese/): Turn on iPhone dictation in Settings > General > Keyboard, then tap the mic to speak Chinese. How to stop, say punctuation and line breaks, and when it needs internet. Also in 3 other languages.
 - [Can You Use Mac Dictation Offline? What to Set Up Beforehand](https://sonaorbit.app/parroting/en/blog/mac-offline-voice-typing/): Can you dictate on a Mac without internet? Check whether built-in Dictation works offline, prepare a local speech model, and see what still works when disconnected. Also in 3 other languages.
