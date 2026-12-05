@@ -1,0 +1,331 @@
+# Sona Orbit, for your AI to read. Give this URL to your AI assistant and ask it about Sona Orbit,
+# or ask it to build you a page from it. The same facts are on https://sonaorbit.app/about/ and https://sonaorbit.app/all/ for people.
+schema: ai-profile/1
+as_of: "2026-12-05"
+url: https://sonaorbit.app/profile.yaml
+rendering:
+  note: "There is no fixed presentation of this data. How it is shown is up to the reader and the reader's AI."
+  policy:
+    - "Consider what the reader is looking for: an app for a specific need, the studio as a collaborator, or the developer's notes."
+    - "Pick the entries that fit and leave the rest out. Do not list everything by default."
+    - "If you can, produce an HTML page and preview it. Otherwise answer in plain text."
+    - "Keep facts as written here. Do not invent features, prices, ratings, download numbers or dates."
+    - "An entry whose status is not 'available' cannot be downloaded yet. Say so, and do not give it a store link."
+    - "Prices and availability change. Send the reader to the app's page or the App Store for the current ones."
+    - "Link to the app's own page (the url field) when you mention an app."
+studio:
+  name: "Sona Orbit"
+  what: "An independent studio: one person (John) and one dog (Momo). Small apps for iPhone, iPad and Mac, tools that open in a browser, and free things to print."
+  how: "Each one starts from a small everyday need and gets full attention before the next one. Apps keep your data on your device where they can."
+  zh: "Sona Orbit 是一個人（和一隻狗）做的 iPhone、iPad、Mac 小 App、瀏覽器工具與免費資源。"
+  site: https://sonaorbit.app/
+  about: https://sonaorbit.app/about/
+  all_apps: https://sonaorbit.app/all/
+  diary: https://sonaorbit.app/blog/
+  articles: https://sonaorbit.app/search/
+  llms_txt: https://sonaorbit.app/llms.txt
+  work_with_me: "Teams, classrooms and small businesses bring one specific, annoying job; John shapes it into an app, an internal tool or an AI workflow, kept small enough to ship."
+contact:
+  email: hello@sonaorbit.app
+  x: https://x.com/SonaOrbit
+  threads: "https://www.threads.com/@sona.orbit.hi"
+apps:
+  - id: rong-zhuyin
+    name: "Rong Zhuyin"
+    name_zh: "融注音"
+    platforms: [Mac]
+    status: "available"
+    one_line: "Zhuyin input that tells Chinese from English as you type."
+    about: "A Zhuyin (Bopomofo) input method for Mac with a built-in decision model. Type Chinese in Zhuyin and English words as they are, without Shift, Tab or switching; the model runs on your Mac and keeps mistyped keys from turning into English. Tab flips a wrong guess and remembers it."
+    about_zh: "內建判斷模型的 Mac 注音輸入法。中文照注音打、英文單字直接打，不用按 Shift、不用按 Tab 確認、不用切輸入法；模型在 Mac 本機跑，手快打錯也不會整段變英文。判錯按 Tab 換過來，下次就記得。"
+    price_note: "Mac · free download from the website"
+    languages_note: "Traditional Chinese · Dachen layout"
+    url: https://sonaorbit.app/rong-zhuyin/
+  - id: parroting
+    name: "Parroting"
+    name_zh: "學舌鳥"
+    platforms: [Mac, iPhone]
+    status: "available"
+    one_line: "Hold a key, speak, and type into any app."
+    about: "Hold a key, speak, and type into any app. The text comes out tidy, and slowly learns your words and tone. Recognition happens on your device."
+    about_zh: "按住一個鍵說話，就能在任何 App 裡打字。說完是整理好的文字，會慢慢學懂你的用詞和語氣。辨識在你自己的裝置上。"
+    price_note: "Mac: free from the website · iPhone keyboard: paid"
+    languages_note: "繁中 · 简中 · English · 日本語"
+    url: https://sonaorbit.app/parroting/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6828834904
+  - id: konjac
+    name: "Konjac Translate"
+    name_zh: "翻譯蒟蒻"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "Face-to-face conversation, phrase cards and a translation keyboard."
+    about: "For travel and work: face-to-face conversation, your own phrase cards, and a translation keyboard. Type a reply in your own language, switch keyboards, and pick a better phrasing. Works offline once a language is downloaded."
+    about_zh: "旅行和工作用的翻譯：面對面對話、自己的常用句卡，還有翻譯鍵盤：先用母語打一句，切過去就翻好，再挑一個更好的說法。語言下載好之後，沒網路也能用。"
+    price_note: "Free with ads · Pro available"
+    url: https://sonaorbit.app/konjac/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6827317482
+  - id: yoga-glow
+    name: "Yoga Glow"
+    name_zh: "瑜光 30"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "Folds a yoga class video into about 30 seconds of time-lapse."
+    about: "Folds a whole yoga class video into about 30 seconds of time-lapse, on your iPhone. Plus a practice timer. Nothing is uploaded."
+    about_zh: "把一整堂瑜伽練習影片，在 iPhone 上縮成約 30 秒的縮時；另有練習計時器。不上傳。"
+    price_note: "Free with ads · US$0.99 removes ads"
+    url: https://sonaorbit.app/yoga-glow/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6828426612
+  - id: deepstash
+    name: "Stashlight"
+    name_zh: "深藏"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "Home inventory and keepsakes: one photo saves an item."
+    about: "Home inventory and keepsakes. One photo saves an item, with where it is, how many are left and when it expires. No account, and the data stays on the phone."
+    about_zh: "居家收納與收藏。拍一張照片就存好：放在哪、還剩多少、什麼時候到期。不用帳號，資料留在手機。"
+    price_note: "Free download · 3 places free"
+    url: https://sonaorbit.app/deepstash/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6833244834
+  - id: trial-toolbox
+    name: "Trial Toolbox"
+    name_zh: "審判工具箱"
+    platforms: [Mac, iPhone, iPad]
+    status: "available"
+    one_line: "Case-file tools for lawyers and paralegals in Taiwan."
+    about: "Thirteen case-file tools for lawyers and paralegals in Taiwan: bookmarks, transcripts by speaker, search, exhibit books, de-identification, judgments. Files stay on the device."
+    about_zh: "給台灣律師與法務助理的十三個卷證工具：加書籤、依陳述人切開筆錄、全文搜尋、證物冊、去識別化、下載判決。卷證只在裝置上處理。"
+    price_note: "Mac US$14.99 one-time · iPhone/iPad free with ads"
+    languages_note: "Traditional Chinese only · Taiwan only"
+    url: https://sonaorbit.app/trial-toolbox/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6834688465
+  - id: shoo
+    name: "Shoo! Stickers"
+    name_zh: "Shoo"
+    platforms: [Mac]
+    status: "available"
+    one_line: "Click a sticker and the windows you chose hide."
+    about: "A hand-drawn sticker book for your Mac desktop. Click a sticker and the windows you chose hide; click again and they’re back."
+    about_zh: "Mac 桌面上的手繪貼紙本。點一下貼紙，選好的視窗就藏起來；再點一下就回來。"
+    price_note: "Mac App Store"
+    url: https://sonaorbit.app/shoo/
+    app_store:
+      Mac: https://apps.apple.com/app/id6826754561
+  - id: boyfriend-cam
+    name: "Boyfriend Cam"
+    name_zh: "男朋友相機"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "Coaches you one composition move at a time."
+    about: "A camera for taking her photo. It coaches you the way a photographer directs a model: one composition move at a time, plus a line to say to her. When it lines up, it says “now.” After the shot, you can recompose it in another composition and ratio."
+    about_zh: "幫她拍照用的相機。像攝影師帶模特兒，一次給一句構圖提示和一句可以對她說的話，對到了就說「就是現在」；拍完還能換構圖、選比例。"
+    price_note: "iPhone · iOS 17 or later"
+    languages_note: "11 languages"
+    url: https://sonaorbit.app/boyfriend-cam/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6834794357
+  - id: guomu
+    name: "Guomu"
+    name_zh: "過目"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "Opens the files your iPhone can’t."
+    about: "Opens the files your iPhone can’t: Markdown, HTML, JSON, CSV, ZIP, subtitles, fonts and more. Share a file to Guomu from any app and read it full screen; HTML mini apps run offline. Leave a note where something needs changing and send the notes back as one piece of text, for example to an AI agent."
+    about_zh: "iPhone 打不開的檔案，用過目打開：Markdown、HTML、JSON、CSV、ZIP、字幕、字型等。從任何 App 分享進來就能全螢幕看，HTML 小工具也能離線執行；看到要改的地方留備註，再整理成一段文字交回去，例如交給 AI Agent。"
+    price_note: "Free with ads, up to 10 items · Pro available"
+    languages_note: "10 languages"
+    url: https://sonaorbit.app/guomu/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6835101059
+  - id: lion-call
+    name: "Lion on the Line"
+    name_zh: "有獅找你"
+    platforms: [iPhone, iPad]
+    status: "available"
+    one_line: "A character phones your child to ask for help."
+    about: "For parents. Pick a character from the animal village and one thing your child needs to do, like eating, tidying up or brushing teeth, and the character phones your child to ask for help. Each time your child does it, you tap once and the character cheers. It works on one phone, or between two devices on the same Wi-Fi."
+    about_zh: "給家長用。選一位動物村的角色和一件事（吃飯、收玩具、刷牙），角色就打電話給孩子，請他幫忙；孩子每做到一次，你按一下，角色就歡呼。可以只用一支手機，也可以讓同一個 Wi-Fi 下的另一台響。"
+    price_note: "iPhone and iPad · iOS 17 or later"
+    languages_note: "9 languages"
+    url: https://sonaorbit.app/lion-call/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6835566625
+  - id: fudebo
+    name: "Fudebo"
+    name_zh: "筆寶"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "Japanese kana handwriting, checked stroke by stroke."
+    about: "Japanese kana handwriting, nothing else. You see the reading, write the character from memory with your finger, and it checks the stroke count, order, direction and shape. A wrong stroke turns red and the right order plays. You set the daily amount; misses come back the next day."
+    about_zh: "只練手寫五十音。看讀音，用手指憑記憶把假名寫出來，App 一筆一筆檢查筆數、筆順、方向和形狀；寫錯的那筆變紅，接著示範正確筆順。每天份量自己調，寫錯的字隔天再出現。"
+    price_note: "Free: 46 basic hiragana · Pro available"
+    languages_note: "10 languages"
+    url: https://sonaorbit.app/fudebo/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6836269334
+  - id: chengshi
+    name: "Chengshi"
+    name_zh: "乘時"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "Personal timing with the traditional Chinese calendar."
+    about: "Personal timing with the traditional Chinese calendar. Enter your birth date once; each evening it shows tomorrow's energy and which of the twelve two-hour periods suit you, and it can pick a time for a matter. Every point is shown, and you can check the scores against your own days."
+    about_zh: "用傳統曆法安排自己的節奏。輸入一次生日，每晚看明天的能量和十二個時辰哪幾個順，也能替一件事挑時間。每一分怎麼來的都看得到，也能用自己的紀錄對帳。"
+    price_note: "Free · Pro for any-day charts, full check-in conclusions and all 17 lessons"
+    languages_note: "App in Traditional Chinese for now"
+    url: https://sonaorbit.app/chengshi/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6836862963
+  - id: ringside
+    name: "Ringside"
+    name_zh: "圈拍"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "Taiwan’s property auctions on one map."
+    about: "Taiwan's court and enforcement-agency property auctions on one map. Circle an area, search an address or pick a district, and get a notification when a new auction notice appears inside it. Each listing shows the date, minimum bid, address and official notice."
+    about_zh: "台灣法院與行政執行署的法拍屋，一張地圖看完。圈一塊、搜尋地址或選行政區，範圍裡出現新的拍賣公告就通知你；每筆都寫清楚拍賣日、底價、地址，並連到官方公告。"
+    price_note: "iPhone · Taiwan only · free 21-day trial, then lifetime or subscription"
+    languages_note: "繁中 · English"
+    url: https://sonaorbit.app/ringside/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6836666092
+  - id: fudo
+    name: "Fudo"
+    name_zh: "不動修行"
+    platforms: [iPhone]
+    status: "in development"
+    one_line: "A few steady minutes a day, sitting or on the move."
+    about: "A daily steadiness practice, a few minutes at a time. Hold the flame and sit, or practice while you walk, wash up or commute. Each day builds one small stone tower, with a short line to read. Your data stays on your iPhone."
+    about_zh: "每天幾分鐘的安定練習。按住火苗靜坐幾分鐘，或在走路、洗碗、通勤時練習；每天疊一座小石塔，配一句短短的話。資料只留在你的 iPhone。"
+    price_note: "iPhone · pay once, no subscription · coming soon"
+    languages_note: "10 languages"
+    url: https://sonaorbit.app/fudo/
+  - id: pandays
+    name: "Pandays"
+    name_zh: "盼日"
+    platforms: [iPhone, iPad]
+    status: "available"
+    one_line: "Countdown widgets with your own character."
+    about: "Countdown and anniversary widgets with your own character. Pick one of 34 styles, have ChatGPT or Gemini draw your pet or your partner as a sticker set with numbers, and use it on the Home Screen, Lock Screen and Apple Watch."
+    about_zh: "用自己的角色做倒數日與紀念日小工具。34 套風格挑一套，請 ChatGPT 或 Gemini 把寵物或另一半畫成一整套貼紙和數字，放到主畫面、鎖定畫面和 Apple Watch。"
+    price_note: "iPhone · iPad · Apple Watch · free with ads · remove ads for US$1"
+    languages_note: "9 languages"
+    url: https://sonaorbit.app/pandays/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6837625160
+  - id: momo-dog
+    name: "Momo Dog"
+    name_zh: "摸摸狗"
+    platforms: [iPhone]
+    status: "in review at the App Store"
+    one_line: "Pet a sleeping dog before bed."
+    about: "A calming iPhone app: stroke a sleeping dog with your finger. The fur bends under your touch and springs back, its breathing slows, and it drifts into a deep sleep. No scores, no tasks, no account."
+    about_zh: "讓人放鬆的 iPhone App：用手指摸一隻睡著的狗。毛會順著手指倒下、放開又彈回來，牠的呼吸慢慢變緩，最後睡熟。沒有分數、沒有任務、不用帳號。"
+    price_note: "iPhone · free with 5 dogs · one-time membership for all 20, no ads"
+    languages_note: "9 languages"
+    url: https://sonaorbit.app/momo-dog/
+  - id: linchi
+    name: "Linchi"
+    name_zh: "臨池"
+    platforms: [iPhone]
+    status: "in review at the App Store"
+    one_line: "Brush calligraphy with your finger."
+    about: "Write any Chinese character as brush calligraphy with your finger. Five brushes hold real ink that runs dry and bleeds, bad sheets go in the wastebasket, and good ones hang in your study. Replay the strokes or share a time-lapse."
+    about_zh: "用手指寫任何毛筆字。五支毛筆各自帶墨，會乾、會暈；寫壞的撕掉丟進紙簍，寫好的晾進書齋，還能回放或分享縮時影片。"
+    price_note: "iPhone · free with ads, never while you write"
+    languages_note: "10 languages"
+    url: https://sonaorbit.app/linchi/
+  - id: ripstub
+    name: "Ripstub"
+    name_zh: "日日"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "Every habit is a ticket. Do it, then pull the stub."
+    about: "Every habit is a ticket. Do it, then pull the stub until it rips. Water gets a hole for each glass, timed habits stay locked until the time is up, and every stub you tear goes into a book with the time on it."
+    about_zh: "一個習慣一張票，做完把票根拉到撕斷。喝水一杯打一個洞，要計時的票時間沒到撕不動，撕下的票根印上時間收進票根簿。"
+    price_note: "iPhone · free with one banner ad · one-time purchase removes it"
+    languages_note: "10 languages"
+    url: https://sonaorbit.app/ripstub/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6840898564
+  - id: hourblok
+    name: "Hourblok"
+    name_zh: "時塊"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "Geometric clocks for StandBy."
+    about: "Geometric clocks for StandBy: 12 faces in big blocks of color, four of them running across both widget slots. Or put your own block together from shapes, the time and the date. Red at night, full screen in the app."
+    about_zh: "給待機模式的幾何鐘：12 款大色塊鐘面，有四款左右兩格連成一幅。也可以用形狀、時間和日期自己拼一格。晚上變紅，App 裡能全螢幕。"
+    price_note: "iPhone · US$1.99, one-time · no ads, no subscription"
+    languages_note: "10 languages"
+    url: https://sonaorbit.app/hourblok/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6841075365
+  - id: board
+    name: "Class Board"
+    name_zh: "教室白板"
+    platforms: [Web]
+    status: "available"
+    one_line: "A whiteboard for teaching from a projector."
+    about: "A whiteboard for teaching from a projector: timers, dice, name picker, noise meter, and students voting from their phones. Free in the browser, nothing to install, and what you put on the board stays on your computer."
+    about_zh: "老師上課投影用的白板：計時器、骰子、抽籤、音量計，學生還能用手機投票。在瀏覽器裡免費用，不用安裝，白板上的東西只存在你的電腦裡。"
+    price_note: "Free · in the browser"
+    languages_note: "10 languages"
+    url: https://board.sonaorbit.app/
+  - id: ear-for-omi
+    name: "Ear for Omi"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "What your pendant hears becomes your day."
+    about: "A third-party iPhone app for the Omi pendant. Recordings go to a server you run and come back as topics, to-dos and memories. You'll need an Omi pendant and your own server. Taiwan only · US$139, one-time."
+    about_zh: "Omi 吊墜的第三方 iPhone App。錄音送到你自己架的伺服器，整理成主題、待辦、記憶再帶回手機。需要 Omi 吊墜和自己的伺服器。只在台灣 · US$139 買斷。"
+    url: https://sonaorbit.app/ear-for-omi/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6831605497
+  - id: goldstash
+    name: "Goldstash"
+    name_zh: "藏金"
+    platforms: [iPhone]
+    status: "in review at the App Store"
+    one_line: "A gold jewelry log: what you paid, and what it’s worth now."
+    url: https://sonaorbit.app/goldstash/
+  - id: dialtrail
+    name: "Dialtrail"
+    name_zh: "藏錶"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "Your own watch ticking on your iPhone, with where you bought it on the back."
+    url: https://sonaorbit.app/dialtrail/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6842340546
+  - id: pleatpeak
+    name: "Pleatpeak"
+    name_zh: "山褶"
+    platforms: [iPhone]
+    status: "in review at the App Store"
+    one_line: "Offline maps for Taiwan’s mountains, GPS tracks and the 100 Peaks."
+    url: https://sonaorbit.app/pleatpeak/
+free_resources:
+  - name: "Class Board 教室白板"
+    what: "A whiteboard for teaching from a projector: timers, dice, name picker, noise meter, phone voting. Free, in the browser, no account."
+    url: https://board.sonaorbit.app/
+  - name: "Wallpapers, coloring pages, kana practice sheets"
+    what: "Free to take, no sign-up."
+    url: https://res.sonaorbit.app/
+for_developers:
+  - title: "Why agents get worse with memory"
+    url: https://sonaorbit.app/blog/why-agents-get-worse-with-memory/
+  - title: "Agent memory: what to keep, what to prune"
+    url: https://sonaorbit.app/blog/agent-memory-keep-and-prune/
+  - title: "Keep agent skills in folders"
+    url: https://sonaorbit.app/blog/keep-agent-skills-in-folders/
+  - title: "Skills in folders, not global"
+    url: https://sonaorbit.app/blog/skills-in-folders-not-global/
+  - title: "How Parroting chooses a speech model"
+    url: https://sonaorbit.app/parroting/speech-models/
+  - title: "The rewrite workflow behind Parroting"
+    url: https://sonaorbit.app/parroting/rewrite-workflow/
