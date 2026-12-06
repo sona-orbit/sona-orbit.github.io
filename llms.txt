@@ -154,6 +154,8 @@ This file lists every app with a one-line description, then the guides and artic
 
 Notes from running the studio: building apps alone, App Review, AI agents and tools.
 
+- [Chengshi 1.6: four things users wrote in about](https://sonaorbit.app/blog/chengshi-1-6/): Chengshi 1.6 adds what users asked for after 1.5: the time range in Pick a Time no longer runs off narrow screens, a Language row to change the app's language on its own, an app lock with Face ID, Touch ID or the passcode, and a way to specify your own Four Pillars.
+- [乘時 1.6：使用者來信提的四件事，這一版都做了](https://sonaorbit.app/blog/chengshi-1-6-zh/) (in zh-Hant): 乘時 1.6 把使用者回報的四件事做進去：挑時間的時段不再被切到、可以只替乘時換語言、打開 App 要驗證、自己指定四柱。選用的小奇解讀也能切回原本的說法、接著問，並且用在更多畫面。
 - [Turn the phone, not the map](https://sonaorbit.app/blog/chengshi-compass/): Chengshi 1.2 turns its direction dial into a working compass: which way you are facing, what the current hour's chart says about it, and how far to turn.
 - [轉手機就好：乘時 1.2 的指南針](https://sonaorbit.app/blog/chengshi-compass-zh/) (in zh-Hant): 乘時 1.2 把方位盤做成真的指南針：你正面對哪個方向、這個時辰的盤怎麼看那一方、要再轉幾度，一句話寫在盤上面。
 - [Class Board: a free board for the classroom screen](https://sonaorbit.app/blog/class-board/): Class Board is a free classroom screen in the browser: 35 tools, 4 themes, 45 templates written for each country's schools, and phone voting by QR code with no sign-in. What it's for and what's in it.
