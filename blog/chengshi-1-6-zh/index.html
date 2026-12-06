@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><script async src="https://www.googletagmanager.com/gtag/js?id=G-FJGRNJFB15"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-FJGRNJFB15");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.href;if(/\/releases\/.*\/download\/|\.dmg(\?|$)|apps\.apple\.com\/|testflight\.apple\.com\//.test(h)){gtag("event","download_click",{link_url:h,link_text:(a.textContent||"").trim().slice(0,60)});}},true);</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="text-scale" content="scale">
+<meta name="theme-color" content="#e4e2dd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1f1e1c" media="(prefers-color-scheme: dark)">
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[download],[target=_blank],.no-prerender"}}]},"eagerness":"moderate"}]}</script>
+<title>乘時 1.6：使用者來信提的四件事，這一版都做了 — Sona Orbit</title>
+<meta name="description" content="乘時 1.6 把使用者回報的四件事做進去：挑時間的時段不再被切到、可以只替乘時換語言、打開 App 要驗證、自己指定四柱。選用的小奇解讀也能切回原本的說法、接著問，並且用在更多畫面。">
+<link rel="canonical" href="https://sonaorbit.app/blog/chengshi-1-6-zh/">
+<link rel="alternate" hreflang="en" href="https://sonaorbit.app/blog/chengshi-1-6/">
+<link rel="alternate" hreflang="zh-Hant" href="https://sonaorbit.app/blog/chengshi-1-6-zh/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Sona Orbit">
+<meta property="og:title" content="乘時 1.6：使用者來信提的四件事，這一版都做了"><meta property="og:description" content="乘時 1.6 把使用者回報的四件事做進去：挑時間的時段不再被切到、可以只替乘時換語言、打開 App 要驗證、自己指定四柱。選用的小奇解讀也能切回原本的說法、接著問，並且用在更多畫面。"><meta property="og:url" content="https://sonaorbit.app/blog/chengshi-1-6-zh/">
+<meta property="og:image" content="https://sonaorbit.app/blog/chengshi-1-6-zh/01-hero.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@SonaOrbit">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "乘時 1.6：使用者來信提的四件事，這一版都做了", "description": "乘時 1.6 把使用者回報的四件事做進去：挑時間的時段不再被切到、可以只替乘時換語言、打開 App 要驗證、自己指定四柱。選用的小奇解讀也能切回原本的說法、接著問，並且用在更多畫面。", "datePublished": "2026-12-06T20:00:00+08:00", "dateModified": "2026-12-06T20:00:00+08:00", "inLanguage": "zh-Hant", "image": "https://sonaorbit.app/blog/chengshi-1-6-zh/01-hero.jpg", "mainEntityOfPage": "https://sonaorbit.app/blog/chengshi-1-6-zh/", "author": {"@type": "Person", "@id": "https://sonaorbit.app/#person", "name": "Sona Orbit", "url": "https://sonaorbit.app/"}, "publisher": {"@type": "Person", "@id": "https://sonaorbit.app/#person", "name": "Sona Orbit", "url": "https://sonaorbit.app/"}, "isPartOf": {"@id": "https://sonaorbit.app/blog/#blog"}}</script>
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:wght@400;600&family=Noto+Serif+TC:wght@600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--table:#e4e2dd;--paper:#ffffff;--ink:#141414;--muted:#5d5b57;--on-table:#141414;--on-table-muted:#5d5b57;--line:rgba(0,0,0,.14);--shadow:0 1px 2px rgba(0,0,0,.12),0 8px 22px rgba(0,0,0,.10);--note:#fff3a6;--note-ink:#2b2a1d;--tape:rgba(255,255,255,.55)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--table:#1f1e1c;--paper:#f7f6f2;--on-table:#ecebe7;--on-table-muted:#a9a6a0;--shadow:0 1px 2px rgba(0,0,0,.5),0 10px 24px rgba(0,0,0,.45);--note:#e8dc8a;--tape:rgba(255,255,255,.35)}}
+:root[data-theme="dark"]{--table:#1f1e1c;--paper:#f7f6f2;--on-table:#ecebe7;--on-table-muted:#a9a6a0;--shadow:0 1px 2px rgba(0,0,0,.5),0 10px 24px rgba(0,0,0,.45);--note:#e8dc8a;--tape:rgba(255,255,255,.35)}
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--table);color:var(--on-table);font:1rem/1.65 Inter,system-ui,-apple-system,"PingFang TC",sans-serif;min-height:100vh}
+a{color:inherit}
+.top{display:flex;align-items:baseline;gap:14px;padding:18px 20px;max-width:1120px;margin:0 auto}
+.brand{font:700 1.75rem/1 Caveat,cursive;margin:0;text-decoration:none}
+.top .where{font:500 1.25rem/1 Caveat,cursive;color:var(--on-table-muted);text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:8px 20px 56px;display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.paper{background:var(--paper);color:var(--ink);box-shadow:var(--shadow);border-radius:3px;padding:28px 22px 34px;position:relative;min-width:0}
+.paper::before{content:"";position:absolute;top:-10px;left:50%;width:92px;height:22px;margin-left:-46px;background:var(--tape);transform:rotate(-2deg);box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.paper h1{font:700 clamp(2rem,1.3rem + 2.6vw,3rem)/1.08 Caveat,cursive;margin:0 0 6px;text-wrap:balance}
+.paper .when{font:500 1.2rem/1.2 Caveat,cursive;color:var(--muted);margin:0 0 18px}
+.paper h2{font:700 1.75rem/1.15 Caveat,cursive;margin:34px 0 8px;text-wrap:balance}
+.paper h3{font:700 1.4rem/1.2 Caveat,cursive;margin:26px 0 6px;text-wrap:balance}
+.paper p{margin:0 0 14px;max-width:66ch}
+.prose ul{margin:0 0 16px;padding:0;list-style:none;max-width:66ch}
+.prose li{padding:8px 0 8px 22px;border-top:1.5px dashed var(--line);position:relative}
+.prose li:last-child{border-bottom:1.5px dashed var(--line)}
+.prose li::before{content:"";position:absolute;left:4px;top:1.05em;width:7px;height:7px;border:1.5px solid var(--ink);border-radius:50%}
+.paper figure{margin:18px -6px 20px}
+.paper img{display:block;width:100%;height:auto;border-radius:2px;border:1.5px solid var(--line)}
+.paper .src{margin-top:26px;font-size:.9375rem;color:var(--muted)}
+.side{align-self:start}
+.side .note{background:var(--note);color:var(--note-ink);padding:14px 16px 12px;border-radius:2px;box-shadow:var(--shadow);transform:rotate(-1.5deg);font:500 1.2rem/1.3 Caveat,cursive;max-width:280px}
+.side .note p{margin:0}.side .note .b{font-weight:700;font-size:1.35rem}
+.side h2{font:700 1.5rem/1 Caveat,cursive;margin:26px 0 6px}
+.side ol{list-style:none;margin:0;padding:0}
+.side li{padding:9px 0;border-top:1.5px dashed var(--line);font-size:.9375rem}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .side li{border-top-color:rgba(255,255,255,.16)}}
+.side li a{font-weight:600;text-decoration:none}
+.side li a:hover,.side li a:focus-visible{text-decoration:underline}
+.side li a[aria-current]{text-decoration:underline;text-decoration-style:wavy;text-underline-offset:4px}
+.side time{display:block;font:500 1.05rem/1.3 Caveat,cursive;color:var(--on-table-muted)}
+.entries{list-style:none;margin:0;padding:0;display:grid;gap:26px}
+.entry{display:grid;gap:14px}
+.entry a.pic{display:block}
+.entry h2{margin:0 0 4px;font:700 1.9rem/1.1 Caveat,cursive}
+.entry h2 a{text-decoration:none}
+.entry h2 a:hover,.entry h2 a:focus-visible{text-decoration:underline}
+.entry .when{margin:0 0 8px}
+.entry p{margin:0}
+footer{max-width:1120px;margin:0 auto;padding:0 20px 40px;font-size:.875rem;color:var(--on-table-muted)}
+/* 中文文章（lang: zh-Hant）：Caveat 沒有中文字，標題改用 Noto Serif TC */
+.prose{--soft:#f4f2ee;--zh-hand:"Noto Serif TC","Songti TC",serif;--sans:Inter,system-ui,-apple-system,"PingFang TC",sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+.prose.zh{line-height:1.85}
+.prose .swap{margin:-8px 0 18px;font:600 .9375rem/1.4 Inter,"PingFang TC",sans-serif}
+.prose .swap a{text-decoration:underline;text-decoration-style:wavy;text-underline-offset:4px}
+.prose:not(.zh) th{font:600 .875rem/1.4 Inter,system-ui,sans-serif}
+.prose:not(.zh) .diagram .lbl{font:700 17px Caveat,cursive}
+.prose.zh h1{font:700 clamp(1.75rem,1.3rem + 1.8vw,2.5rem)/1.35 var(--zh-hand);margin:0 0 10px}
+.prose.zh h2{font:700 clamp(1.375rem,1.2rem + .8vw,1.7rem)/1.45 var(--zh-hand);margin:36px 0 10px}
+.prose.zh h3{font:700 1.15rem/1.5 var(--zh-hand);margin:26px 0 8px}
+.prose.zh p,.prose.zh li{text-wrap:pretty}
+.entry h2 a.zh{font:700 1.45rem/1.35 "Noto Serif TC","Songti TC",serif}
+.prose strong{font-weight:600;background:linear-gradient(transparent 62%,var(--note) 62%)}
+.prose code{font-family:var(--mono);font-size:.82em;background:var(--soft);padding:.1em .38em;border-radius:3px;overflow-wrap:anywhere}
+.prose pre{background:var(--soft);border-radius:3px;padding:14px 16px;overflow-x:auto;font-size:.84rem;line-height:1.6;margin:0 0 16px}
+.prose pre code{background:none;padding:0;font-size:inherit;overflow-wrap:normal}
+.prose pre.prompt{white-space:pre-wrap;font:.9375rem/1.75 Inter,system-ui,-apple-system,"PingFang TC",sans-serif;padding:16px 18px;max-width:66ch}.prose pre.prompt code{font:inherit;overflow-wrap:anywhere}
+.prose ol{margin:0 0 16px;padding-left:1.5em;max-width:66ch}
+.prose ol li{padding:6px 0 6px 4px;border-top:0;border-bottom:0}
+.prose ol li::before{content:none}
+.prose ol li:last-child{border-bottom:0}
+.prose .tbl{overflow-x:auto;margin:0 0 18px}
+.prose table{border-collapse:collapse;width:100%;font-size:.9375rem;line-height:1.6}
+.prose th,.prose td{text-align:left;padding:9px 10px;border-bottom:1.5px dashed var(--line);vertical-align:top}
+.prose th{font:700 .9375rem/1.4 var(--zh-hand);border-bottom:1.5px solid var(--ink)}
+.prose tr:last-child td{border-bottom:0}
+/* 內嵌 SVG 架構圖：白紙上的墨線，共用技能庫用便條黃 */
+.prose figure.diagram{margin:22px 0 24px}
+.prose figure.diagram .sv{overflow-x:auto}
+.prose figure.diagram svg{width:100%;height:auto;display:block}
+.prose figure.diagram figcaption{font-size:.875rem;color:var(--muted);margin-top:10px;line-height:1.65}
+@media (max-width:760px){.prose figure.diagram svg{min-width:720px}.prose figure.diagram::before{content:"← swipe to see the whole diagram →";display:block;font-size:.75rem;color:var(--muted);margin-bottom:6px}}
+.prose .diagram .z-global{fill:var(--soft);stroke:var(--ink);stroke-width:1.3}
+.prose .diagram .z-folder{fill:#fff;stroke:var(--ink);stroke-width:1.3}
+.prose .diagram .z-folder2{fill:#fff;stroke:var(--ink);stroke-width:1.3;stroke-dasharray:6 4}
+.prose .diagram .z-brain{fill:var(--note);stroke:var(--ink);stroke-width:1.6}
+.prose .diagram .z-log{fill:#fff;stroke:var(--ink);stroke-width:1.6;stroke-dasharray:2 3}
+.prose .diagram .ag{fill:var(--ink)}
+.prose .diagram text{font-family:var(--sans);fill:var(--ink)}
+.prose .diagram .agt{font-size:12.5px;font-weight:600;text-anchor:middle;fill:#fff}
+.prose .diagram .lbl{font:700 15px var(--zh-hand)}
+.prose .diagram .fs{font-size:12.5px;fill:var(--muted)}
+.prose .diagram .mono{font-family:var(--mono);font-size:12px;text-anchor:middle}
+.prose .diagram .mono-l{font-family:var(--mono);font-size:12px}
+.prose .diagram .step{font:700 20px Caveat,cursive;fill:var(--muted)}
+.prose .diagram .mid{text-anchor:middle}
+.prose .diagram .ar{stroke:var(--ink);stroke-width:1.6;fill:none;stroke-dasharray:5 4}
+.prose .diagram .arl{stroke:var(--ink);stroke-width:1.6;fill:none}
+.prose .diagram .ah,.prose .diagram .ahl{fill:var(--ink)}
+.prose .diagram .eq{stroke:var(--muted);stroke-width:1.3;fill:none}
+.prose .diagram .eqt{font-size:11.5px;fill:var(--muted);text-anchor:middle}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media (min-width:920px){
+  .wrap{grid-template-columns:260px minmax(0,1fr);gap:44px;padding-top:18px}
+  .side{position:sticky;top:24px;order:-1}
+  .paper{padding:44px 56px 52px}
+  .paper figure{margin:22px -20px 26px}
+  .entry{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px;align-items:center}
+}
+</style>
+<script defer src="/ads.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="/">Sona Orbit</a><a class="where" href="/blog/">work diary</a></header>
+<div class="wrap">
+<main><article class="paper prose zh" lang="zh-Hant"><h1>乘時 1.6：使用者來信提的四件事，這一版都做了</h1><p class="when"><time datetime="2026-12-06T20:00:00+08:00">December 6, 2026</time> · Sona Orbit</p><p class="swap"><a href="/blog/chengshi-1-6/" hreflang="en" lang="en">English version →</a></p>
+<figure><img src="01-hero.webp" alt="乘時 1.6 的兩個畫面：挑時間的「從幾點到幾點」改成減號和加號小按鈕；設定裡新的「語言 · Language」和「打開 App 要驗證」" width="966" height="1000" fetchpriority="high" decoding="async"></figure>
+<p>1.5 上架後那幾天，乘時的「回報問題」收到四則訊息：挑時間的畫面左右被切到、想換語言找不到地方、想替 App 上鎖、想用自己手上的四柱。1.6 把這四件事都做了，另外整理了選用的 AI 解讀。這個版本 12 月 6 日已在 App Store 上架，更新就有。</p>
+<h2>挑時間的時段不再被切到</h2>
+<p>「一天裡的哪段時間」那一列，原本兩組加減鈕並排，在螢幕比較窄的手機上右邊會跑出畫面。現在改成減號和加號小按鈕，放不下的時候自動上下排，字放大也一樣。</p>
+<h2>只替乘時換語言</h2>
+<p>設定多了一列「語言 · Language」。按下去會開到系統設定裡乘時自己的頁面，可以只替乘時選一種語言，手機其他地方不受影響。這一列在每種語言下都帶著「Language」，介面是看不懂的語言時也找得到。</p>
+<h2>打開 App 要驗證</h2>
+<p>設定裡打開「打開 App 要驗證」之後，每次進乘時要先過 Face ID、Touch ID 或手機密碼。切到背景時畫面會被蓋住，在 App 切換畫面上看不到內容。乘時沒有另外存一組密碼，用的就是手機本來的解鎖方式。主畫面的小工具照常顯示。</p>
+<h2>自己指定四柱</h2>
+<figure><img src="02-pillars.webp" alt="自己指定四柱：年、月、日、時四柱各自選干支，下面說明指定之後哪些會跟著改" width="503" height="1000" loading="lazy" decoding="async"></figure>
+<p>照生日算出來的四柱是預設。手上有老師排好的八字，或是子時換日、真太陽時的算法跟乘時不同，可以到「我的資料」直接指定四柱，時柱可以不填。</p>
+<p>指定之後，日主、身強身弱、喜用、每天的能量和年命都照你指定的四柱算。大運從幾歲起仍照生日。以前的回報紀錄不會變。想改回照生日算，隨時可以。</p>
+<h2>小奇的解讀（選用的 AI）</h2>
+<figure><img src="03-ai.webp" alt="小奇的解讀：標題旁一個小小的 AI 標示，右邊可以切「小奇說」和「原本的」，下面可以接著問（示範內容）" width="503" height="1000" loading="lazy" decoding="async"></figure>
+<p>乘時的 AI 預設是關的。在設定打開之後，小奇會把程式算好的結果講成白話；結論還是程式定的，AI 不排盤。這一版改了幾個地方：</p>
+<ul><li><strong>標示低調了。</strong> 解讀卡標題旁只留一個小小的「AI」，原本每張卡底下重複的那行說明拿掉了。</li><li><strong>可以切回原本的說法。</strong> 卡片右上角切「小奇說」或「原本的」；AI 寫不出來的時候，會自動顯示原本的說法。</li><li><strong>用在更多畫面。</strong> 除了明天和問事，挑時間、人、地、對帳也可以請小奇說說，按了才會寫。</li><li><strong>可以接著問。</strong> 一張卡最多再問 4 次。盤裡看不出來的事，小奇會直接說看不出來，不改上面的結論。</li><li><strong>模型不再只有固定幾個。</strong> 用自己的 API 金鑰時，除了推薦的模型，也可以載入這把金鑰能用的全部模型，或直接填模型名稱。</li><li><strong>錯誤訊息改成白話。</strong> 貼進去的不是金鑰本體時，會先提醒。</li></ul>
+<h2>另外修了</h2>
+<p>其他語言的介面裡，「9 點」這類時間有幾處被翻成了分數，已經改回來。</p>
+<p><a href="https://apps.apple.com/tw/app/id6836862963">乘時 App Store</a> · <a href="https://sonaorbit.app/chengshi/">乘時官網</a> · <a href="https://sonaorbit.app/blog/chengshi-1-5-zh/">上一版：回報補得回來</a></p>
+</article></main>
+<aside class="side" aria-label="About this diary"><div class="note"><p class="b">Work diary</p><p>One person, a dozen small apps. I write down what I actually did and the numbers.</p></div><h2>entries</h2><ol><li><time datetime="2026-12-06">December 6, 2026</time><a href="/blog/chengshi-1-6-zh/" aria-current="page">乘時 1.6：使用者來信提的四件事，這一版都做了</a></li><li><time datetime="2026-12-06">December 6, 2026</time><a href="/blog/chengshi-1-6/">Chengshi 1.6: four things users wrote in about</a></li><li><time datetime="2026-12-03">December 3, 2026</time><a href="/blog/chengshi-1-5-zh/">乘時 1.5：回報補得回來，也看得更清楚</a></li><li><time datetime="2026-12-03">December 3, 2026</time><a href="/blog/chengshi-1-5/">Chengshi 1.5: catch up on missed check-ins, and see them clearly</a></li><li><time datetime="2026-12-03">December 3, 2026</time><a href="/blog/chengshi-1-4-zh/">乘時 1.4：小工具、時段提醒，和幾個人一起挑時間</a></li><li><time datetime="2026-12-03">December 3, 2026</time><a href="/blog/chengshi-1-4/">Chengshi 1.4: widgets, reminders, and picking a time together</a></li><li><time datetime="2026-12-03">December 3, 2026</time><a href="/blog/goldstash-zh/">藏金：把每一件金飾記下來，知道現在賣掉大約拿回多少</a></li><li><time datetime="2026-12-03">December 3, 2026</time><a href="/blog/goldstash/">Goldstash: log every piece of gold jewelry and know what it would fetch today</a></li><li><time datetime="2026-12-03">December 3, 2026</time><a href="/blog/class-board-zh/">教室白板：給教室大螢幕用的免費白板</a></li><li><time datetime="2026-12-03">December 3, 2026</time><a href="/blog/class-board/">Class Board: a free board for the classroom screen</a></li><li><time datetime="2026-12-03">December 3, 2026</time><a href="/blog/chengshi-compass-zh/">轉手機就好：乘時 1.2 的指南針</a></li><li><time datetime="2026-12-03">December 3, 2026</time><a href="/blog/chengshi-compass/">Turn the phone, not the map</a></li><li><time datetime="2026-12-02">December 2, 2026</time><a href="/blog/a-desk-clock-for-standby/">A desk clock for the phone on your nightstand</a></li><li><time datetime="2026-12-02">December 2, 2026</time><a href="/blog/every-stub-you-tear/">Every stub you tear, and a line on the back</a></li><li><time datetime="2026-12-02">December 2, 2026</time><a href="/blog/a-character-for-every-day-you-wait/">A character for every day you&#x27;re waiting for</a></li><li><time datetime="2026-11-29">November 29, 2026</time><a href="/blog/twenty-days-to-the-developer-fee/">Twenty days to the developer fee</a></li><li><time datetime="2026-11-26">November 26, 2026</time><a href="/blog/why-i-made-chengshi/">談事之前先看時間：我為什麼做「乘時」</a></li><li><time datetime="2026-11-26">November 26, 2026</time><a href="/blog/the-lamp-in-the-cupboard/">A small lamp for the back of the cupboard</a></li><li><time datetime="2026-11-25">November 25, 2026</time><a href="/blog/picking-a-time-on-my-phone/">Picking a time, on my phone</a></li><li><time datetime="2026-11-22">November 22, 2026</time><a href="/blog/why-agents-get-worse-with-memory/">Why agents get worse the more they remember</a></li><li><time datetime="2026-11-22">November 22, 2026</time><a href="/blog/agent-memory-keep-and-prune/">Agent 越用越笨？記憶和技能要會留，也要會砍</a></li><li><time datetime="2026-11-20">November 20, 2026</time><a href="/blog/keep-agent-skills-in-folders/">Keep your agent skills in folders, not global</a></li><li><time datetime="2026-11-20">November 20, 2026</time><a href="/blog/skills-in-folders-not-global/">技能不放全域：用資料夾組織 AI agent 的技能</a></li><li><time datetime="2026-11-20">November 20, 2026</time><a href="/blog/i-only-remember-what-i-write/">I only remember what I write</a></li><li><time datetime="2026-11-19">November 19, 2026</time><a href="/blog/after-app-review/">Nine apps were waiting for App Review. Here is what happened.</a></li><li><time datetime="2026-11-16">November 16, 2026</time><a href="/blog/a-day-of-looking-after-11-apps/">A day of looking after 11 apps, alone</a></li></ol></aside>
+</div>
+<footer>made by hand, one card at a time · <a href="/">all the apps</a> · <a href="/search/">search articles</a> · <a href="/about/">about</a> · <a href="/privacy/">privacy</a> · <a href="https://x.com/SonaOrbit">X</a> · <a href="mailto:hello@sonaorbit.app">hello@sonaorbit.app</a></footer>
+</body>
+</html>

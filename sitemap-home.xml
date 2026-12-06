@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://sonaorbit.app/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://sonaorbit.app/all/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://sonaorbit.app/pages/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://sonaorbit.app/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://sonaorbit.app/all/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://sonaorbit.app/pages/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://sonaorbit.app/about/</loc></url>
   <url><loc>https://sonaorbit.app/privacy/</loc></url>
-  <url><loc>https://sonaorbit.app/blog/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://sonaorbit.app/blog/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://sonaorbit.app/blog/a-day-of-looking-after-11-apps/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://sonaorbit.app/blog/after-app-review/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://sonaorbit.app/blog/i-only-remember-what-i-write/</loc><lastmod>2026-11-20</lastmod></url>
@@ -30,4 +30,6 @@
   <url><loc>https://sonaorbit.app/blog/chengshi-1-4-zh/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://sonaorbit.app/blog/chengshi-1-5/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://sonaorbit.app/blog/chengshi-1-5-zh/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://sonaorbit.app/blog/chengshi-1-6/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://sonaorbit.app/blog/chengshi-1-6-zh/</loc><lastmod>2026-12-06</lastmod></url>
 </urlset>
