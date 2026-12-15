@@ -47,6 +47,7 @@ This file lists every app with a one-line description, then the guides and artic
 
 ## Konjac Translate guides
 
+- [Can't Tell What Language Someone Speaks? Let iPhone Listen](https://sonaorbit.app/konjac/blog/what-language-is-that/): Tap the ear icon in Konjac Translate, have someone speak, and your iPhone identifies the language and translates that line. Nothing is uploaded or saved. Also in 6 other languages.
 - [iPhone Photo Translation: Menus, Signs, Manuals, Offline Too](https://sonaorbit.app/konjac/blog/iphone-photo-translation-offline/): Snap a photo in Konjac Translate's Translate tab. Text is recognized on your iPhone, the photo isn't saved, and the result is translated right away. Works offline once languages are downloaded. Also in 6 other languages.
 - [Konjac Translate: Learn Key Phrases From Every Translation](https://sonaorbit.app/konjac/blog/learn-key-phrases-from-translations/): Konjac Translate 1.5.0 highlights key phrases in translations. Tap for meaning and examples, save as cards. Also get Casual, Polite, or Short AI phrasing. Also in 6 other languages.
 - [Should You Allow Full Access for a Translation Keyboard?](https://sonaorbit.app/konjac/blog/keyboard-full-access/): Konjac Translate works without Full Access, but needs it to read copied text or use your AI key. See what changes and how to adjust the setting. Also in 6 other languages.

@@ -722,6 +722,7 @@ https://sonaorbit.app/konjac/blog/learn-key-phrases-from-translations/
 https://sonaorbit.app/konjac/blog/learn-phrases-with-translation-keyboard/
 https://sonaorbit.app/konjac/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/blog/translation-keyboard-privacy/
+https://sonaorbit.app/konjac/blog/what-language-is-that/
 https://sonaorbit.app/konjac/blog/zhuyin-english-word-lookup-keyboard/
 https://sonaorbit.app/konjac/de/
 https://sonaorbit.app/konjac/de/blog/
@@ -735,6 +736,7 @@ https://sonaorbit.app/konjac/de/blog/learn-key-phrases-from-translations/
 https://sonaorbit.app/konjac/de/blog/learn-phrases-with-translation-keyboard/
 https://sonaorbit.app/konjac/de/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/de/blog/translation-keyboard-privacy/
+https://sonaorbit.app/konjac/de/blog/what-language-is-that/
 https://sonaorbit.app/konjac/de/blog/zhuyin-english-word-lookup-keyboard/
 https://sonaorbit.app/konjac/de/privacy/
 https://sonaorbit.app/konjac/de/support/
@@ -750,6 +752,7 @@ https://sonaorbit.app/konjac/es/blog/learn-key-phrases-from-translations/
 https://sonaorbit.app/konjac/es/blog/learn-phrases-with-translation-keyboard/
 https://sonaorbit.app/konjac/es/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/es/blog/translation-keyboard-privacy/
+https://sonaorbit.app/konjac/es/blog/what-language-is-that/
 https://sonaorbit.app/konjac/es/blog/zhuyin-english-word-lookup-keyboard/
 https://sonaorbit.app/konjac/es/privacy/
 https://sonaorbit.app/konjac/es/support/
@@ -765,6 +768,7 @@ https://sonaorbit.app/konjac/fr/blog/learn-key-phrases-from-translations/
 https://sonaorbit.app/konjac/fr/blog/learn-phrases-with-translation-keyboard/
 https://sonaorbit.app/konjac/fr/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/fr/blog/translation-keyboard-privacy/
+https://sonaorbit.app/konjac/fr/blog/what-language-is-that/
 https://sonaorbit.app/konjac/fr/blog/zhuyin-english-word-lookup-keyboard/
 https://sonaorbit.app/konjac/fr/privacy/
 https://sonaorbit.app/konjac/fr/support/
@@ -802,6 +806,7 @@ https://sonaorbit.app/konjac/pt-BR/blog/learn-key-phrases-from-translations/
 https://sonaorbit.app/konjac/pt-BR/blog/learn-phrases-with-translation-keyboard/
 https://sonaorbit.app/konjac/pt-BR/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/pt-BR/blog/translation-keyboard-privacy/
+https://sonaorbit.app/konjac/pt-BR/blog/what-language-is-that/
 https://sonaorbit.app/konjac/pt-BR/blog/zhuyin-english-word-lookup-keyboard/
 https://sonaorbit.app/konjac/pt-BR/privacy/
 https://sonaorbit.app/konjac/pt-BR/support/
@@ -833,6 +838,7 @@ https://sonaorbit.app/konjac/zh-Hans/blog/learn-key-phrases-from-translations/
 https://sonaorbit.app/konjac/zh-Hans/blog/learn-phrases-with-translation-keyboard/
 https://sonaorbit.app/konjac/zh-Hans/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/zh-Hans/blog/translation-keyboard-privacy/
+https://sonaorbit.app/konjac/zh-Hans/blog/what-language-is-that/
 https://sonaorbit.app/konjac/zh-Hans/blog/zhuyin-english-word-lookup-keyboard/
 https://sonaorbit.app/konjac/zh-Hans/privacy/
 https://sonaorbit.app/konjac/zh-Hans/support/
@@ -848,6 +854,7 @@ https://sonaorbit.app/konjac/zh-Hant/blog/learn-key-phrases-from-translations/
 https://sonaorbit.app/konjac/zh-Hant/blog/learn-phrases-with-translation-keyboard/
 https://sonaorbit.app/konjac/zh-Hant/blog/offline-face-to-face-translation-apps/
 https://sonaorbit.app/konjac/zh-Hant/blog/translation-keyboard-privacy/
+https://sonaorbit.app/konjac/zh-Hant/blog/what-language-is-that/
 https://sonaorbit.app/konjac/zh-Hant/blog/zhuyin-english-word-lookup-keyboard/
 https://sonaorbit.app/konjac/zh-Hant/privacy/
 https://sonaorbit.app/konjac/zh-Hant/support/
