@@ -290,7 +290,7 @@ apps:
     name: "Goldstash"
     name_zh: "藏金"
     platforms: [iPhone]
-    status: "in review at the App Store"
+    status: "available"
     one_line: "A gold jewelry log: what you paid, and what it’s worth now."
     url: https://sonaorbit.app/goldstash/
   - id: dialtrail
