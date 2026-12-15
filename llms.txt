@@ -154,6 +154,8 @@ This file lists every app with a one-line description, then the guides and artic
 
 Notes from running the studio: building apps alone, App Review, AI agents and tools.
 
+- [Rong Zhuyin 1.0.2: Pro, with a dictionary, stats, a weekly report and 16 keyboard sounds](https://sonaorbit.app/blog/rong-zhuyin-pro/): Rong Zhuyin is a Zhuyin input method for Mac that types Chinese and English without switching. Version 1.0.2 adds Pro: a dictionary of its Chinese/English decisions, daily typing stats, a weekly report and 16 keyboard sounds, for a one-time NT$99.
+- [融注音 1.0.2：Pro 上線，加上字典、統計、週報和 16 種鍵盤音效](https://sonaorbit.app/blog/rong-zhuyin-pro-zh/) (in zh-Hant): 融注音是 Mac 上中英不用切換的注音輸入法。1.0.2 加入 Pro：管理中英判斷的字典、每天的打字統計、每週週報、16 種鍵盤音效，新台幣 99 元一次付清。免費版的功能不變。
 - [Chengshi 1.6: four things users wrote in about](https://sonaorbit.app/blog/chengshi-1-6/): Chengshi 1.6 adds what users asked for after 1.5: the time range in Pick a Time no longer runs off narrow screens, a Language row to change the app's language on its own, an app lock with Face ID, Touch ID or the passcode, and a way to specify your own Four Pillars.
 - [乘時 1.6：使用者來信提的四件事，這一版都做了](https://sonaorbit.app/blog/chengshi-1-6-zh/) (in zh-Hant): 乘時 1.6 把使用者回報的四件事做進去：挑時間的時段不再被切到、可以只替乘時換語言、打開 App 要驗證、自己指定四柱。選用的小奇解讀也能切回原本的說法、接著問，並且用在更多畫面。
 - [Turn the phone, not the map](https://sonaorbit.app/blog/chengshi-compass/): Chengshi 1.2 turns its direction dial into a working compass: which way you are facing, what the current hour's chart says about it, and how far to turn.
