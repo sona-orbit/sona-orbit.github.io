@@ -306,7 +306,7 @@ apps:
     name: "Pleatpeak"
     name_zh: "山褶"
     platforms: [iPhone]
-    status: "in review at the App Store"
+    status: "available"
     one_line: "Offline maps for Taiwan’s mountains, GPS tracks and the 100 Peaks."
     url: https://sonaorbit.app/pleatpeak/
 free_resources:
