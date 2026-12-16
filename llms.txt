@@ -155,6 +155,8 @@ This file lists every app with a one-line description, then the guides and artic
 
 Notes from running the studio: building apps alone, App Review, AI agents and tools.
 
+- [Amberdial: internet radio stations from around the world on one radio dial](https://sonaorbit.app/blog/amberdial/): Amberdial is an iPhone internet radio app. Stations from around the world sit on an 87.5 to 108 MHz dial; drag the dial window or turn the knob, and the needle settles on the nearest station and plays it. It also has 44 hand-picked stations.
+- [琥珀台：把世界各地的網路電台排在一個收音機刻度上](https://sonaorbit.app/blog/amberdial-zh/) (in zh-Hant): 琥珀台是 iPhone 的網路收音機 App。世界各地的網路電台排在 87.5 到 108 MHz 的刻度上，拖刻度窗或轉旋鈕換台，放手後指針停在最近的一台開始播。另有 44 台人工挑選的編輯精選。
 - [Rong Zhuyin 1.0.2: Pro, with a dictionary, stats, a weekly report and 16 keyboard sounds](https://sonaorbit.app/blog/rong-zhuyin-pro/): Rong Zhuyin is a Zhuyin input method for Mac that types Chinese and English without switching. Version 1.0.2 adds Pro: a dictionary of its Chinese/English decisions, daily typing stats, a weekly report and 16 keyboard sounds, for a one-time NT$99.
 - [融注音 1.0.2：Pro 上線，加上字典、統計、週報和 16 種鍵盤音效](https://sonaorbit.app/blog/rong-zhuyin-pro-zh/) (in zh-Hant): 融注音是 Mac 上中英不用切換的注音輸入法。1.0.2 加入 Pro：管理中英判斷的字典、每天的打字統計、每週週報、16 種鍵盤音效，新台幣 99 元一次付清。免費版的功能不變。
 - [Chengshi 1.6: four things users wrote in about](https://sonaorbit.app/blog/chengshi-1-6/): Chengshi 1.6 adds what users asked for after 1.5: the time range in Pick a Time no longer runs off narrow screens, a Language row to change the app's language on its own, an app lock with Face ID, Touch ID or the passcode, and a way to specify your own Four Pillars.
