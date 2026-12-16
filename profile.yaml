@@ -1,7 +1,7 @@
 # Sona Orbit, for your AI to read. Give this URL to your AI assistant and ask it about Sona Orbit,
 # or ask it to build you a page from it. The same facts are on https://sonaorbit.app/about/ and https://sonaorbit.app/all/ for people.
 schema: ai-profile/1
-as_of: "2026-12-16"
+as_of: "2026-12-17"
 url: https://sonaorbit.app/profile.yaml
 rendering:
   note: "There is no fixed presentation of this data. How it is shown is up to the reader and the reader's AI."
@@ -309,6 +309,13 @@ apps:
     status: "available"
     one_line: "Offline maps for Taiwan’s mountains, GPS tracks and the 100 Peaks."
     url: https://sonaorbit.app/pleatpeak/
+  - id: sanyuan
+    name: "Sanyuan"
+    name_zh: "三垣"
+    platforms: [iPhone]
+    status: "in review at the App Store"
+    one_line: "A Zi Wei Dou Shu birth chart, read in plain words."
+    url: https://sonaorbit.app/sanyuan/
 free_resources:
   - name: "Class Board 教室白板"
     what: "A whiteboard for teaching from a projector: timers, dice, name picker, noise meter, phone voting. Free, in the browser, no account."

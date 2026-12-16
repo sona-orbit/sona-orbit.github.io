@@ -29,6 +29,7 @@ This file lists every app with a one-line description, then the guides and artic
 - [Ear for Omi](https://sonaorbit.app/ear-for-omi/): A third-party iPhone app for the Omi pendant. Recordings go to a server you run and come back as topics, to-dos and memories. You'll need an Omi pendant and your own server. Taiwan only · US$139, one-time. Platforms: iPhone.
 - [超好約｜診所的 LINE 約診](https://sonaorbit.app/chaohaoyue/)
 - [Dialtrail: your own watch ticking on your iPhone, with where you bought it on the back](https://sonaorbit.app/dialtrail/)
+- [三垣 Sanyuan｜紫微斗數命盤與白話解讀（iPhone）](https://sonaorbit.app/sanyuan/)
 
 ## Parroting guides
 
@@ -150,6 +151,12 @@ This file lists every app with a one-line description, then the guides and artic
 ## Dialtrail: your own watch ticking on your iPhone, with where you bought it on the back guides
 
 - [How to Track Where You Bought Each Watch: Shop, Rate, Tax](https://sonaorbit.app/dialtrail/blog/record-where-you-bought-each-watch/): Own several watches? Here's what to record about each purchase: shop, city, currency, exchange rate, tax refund, and how Dialtrail keeps it on the watch back. Also in 9 other languages.
+
+## 三垣 Sanyuan guides
+
+- [紫微斗數四化是什麼：化祿、化權、化科、化忌白話說明](https://sonaorbit.app/sanyuan/blog/ziwei-sihua-lu-quan-ke-ji/) (in zh-Hant): 四化是祿、權、科、忌四個字，由天干決定哪四顆星被「化」。這篇用白話說明四化各代表什麼、十天干四化表、生年／大限／流年三層四化怎麼疊，以及化忌該怎麼讀，附範例盤。
+- [紫微斗數命盤怎麼看：十二宮是什麼、從哪一宮讀起](https://sonaorbit.app/sanyuan/blog/ziwei-twelve-palaces/) (in zh-Hant): 紫微斗數命盤有十二個宮，各看一件事：命宮看本性、財帛宮看錢、官祿宮看工作。這篇整理十二宮的意思、格子的排法、命宮怎麼定，以及先看命宮、再看三方四正的讀法，附一張範例盤。
+- [不知道出生時辰怎麼排紫微斗數：時辰影響什麼、怎麼挑](https://sonaorbit.app/sanyuan/blog/ziwei-unknown-birth-hour/) (in zh-Hant): 紫微斗數的命宮由出生月份和時辰決定，時辰不同，整張盤的宮位都會換。這篇說明時辰影響哪些地方、去哪裡找出生時間、時段對照表、真太陽時與晚子時，以及完全不知道時怎麼挑一個時辰先排。
 
 ## Work diary
 
