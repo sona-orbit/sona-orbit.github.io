@@ -239,6 +239,8 @@ apps:
     price_note: "iPhone · free with ads, never while you write"
     languages_note: "10 languages"
     url: https://sonaorbit.app/linchi/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6839639039
   - id: ripstub
     name: "Ripstub"
     name_zh: "日日"
@@ -284,8 +286,6 @@ apps:
     about: "A third-party iPhone app for the Omi pendant. Recordings go to a server you run and come back as topics, to-dos and memories. You'll need an Omi pendant and your own server. Taiwan only · US$139, one-time."
     about_zh: "Omi 吊墜的第三方 iPhone App。錄音送到你自己架的伺服器，整理成主題、待辦、記憶再帶回手機。需要 Omi 吊墜和自己的伺服器。只在台灣 · US$139 買斷。"
     url: https://sonaorbit.app/ear-for-omi/
-    app_store:
-      iPhone: https://apps.apple.com/app/id6831605497
   - id: goldstash
     name: "Goldstash"
     name_zh: "藏金"
@@ -293,6 +293,8 @@ apps:
     status: "available"
     one_line: "A gold jewelry log: what you paid, and what it’s worth now."
     url: https://sonaorbit.app/goldstash/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6842181083
   - id: dialtrail
     name: "Dialtrail"
     name_zh: "藏錶"
@@ -309,6 +311,8 @@ apps:
     status: "available"
     one_line: "Offline maps for Taiwan’s mountains, GPS tracks and the 100 Peaks."
     url: https://sonaorbit.app/pleatpeak/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6842612340
   - id: sanyuan
     name: "Sanyuan"
     name_zh: "三垣"

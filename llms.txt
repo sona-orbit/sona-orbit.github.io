@@ -162,6 +162,8 @@ This file lists every app with a one-line description, then the guides and artic
 
 Notes from running the studio: building apps alone, App Review, AI agents and tools.
 
+- [Tuning in to a station that is already playing: why I made Amberdial](https://sonaorbit.app/blog/amberdial-radio/): What I like about radio is the moment you land on a station and someone is already playing something. Amberdial puts internet radio stations from around the world on one dial, live in Brussels, New Orleans and Seoul at the same time.
+- [轉到一個正在播的台：做琥珀台的理由](https://sonaorbit.app/blog/amberdial-radio-zh/) (in zh-Hant): 喜歡收音機的地方，是轉到一個台的那一刻，有人正在播。琥珀台把世界各地的網路電台排在一個刻度上，同一時間，布魯塞爾、紐奧良、首爾的台都在播。
 - [Amberdial: internet radio stations from around the world on one radio dial](https://sonaorbit.app/blog/amberdial/): Amberdial is an iPhone internet radio app. Stations from around the world sit on an 87.5 to 108 MHz dial; drag the dial window or turn the knob, and the needle settles on the nearest station and plays it. It also has 44 hand-picked stations.
 - [琥珀台：把世界各地的網路電台排在一個收音機刻度上](https://sonaorbit.app/blog/amberdial-zh/) (in zh-Hant): 琥珀台是 iPhone 的網路收音機 App。世界各地的網路電台排在 87.5 到 108 MHz 的刻度上，拖刻度窗或轉旋鈕換台，放手後指針停在最近的一台開始播。另有 44 台人工挑選的編輯精選。
 - [Rong Zhuyin 1.0.2: Pro, with a dictionary, stats, a weekly report and 16 keyboard sounds](https://sonaorbit.app/blog/rong-zhuyin-pro/): Rong Zhuyin is a Zhuyin input method for Mac that types Chinese and English without switching. Version 1.0.2 adds Pro: a dictionary of its Chinese/English decisions, daily typing stats, a weekly report and 16 keyboard sounds, for a one-time NT$99.
