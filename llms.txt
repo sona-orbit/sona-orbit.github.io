@@ -195,6 +195,10 @@ Notes from running the studio: building apps alone, App Review, AI agents and to
 - [Nine apps were waiting for App Review. Here is what happened.](https://sonaorbit.app/blog/after-app-review/): A work diary from a one-person app studio: live apps went from 5 to 9, one Mac version was rejected, Google indexed 134 of 499 pages, and I built a twelfth app that only I use.
 - [A day of looking after 11 apps, alone](https://sonaorbit.app/blog/a-day-of-looking-after-11-apps/): A work diary from a one-person app studio: a day with no new features, 10 projects backed up, 9 versions waiting for App Review and 37 keyword sets rewritten.
 
+## Chinese divination site
+
+- [Sona Orbit 命理](https://mingli.sonaorbit.app/): online I Ching casting (three coins or numbers; primary and changed hexagram with najia, six relatives and six spirits), the 64 hexagrams of the Zhouyi, and 29 public-domain classical Chinese divination texts in Traditional and Simplified Chinese. Its own index: https://mingli.sonaorbit.app/llms.txt
+
 ## Optional
 
 - [Structured profile](https://sonaorbit.app/profile.yaml): the studio and every app as YAML (status, platforms, languages, store links), with notes on how to present it
