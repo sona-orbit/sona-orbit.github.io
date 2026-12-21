@@ -1,7 +1,7 @@
 # Sona Orbit, for your AI to read. Give this URL to your AI assistant and ask it about Sona Orbit,
 # or ask it to build you a page from it. The same facts are on https://sonaorbit.app/about/ and https://sonaorbit.app/all/ for people.
 schema: ai-profile/1
-as_of: "2026-12-18"
+as_of: "2026-12-21"
 url: https://sonaorbit.app/profile.yaml
 rendering:
   note: "There is no fixed presentation of this data. How it is shown is up to the reader and the reader's AI."
@@ -221,13 +221,15 @@ apps:
     name: "Momo Dog"
     name_zh: "摸摸狗"
     platforms: [iPhone]
-    status: "in review at the App Store"
+    status: "available"
     one_line: "Pet a sleeping dog before bed."
     about: "A calming iPhone app: stroke a sleeping dog with your finger. The fur bends under your touch and springs back, its breathing slows, and it drifts into a deep sleep. No scores, no tasks, no account."
     about_zh: "讓人放鬆的 iPhone App：用手指摸一隻睡著的狗。毛會順著手指倒下、放開又彈回來，牠的呼吸慢慢變緩，最後睡熟。沒有分數、沒有任務、不用帳號。"
     price_note: "iPhone · free with 5 dogs · one-time membership for all 20, no ads"
     languages_note: "9 languages"
     url: https://sonaorbit.app/momo-dog/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6839511100
   - id: linchi
     name: "Linchi"
     name_zh: "臨池"
@@ -320,6 +322,8 @@ apps:
     status: "available"
     one_line: "A Zi Wei Dou Shu birth chart, read in plain words."
     url: https://sonaorbit.app/sanyuan/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6848072054
 free_resources:
   - name: "Class Board 教室白板"
     what: "A whiteboard for teaching from a projector: timers, dice, name picker, noise meter, phone voting. Free, in the browser, no account."
