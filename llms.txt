@@ -26,6 +26,7 @@ This file lists every app with a one-line description, then the guides and artic
 - [Ripstub (日日)](https://sonaorbit.app/ripstub/): Habit tracker where every habit is a ticket: do it, then tear off the stub and keep it. Platforms: iPhone.
 - [Hourblok (時塊)](https://sonaorbit.app/hourblok/): Geometric clock widgets for StandBy, with 12 faces and blocks you make yourself. Platforms: iPhone.
 - [Class Board (教室白板)](https://board.sonaorbit.app/): A whiteboard for teaching from a projector: timers, dice, name picker, noise meter, and students voting from their phones. Free in the browser, nothing to install, and what you put on the board stays on your computer. Platforms: Web.
+- [Mingli (命理：線上起卦與古籍)](https://mingli.sonaorbit.app/): Cast an I Ching hexagram in the browser with three coins or a number, and get the primary and changed hexagrams with the line texts of the Zhouyi. The site also has all 64 hexagrams and 29 classical Chinese divination texts to read online. In Traditional and Simplified Chinese. Platforms: Web.
 - [Ear for Omi](https://sonaorbit.app/ear-for-omi/): A third-party iPhone app for the Omi pendant. Recordings go to a server you run and come back as topics, to-dos and memories. You'll need an Omi pendant and your own server. Taiwan only · US$139, one-time. Platforms: iPhone.
 - [超好約｜診所的 LINE 約診](https://sonaorbit.app/chaohaoyue/)
 - [Dialtrail: your own watch ticking on your iPhone, with where you bought it on the back](https://sonaorbit.app/dialtrail/)

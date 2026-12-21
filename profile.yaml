@@ -280,6 +280,17 @@ apps:
     price_note: "Free · in the browser"
     languages_note: "10 languages"
     url: https://board.sonaorbit.app/
+  - id: mingli
+    name: "Mingli"
+    name_zh: "命理：線上起卦與古籍"
+    platforms: [Web]
+    status: "available"
+    one_line: "Cast an I Ching hexagram and read the classics, in Chinese."
+    about: "Cast an I Ching hexagram in the browser with three coins or a number, and get the primary and changed hexagrams with the line texts of the Zhouyi. The site also has all 64 hexagrams and 29 classical Chinese divination texts to read online. In Traditional and Simplified Chinese."
+    about_zh: "在瀏覽器裡擲三枚銅錢或輸入數字起卦，排出本卦、變卦、世應、納甲、六親、六獸，附《周易》卦辭與爻辭。另有周易六十四卦原文，以及 29 部命理古籍可以線上閱讀。"
+    price_note: "Free · in the browser"
+    languages_note: "Traditional and Simplified Chinese"
+    url: https://mingli.sonaorbit.app/
   - id: ear-for-omi
     name: "Ear for Omi"
     platforms: [iPhone]
