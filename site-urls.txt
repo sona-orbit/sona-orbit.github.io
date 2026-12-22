@@ -1366,6 +1366,9 @@ https://sonaorbit.app/momo-dog/privacy/
 https://sonaorbit.app/momo-dog/pt-BR/
 https://sonaorbit.app/momo-dog/pt-BR/guide/
 https://sonaorbit.app/momo-dog/pt-BR/privacy/
+https://sonaorbit.app/momo-dog/vi/
+https://sonaorbit.app/momo-dog/vi/guide/
+https://sonaorbit.app/momo-dog/vi/privacy/
 https://sonaorbit.app/momo-dog/zh-Hans/
 https://sonaorbit.app/momo-dog/zh-Hans/guide/
 https://sonaorbit.app/momo-dog/zh-Hans/privacy/
