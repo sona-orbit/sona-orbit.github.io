@@ -163,6 +163,8 @@ This file lists every app with a one-line description, then the guides and artic
 
 Notes from running the studio: building apps alone, App Review, AI agents and tools.
 
+- [Poke Box: a punch-the-paper prize game for a shop tablet, with your own prizes](https://sonaorbit.app/blog/pokebox/): Poke Box is a 3D version of the Taiwanese punch-the-paper prize box that runs in a browser. Press a square until the paper breaks, pull out the slip, and match its claim number to a prize. You set the grid, prizes, photos and quantities. Ten languages, with a Lunar New Year set.
+- [戳戳樂 店面版：放在櫃台平板上的線上戳戳樂，獎品和格數自己設](https://sonaorbit.app/blog/pokebox-zh/) (in zh-Hant): 戳戳樂 店面版是在瀏覽器打開的 3D 戳戳樂。按住格子把紙戳破，抽出紙條開獎，再拿兌獎號換獎品。格數、獎品、照片和數量由店家設定，另有過年紅包組，介面有十種語言。
 - [Linchi: brush calligraphy with your finger, where the ink runs dry and bleeds](https://sonaorbit.app/blog/linchi/): Linchi is an iPhone app for writing Chinese brush calligraphy with your finger. Five brushes, an inkstone and four papers; the brush takes up ink, runs dry and bleeds. Hang finished works in your Studio and export 15, 30 or 60 second time-lapse videos. Free with ads.
 - [臨池：用手指在 iPhone 上寫毛筆字，筆會吃墨、會乾、會暈](https://sonaorbit.app/blog/linchi-zh/) (in zh-Hant): 臨池是 iPhone 的毛筆字 App：五支筆、一方硯台、四種紙，用手指寫，筆會吃墨、飛白、暈墨。寫好晾進書齋，可以重播、輸出 15／30／60 秒縮時影片。免費，有廣告。
 - [Ringside: draw an area on the map and get notified of new foreclosure auctions in Taiwan](https://sonaorbit.app/blog/ringside/): Ringside is an iPhone app for Taiwan's court property auctions. Every listing from the courts and the Administrative Enforcement Agency on one map; draw an area, set filters, and get a push for new listings, price drops and new dates. Free for 21 days.
