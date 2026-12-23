@@ -343,6 +343,8 @@ free_resources:
     what: "Free to take, no sign-up."
     url: https://res.sonaorbit.app/
 for_developers:
+  - title: "Shulu 熟路: browser automation for AI agents"
+    url: https://sonaorbit.app/shulu/
   - title: "Why agents get worse with memory"
     url: https://sonaorbit.app/blog/why-agents-get-worse-with-memory/
   - title: "Agent memory: what to keep, what to prune"

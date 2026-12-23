@@ -1415,11 +1415,19 @@ https://sonaorbit.app/moon-egg/zh-Hant/support/
 https://sonaorbit.app/nomanual/
 https://sonaorbit.app/nomanual/blog/
 https://sonaorbit.app/nomanual/blog/birth-chart-without-birth-time/
+https://sonaorbit.app/nomanual/calendar/
+https://sonaorbit.app/nomanual/charts/
+https://sonaorbit.app/nomanual/fix/
+https://sonaorbit.app/nomanual/match/
 https://sonaorbit.app/nomanual/privacy/
 https://sonaorbit.app/nomanual/support/
 https://sonaorbit.app/nomanual/zh-Hant/
 https://sonaorbit.app/nomanual/zh-Hant/blog/
 https://sonaorbit.app/nomanual/zh-Hant/blog/birth-chart-without-birth-time/
+https://sonaorbit.app/nomanual/zh-Hant/calendar/
+https://sonaorbit.app/nomanual/zh-Hant/charts/
+https://sonaorbit.app/nomanual/zh-Hant/fix/
+https://sonaorbit.app/nomanual/zh-Hant/match/
 https://sonaorbit.app/nomanual/zh-Hant/privacy/
 https://sonaorbit.app/nomanual/zh-Hant/support/
 https://sonaorbit.app/pages/
@@ -1717,6 +1725,7 @@ https://sonaorbit.app/shoo/zh-Hant/blog/
 https://sonaorbit.app/shoo/zh-Hant/blog/hide-windows-before-screen-sharing-mac/
 https://sonaorbit.app/shoo/zh-Hant/privacy/
 https://sonaorbit.app/shoo/zh-Hant/support/
+https://sonaorbit.app/shulu/
 https://sonaorbit.app/trial-toolbox/
 https://sonaorbit.app/trial-toolbox/blog/
 https://sonaorbit.app/trial-toolbox/blog/case-files-to-ai-deidentify-restore/
