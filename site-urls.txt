@@ -377,6 +377,9 @@ https://sonaorbit.app/deepstash/support/
 https://sonaorbit.app/deepstash/th/
 https://sonaorbit.app/deepstash/th/privacy/
 https://sonaorbit.app/deepstash/th/support/
+https://sonaorbit.app/deepstash/vi/
+https://sonaorbit.app/deepstash/vi/privacy/
+https://sonaorbit.app/deepstash/vi/support/
 https://sonaorbit.app/deepstash/zh-Hans/
 https://sonaorbit.app/deepstash/zh-Hans/blog/
 https://sonaorbit.app/deepstash/zh-Hans/blog/home-inventory-app-iphone-comparison/
