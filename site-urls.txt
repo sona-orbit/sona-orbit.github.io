@@ -1382,6 +1382,16 @@ https://sonaorbit.app/momo-dog/zh-Hans/privacy/
 https://sonaorbit.app/momo-dog/zh-Hant/
 https://sonaorbit.app/momo-dog/zh-Hant/guide/
 https://sonaorbit.app/momo-dog/zh-Hant/privacy/
+https://sonaorbit.app/nomanual/
+https://sonaorbit.app/nomanual/blog/
+https://sonaorbit.app/nomanual/blog/birth-chart-without-birth-time/
+https://sonaorbit.app/nomanual/privacy/
+https://sonaorbit.app/nomanual/support/
+https://sonaorbit.app/nomanual/zh-Hant/
+https://sonaorbit.app/nomanual/zh-Hant/blog/
+https://sonaorbit.app/nomanual/zh-Hant/blog/birth-chart-without-birth-time/
+https://sonaorbit.app/nomanual/zh-Hant/privacy/
+https://sonaorbit.app/nomanual/zh-Hant/support/
 https://sonaorbit.app/pages/
 https://sonaorbit.app/pandays/
 https://sonaorbit.app/pandays/de/
