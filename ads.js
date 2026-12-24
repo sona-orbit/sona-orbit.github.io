@@ -28,6 +28,19 @@
       if (hs.length > 2) { var b = block(hs[1]); b.parentNode.insertBefore(unit(), b); made++; }
       var box = hs.length ? block(hs[hs.length - 1]).parentNode : art, last = box.lastElementChild;
       while (last && /^(ASIDE|NAV)$/.test(last.tagName) && last.previousElementSibling) last = last.previousElementSibling;
+      // Google 搜尋的「加入收藏」官方按鈕（原名偏好來源；John 12-24：文章頁文末）。排在文末廣告之前，捲到附近才載入 Google 的程式。
+      if (last && h === "sonaorbit.app") {
+        var fv = document.createElement("div"), fb = document.createElement("div");
+        fv.style.cssText = "margin:2.5rem 0 1.5rem;min-height:40px;clear:both";
+        fb.setAttribute("google-favorites-btn", "");
+        if (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) fb.setAttribute("data-theme", "dark");
+        fv.appendChild(fb);
+        last.parentNode.insertBefore(fv, last.nextSibling);
+        last = fv;
+        var fload = function () { var g = document.createElement("script"); g.async = true; g.src = "https://news.google.com/swg/js/v1/publisher.js"; document.head.appendChild(g); };
+        if ("IntersectionObserver" in window) { var fio = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { fio.disconnect(); fload(); } }, { rootMargin: "600px" }); fio.observe(fv); }
+        else fload();
+      }
       if (last) { last.parentNode.insertBefore(unit(), last.nextSibling); made++; }
       window.adsbygoogle = window.adsbygoogle || [];
       while (made--) window.adsbygoogle.push({});
