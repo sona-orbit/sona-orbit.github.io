@@ -1671,15 +1671,6 @@ https://sonaorbit.app/rong-zhuyin/zh-Hant/pro/
 https://sonaorbit.app/rong-zhuyin/zh-Hant/refund/
 https://sonaorbit.app/rong-zhuyin/zh-Hant/support/
 https://sonaorbit.app/rong-zhuyin/zh-Hant/terms/
-https://sonaorbit.app/sanyuan/
-https://sonaorbit.app/sanyuan/blog/
-https://sonaorbit.app/sanyuan/blog/ziwei-sihua-lu-quan-ke-ji/
-https://sonaorbit.app/sanyuan/blog/ziwei-twelve-palaces/
-https://sonaorbit.app/sanyuan/blog/ziwei-unknown-birth-hour/
-https://sonaorbit.app/sanyuan/privacy/
-https://sonaorbit.app/sanyuan/screens/
-https://sonaorbit.app/sanyuan/support/
-https://sonaorbit.app/sanyuan/terms/
 https://sonaorbit.app/shoo/
 https://sonaorbit.app/shoo/blog/
 https://sonaorbit.app/shoo/blog/hide-windows-before-screen-sharing-mac/
