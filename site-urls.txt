@@ -1728,6 +1728,7 @@ https://sonaorbit.app/shoo/zh-Hant/blog/hide-windows-before-screen-sharing-mac/
 https://sonaorbit.app/shoo/zh-Hant/privacy/
 https://sonaorbit.app/shoo/zh-Hant/support/
 https://sonaorbit.app/shulu/
+https://sonaorbit.app/shulu/zh-Hant/
 https://sonaorbit.app/trial-toolbox/
 https://sonaorbit.app/trial-toolbox/blog/
 https://sonaorbit.app/trial-toolbox/blog/case-files-to-ai-deidentify-restore/

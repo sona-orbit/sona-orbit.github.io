@@ -5,8 +5,9 @@
 <id>https://sonaorbit.app/</id>
 <link rel="self" type="application/atom+xml" href="https://sonaorbit.app/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://sonaorbit.app/"/>
-<updated>2026-12-23T00:00:00Z</updated>
+<updated>2026-12-24T00:00:00Z</updated>
 <author><name>Sona Orbit</name></author>
+<entry><title>熟路 Shulu：網頁操作一次，之後自動重跑</title><link rel="alternate" type="text/html" href="https://sonaorbit.app/shulu/zh-Hant/" hreflang="zh-Hant"/><id>https://sonaorbit.app/shulu/zh-Hant/</id><updated>2026-12-24T00:00:00Z</updated></entry>
 <entry><title>熟路 Shulu：給 AI 代理的瀏覽器自動化引擎</title><link rel="alternate" type="text/html" href="https://sonaorbit.app/shulu/" hreflang="zh-Hant"/><id>https://sonaorbit.app/shulu/</id><updated>2026-12-23T00:00:00Z</updated></entry>
 <entry><title>使用說明：我的說明書</title><link rel="alternate" type="text/html" href="https://sonaorbit.app/nomanual/zh-Hant/support/" hreflang="zh-Hant"/><id>https://sonaorbit.app/nomanual/zh-Hant/support/</id><updated>2026-12-23T00:00:00Z</updated></entry>
 <entry><title>隱私權政策：我的說明書</title><link rel="alternate" type="text/html" href="https://sonaorbit.app/nomanual/zh-Hant/privacy/" hreflang="zh-Hant"/><id>https://sonaorbit.app/nomanual/zh-Hant/privacy/</id><updated>2026-12-23T00:00:00Z</updated></entry>
@@ -1006,5 +1007,4 @@
 <entry><title>音楽の授業で使えるオンラインメトロノーム：タップテンポ・アクセント・振り子・カウントイン | Class Board</title><link rel="alternate" type="text/html" href="https://board.sonaorbit.app/ja/tools/online-metronome/" hreflang="ja"/><id>https://board.sonaorbit.app/ja/tools/online-metronome/</id><updated>2026-12-03T00:00:00Z</updated></entry>
 <entry><title>授業用オンラインホワイトボード：図形・黒板・マス目や五線譜の背景 | Class Board</title><link rel="alternate" type="text/html" href="https://board.sonaorbit.app/ja/tools/online-drawing-board/" hreflang="ja"/><id>https://board.sonaorbit.app/ja/tools/online-drawing-board/</id><updated>2026-12-03T00:00:00Z</updated></entry>
 <entry><title>教室で使えるオンラインサイコロ：最大6個、コイン・文字・計算記号・自由な面 | Class Board</title><link rel="alternate" type="text/html" href="https://board.sonaorbit.app/ja/tools/online-dice-roller/" hreflang="ja"/><id>https://board.sonaorbit.app/ja/tools/online-dice-roller/</id><updated>2026-12-03T00:00:00Z</updated></entry>
-<entry><title>教室のボードで使える大きなオンライン電卓：履歴・パーセント計算つき | Class Board</title><link rel="alternate" type="text/html" href="https://board.sonaorbit.app/ja/tools/online-calculator-for-classroom/" hreflang="ja"/><id>https://board.sonaorbit.app/ja/tools/online-calculator-for-classroom/</id><updated>2026-12-03T00:00:00Z</updated></entry>
 </feed>
