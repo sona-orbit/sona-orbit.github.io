@@ -217,6 +217,21 @@ Notes from running the studio: building apps alone, App Review, AI agents and to
 - [Nine apps were waiting for App Review. Here is what happened.](https://sonaorbit.app/blog/after-app-review/): A work diary from a one-person app studio: live apps went from 5 to 9, one Mac version was rejected, Google indexed 134 of 499 pages, and I built a twelfth app that only I use.
 - [A day of looking after 11 apps, alone](https://sonaorbit.app/blog/a-day-of-looking-after-11-apps/): A work diary from a one-person app studio: a day with no new features, 10 projects backed up, 9 versions waiting for App Review and 37 keyword sets rewritten.
 
+## Free tools and printables (res.sonaorbit.app)
+
+All run in the browser with no sign-up; what you type stays on the device. Most are in 10 languages.
+
+- [Spin the wheel](https://res.sonaorbit.app/tools/spin-the-wheel/): random picker wheel with your own entries, one per line; can remove winners and keeps a list of results
+- [Scratch card maker](https://res.sonaorbit.app/tools/scratch-card/): enter prizes and card counts, pick a card and rub off the coating with a finger or mouse
+- [Red envelope lucky draw](https://res.sonaorbit.app/tools/red-envelope-draw/): pack envelopes by amount or split a total at random, then take turns opening them; English, Chinese, Japanese (お年玉くじ引き), Korean and Vietnamese
+- [Poke Box](https://res.sonaorbit.app/tools/pokebox/): a 3D punch box prize game for a tablet, with your own prizes, quantities and price; Lunar New Year and office party sets
+- [Multiplication table printables](https://res.sonaorbit.app/tools/multiplication-table/): times tables to 9, 10 or 12, a blank chart and practice sheets with answers, as PDF
+- [2027 printable calendar](https://res.sonaorbit.app/tools/printable-calendar/): the whole year on one page or one month per page, A4 and Letter PDF
+- [Zhuyin (Bopomofo) worksheets](https://res.sonaorbit.app/tools/zhuyin-worksheets/): practice sheets and a one-page chart of all 37 symbols with pinyin
+- [Kana worksheets](https://res.sonaorbit.app/tools/kana-worksheets/): hiragana and katakana practice sheets to print, stroke-order pages for each kana, and a copybook maker
+- [Wallpapers](https://res.sonaorbit.app/wallpapers/): free phone wallpapers, including kana charts for the Lock Screen
+- [Class Board](https://board.sonaorbit.app/): a classroom whiteboard in the browser with a timer, noise meter, scoreboard, points, station rotation and check-in
+
 ## Chinese divination site
 
 - [Sona Orbit 命理](https://mingli.sonaorbit.app/): online I Ching casting (three coins or numbers; primary and changed hexagram with najia, six relatives and six spirits), the 64 hexagrams of the Zhouyi, and 29 public-domain classical Chinese divination texts in Traditional and Simplified Chinese. Its own index: https://mingli.sonaorbit.app/llms.txt
