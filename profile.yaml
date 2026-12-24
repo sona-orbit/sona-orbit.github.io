@@ -342,6 +342,22 @@ free_resources:
   - name: "Wallpapers, coloring pages, kana practice sheets"
     what: "Free to take, no sign-up."
     url: https://res.sonaorbit.app/
+free_tools:   # no price, no ads, no paid version; installed on a computer
+  - name: "Meeting Recorder"
+    name_zh: "會議錄音筆記"
+    what: "Mac app that records and transcribes a meeting on the device, tells you when the talk drifts from what you came to discuss, and writes the summary and to-dos at the end. No account. The app itself is in Traditional Chinese."
+    needs: "macOS 26 or later, Apple silicon"
+    url: https://sonaorbit.app/meeting-recorder/
+  - name: "Shulu"
+    name_zh: "熟路"
+    what: "Open-source browser automation. Do a web task once, save it as a recipe, and replay it in the Chrome you already have, from the command line or from any AI assistant that supports MCP."
+    needs: "macOS or Linux, Node.js 22.13 or later, Google Chrome"
+    url: https://sonaorbit.app/shulu/
+  - name: "Parroting training kit"
+    name_zh: "學舌鳥語音模型訓練"
+    what: "Open-source kit that fine-tunes a speech recognition model on your own recordings and exports a file you import into Parroting, the voice typing app for Mac."
+    needs: "Linux, or Windows with WSL2, and an NVIDIA GPU with 8 GB or more"
+    url: https://github.com/sona-orbit/parroting-asr-training
 for_developers:
   - title: "Shulu 熟路: browser automation for AI agents"
     url: https://sonaorbit.app/shulu/
