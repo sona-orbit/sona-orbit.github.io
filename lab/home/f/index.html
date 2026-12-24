@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f0ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161614" media="(prefers-color-scheme: dark)">
+<title>F 分疊 — Sona Orbit home (draft)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Caveat:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+@font-face{font-family:'SO Quotes';src:local('Helvetica Neue'),local('HelveticaNeue'),local('Arial'),local('Roboto');unicode-range:U+2018-201F,U+2026}
+:root{--bg:#f2f0ea;--surface:#fbfaf6;--ink:#1d1c19;--sub:#66635b;--line:#dcd9d0;--accent:#a8462a;--note:#fbe98a;--paper:#fff;--chip:#e8e5dd;
+--shadow:0 1px 2px rgba(40,36,28,.08),0 6px 18px rgba(40,36,28,.08);--lift:0 2px 6px rgba(40,36,28,.14),0 22px 44px rgba(40,36,28,.18);
+--serif:'Instrument Serif','Noto Serif TC',Georgia,serif;--hand:Caveat,'Comic Sans MS',cursive;--mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+--sans:'SO Quotes','Noto Sans TC',-apple-system,'PingFang TC',system-ui,sans-serif;--gut:clamp(20px,5.5vw,80px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161614;--surface:#1f1e1b;--ink:#ebe9e3;--sub:#a29e94;--line:#34332f;--accent:#e08a68;--note:#e9d77a;--paper:#f1eee6;--chip:#2b2a26;
+--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);--lift:0 2px 8px rgba(0,0,0,.5),0 26px 50px rgba(0,0,0,.55);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#161614;--surface:#1f1e1b;--ink:#ebe9e3;--sub:#a29e94;--line:#34332f;--accent:#e08a68;--note:#e9d77a;--paper:#f1eee6;--chip:#2b2a26;
+--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);--lift:0 2px 8px rgba(0,0,0,.5),0 26px 50px rgba(0,0,0,.55);color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:1rem/1.7 var(--sans);overflow-x:hidden}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{text-wrap:balance;margin:0}p{margin:0;text-wrap:pretty}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.top{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px max(var(--gut),env(safe-area-inset-right,0px)) 18px max(var(--gut),env(safe-area-inset-left,0px))}
+.top.rule{border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none;color:var(--ink)}
+.brand b{font:700 1.9rem/1 var(--hand)}.brand small{font:.72rem var(--mono);color:var(--sub);letter-spacing:.04em}
+.nav{display:flex;gap:28px;font-size:.95rem;white-space:nowrap}
+.nav a{text-decoration:none}.nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
+.nav .work{color:var(--accent)}
+.menu{display:none;position:relative}
+.menu summary{list-style:none;font:500 .85rem var(--sans);color:var(--bg);background:var(--ink);border-radius:999px;padding:8px 16px;min-height:40px;display:flex;align-items:center;cursor:pointer}
+.menu summary::-webkit-details-marker{display:none}
+.menu nav{position:absolute;right:0;top:calc(100% + 8px);z-index:50;display:grid;min-width:210px;padding:8px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--lift)}
+.menu nav a{padding:10px 12px;border-radius:8px;text-decoration:none}.menu nav a:hover{background:var(--chip);color:inherit}
+@media (max-width:900px){.nav,.brand small{display:none}.menu{display:block}}
+.pill{font:500 .78rem var(--mono);border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink)}
+.pill[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.eyebrow{font:500 .75rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--sub)}
+.mono{font-family:var(--mono)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:500}
+.aibox{display:grid;gap:14px;padding:clamp(20px,3vw,32px);border:1px dashed var(--line);border-radius:18px;background:var(--surface);max-width:860px}
+.aibox h2{font:400 clamp(1.5rem,2.4vw,2.1rem)/1.15 var(--serif);margin:0;text-wrap:balance}.aibox p{margin:0;color:var(--sub);max-width:62ch}
+.aibox .u{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.aibox code{font:500 .95rem ui-monospace,SFMono-Regular,Menlo,monospace;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);overflow-wrap:anywhere;user-select:all}
+.aibox button{font:inherit;font-weight:500;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}.aibox .try{font-size:.9rem}
+.btn.dark{background:var(--ink);color:var(--bg)}.btn.dark:hover{color:var(--bg);opacity:.9}.btn.line{border:1px solid var(--line);color:var(--ink)}
+.foot{padding:48px var(--gut) 32px;border-top:1px solid var(--line);display:grid;gap:40px;font-size:.92rem}
+.foot .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:28px}
+.foot .cols div{display:grid;gap:6px;align-content:start}.foot .cols a{text-decoration:none}.foot .cols a:hover{text-decoration:underline}
+.foot .k{font:500 .7rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--sub)}
+.foot .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--sub);font-size:.82rem;border-top:1px solid var(--line);padding-top:20px}
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+
+:root:root:root{--paper:#fff}
+.lab{max-width:calc(100vw - 12px);position:fixed;left:50%;bottom:max(10px,env(safe-area-inset-bottom,0px));translate:-50% 0;z-index:90;display:flex;gap:2px;padding:4px;border-radius:999px;background:var(--ink);box-shadow:var(--lift);font:500 .72rem var(--mono)}
+.lab a{color:var(--bg);text-decoration:none;padding:8px 9px;border-radius:999px;white-space:nowrap}.lab a[aria-current]{background:var(--bg);color:var(--ink)}.lab a:hover{color:var(--bg)}.lab a[aria-current]:hover{color:var(--ink)}
+.mini{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;padding:18px var(--gut) 76px;font-size:.86rem;color:var(--sub)}.mini a{color:var(--sub);text-decoration:none}.mini a:hover{color:var(--ink);text-decoration:underline}
+
+.c{container-type:inline-size;list-style:none}
+.c a{position:relative;display:block;aspect-ratio:2/3;border-radius:10px;background:var(--paper);box-shadow:var(--shadow);text-decoration:none;rotate:var(--r,0deg);
+transition:transform .35s cubic-bezier(.2,.7,.2,1),rotate .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease;-webkit-user-drag:none;-webkit-tap-highlight-color:transparent}
+.c img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:6% 6% 18%;pointer-events:none}
+.c .nm{position:absolute;left:7%;right:5%;bottom:4.5%;font:700 clamp(.82rem,12cqw,1.7rem)/1 var(--hand);color:#1d1c19}.c.work .nm{color:#a8462a}
+.c.gone a{visibility:hidden}.c[hidden]{display:none}
+.grid{--n:7;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:clamp(20px,3vw,42px) clamp(12px,2vw,30px)}
+.grid .c:nth-child(5n+1){--r:-1.1deg}.grid .c:nth-child(5n+2){--r:.7deg}.grid .c:nth-child(5n+3){--r:-.3deg}.grid .c:nth-child(5n+4){--r:1deg}.grid .c:nth-child(5n){--r:-.6deg}
+@media (hover:hover){.grid .c a:hover{transform:translateY(-7px);rotate:0deg;box-shadow:var(--lift)}}
+.grid .c a:focus-visible{transform:translateY(-7px);rotate:0deg;box-shadow:var(--lift)}
+@media (max-width:1100px){.grid{--n:6}}@media (max-width:900px){.grid{--n:5}}@media (max-width:700px){.grid{--n:4}}@media (max-width:520px){.grid{--n:3}}
+.pick{position:fixed;inset:0;z-index:80;display:grid;place-items:center;perspective:1600px;background:color-mix(in srgb,var(--bg) 84%,transparent);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);opacity:0;transition:opacity .25s ease}
+.pick.on{opacity:1}.pick[hidden]{display:none}
+.pcard{position:relative;width:min(78vw,340px,calc(66svh*2/3));aspect-ratio:2/3;transform-style:preserve-3d;transform:rotateY(180deg)}
+.pcard>div{position:absolute;inset:0;border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:var(--lift);overflow:hidden}
+.pfront{background:var(--paper)}.pfront img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:6% 6% 18%}
+.pfront .nm{position:absolute;left:7%;right:5%;bottom:4.5%;font:700 2.2rem/1 var(--hand);color:#1d1c19}
+.pback{transform:rotateY(180deg);background:var(--paper);color:#1d1c19;display:flex;flex-direction:column;gap:6px;padding:clamp(18px,7%,26px)}
+.pback .st{font:500 .7rem/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#66635b;padding-right:40px;min-height:2.8em}
+.pback .art{flex:1;min-height:0;width:100%;object-fit:contain;margin:0 0 6px}
+.pback h2{font:400 clamp(1.8rem,8.4vw,2.4rem)/1.04 var(--serif)}.pback .zh{color:#66635b;font-size:.95rem;min-height:1.5em}
+.pback p{font-size:1.02rem;line-height:1.5;margin:2px 0 14px;min-height:3em}
+.pback .visit{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;background:#1d1c19;color:#fbfaf6;text-decoration:none;font-weight:500}.pback .visit:hover{color:#fbfaf6;opacity:.88}
+.pclose{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:#66635b;font:400 1.5rem/1 var(--sans);cursor:pointer}.pclose:hover{color:#1d1c19;background:#eeebe3}
+@media (prefers-reduced-motion:reduce){.c a,.pick{transition:none}}
+
+.f{max-width:1280px;margin:0 auto;padding:clamp(8px,2vw,28px) var(--gut) clamp(40px,6vw,88px)}
+.f h1{font:400 clamp(1.9rem,3.6vw,3.3rem)/1.05 var(--serif);letter-spacing:-.01em;text-align:center;max-width:22ch;margin:0 auto}
+.stacks{list-style:none;margin:clamp(34px,6vh,72px) auto 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,5vw,84px);max-width:980px;scroll-margin-top:16px}
+.stack{appearance:none;border:0;background:none;color:inherit;font:inherit;cursor:pointer;display:grid;justify-items:center;gap:6px;width:100%;padding:0;-webkit-tap-highlight-color:transparent}
+.pile{position:relative;display:block;width:min(100%,176px);aspect-ratio:2/3;margin-bottom:clamp(12px,1.8vw,22px)}
+.pile i{position:absolute;inset:0;border-radius:10px;background:var(--paper);box-shadow:0 0 0 1px rgba(40,36,28,.08),var(--shadow);transition:transform .4s cubic-bezier(.2,.7,.2,1),opacity .3s ease,box-shadow .3s ease}
+.pile i:nth-of-type(1){transform:rotate(-7deg) translate(-9%,2%)}.pile i:nth-of-type(2){transform:rotate(6deg) translate(10%,3%)}.pile i:nth-of-type(3){transform:rotate(-2.5deg) translate(-3%,6%)}
+.pile i.top:nth-of-type(n){transform:none}.pile i.top img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:6% 6% 18%}
+.pile .slot{position:absolute;inset:0;border:1.5px dashed var(--line);border-radius:10px;opacity:0;transition:opacity .3s ease}
+@media (hover:hover){.stack:hover .pile i.top:nth-of-type(n){transform:translateY(-8px) rotate(1.5deg);box-shadow:0 0 0 1px rgba(40,36,28,.08),var(--lift)}.stack:hover .pile i:nth-of-type(1){transform:rotate(-10deg) translate(-13%,2%)}.stack:hover .pile i:nth-of-type(2){transform:rotate(9deg) translate(14%,3%)}}
+.stack[aria-expanded="true"] .pile i:nth-of-type(n){opacity:0;transform:translateY(26%) scale(.9)}.stack[aria-expanded="true"] .pile .slot{opacity:1}
+.stack b{font:700 clamp(1.15rem,2.2vw,1.9rem)/1.05 var(--hand)}.stack small{font:500 clamp(.6rem,1.1vw,.72rem) var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--sub)}
+.stack[aria-expanded="true"] b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.hintf{text-align:center;font:1.3rem/1.2 var(--hand);color:var(--sub);margin-top:clamp(20px,4vh,44px)}
+.deals{margin-top:clamp(30px,5vh,60px)}.deals .grid[hidden]{display:none}.deals .grid{justify-content:center}
+.deals .grid.few{grid-template-columns:repeat(auto-fit,minmax(0,calc((100% - (var(--n) - 1) * clamp(14px,2.4vw,36px)) / var(--n))))}
+@media (max-width:640px){.stacks{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 18px;max-width:330px;margin-top:26px}.pile{width:min(100%,132px)}
+.stacks:has([aria-expanded="true"]){grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:none}.stacks:has([aria-expanded="true"]) .pile{margin-bottom:6px}
+.stacks:has([aria-expanded="true"]) b{font-size:1rem}.stacks:has([aria-expanded="true"]) small{display:none}}
+@media (prefers-reduced-motion:reduce){.pile i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="/"><b>Sona Orbit</b><small>independent studio</small></a><nav class="nav" aria-label="Main"><a href="/all/">Apps &amp; tools</a><a href="https://res.sonaorbit.app/">Resources ↗</a><a href="/blog/">Writing</a><a href="/about/">About</a><a class="work" href="/about/#work">Work with me</a></nav><details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="/all/">Apps &amp; tools</a><a href="https://res.sonaorbit.app/">Resources ↗</a><a href="/blog/">Writing</a><a href="/about/">About</a><a class="work" href="/about/#work">Work with me</a></nav></details></header><main class="f"><h1>Small, useful things, made one at a time.</h1><ul class="stacks"><li><button type="button" class="stack" data-k="iphone" aria-expanded="false" aria-controls="g-iphone"><span class="pile"><span class="slot"></span><i></i><i></i><i></i><i class="top"><img src="/cards/konjac.webp" alt="" width="560" height="840" fetchpriority="high" decoding="async"></i></span><b>iPhone &amp; iPad</b><small>20 apps</small></button></li><li><button type="button" class="stack" data-k="mac" aria-expanded="false" aria-controls="g-mac"><span class="pile"><span class="slot"></span><i></i><i></i><i></i><i class="top"><img src="/cards/parroting.webp" alt="" width="560" height="840" fetchpriority="high" decoding="async"></i></span><b>Mac</b><small>4 apps</small></button></li><li><button type="button" class="stack" data-k="web" aria-expanded="false" aria-controls="g-web"><span class="pile"><span class="slot"></span><i></i><i class="top"><img src="/cards/board.webp" alt="" width="560" height="840" fetchpriority="high" decoding="async"></i></span><b>Web</b><small>2 tools</small></button></li><li><button type="button" class="stack" data-k="studio" aria-expanded="false" aria-controls="g-studio"><span class="pile"><span class="slot"></span><i></i><i class="top"><img src="/cards/me.webp" alt="" width="560" height="840" fetchpriority="high" decoding="async"></i></span><b>John &amp; Momo</b><small>about · say hi</small></button></li></ul><p class="hintf">pick a pile</p><div class="deals"><ul class="grid" id="g-iphone" aria-label="iPhone &amp; iPad" hidden>
+<li class="c" data-id="konjac" data-p="iphone" data-en="Konjac Translate" data-zh="翻譯蒟蒻" data-st="iPhone" data-line="Face-to-face conversation, phrase cards and a translation keyboard." data-url="/konjac/" data-cta="Visit →" style="--i:0"><a href="/konjac/" aria-label="Konjac Translate: Face-to-face conversation, phrase cards and a translation keyboard."><img src="/cards/konjac.webp" alt="Konjac Translate card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Konjac Translate</span></a></li>
+<li class="c" data-id="yoga-glow" data-p="iphone" data-en="Yoga Glow" data-zh="瑜光 30" data-st="iPhone" data-line="Folds a yoga class video into about 30 seconds of time-lapse." data-url="/yoga-glow/" data-cta="Visit →" style="--i:1"><a href="/yoga-glow/" aria-label="Yoga Glow: Folds a yoga class video into about 30 seconds of time-lapse."><img src="/cards/yoga-glow.webp" alt="Yoga Glow card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Yoga Glow</span></a></li>
+<li class="c" data-id="deepstash" data-p="iphone" data-en="Stashlight" data-zh="深藏" data-st="iPhone" data-line="Home inventory and keepsakes: one photo saves an item." data-url="/deepstash/" data-cta="Visit →" style="--i:2"><a href="/deepstash/" aria-label="Stashlight: Home inventory and keepsakes: one photo saves an item."><img src="/cards/deepstash.webp" alt="Stashlight card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Stashlight</span></a></li>
+<li class="c" data-id="boyfriend-cam" data-p="iphone" data-en="Boyfriend Cam" data-zh="男朋友相機" data-st="iPhone" data-line="Coaches you one composition move at a time." data-url="/boyfriend-cam/" data-cta="Visit →" style="--i:3"><a href="/boyfriend-cam/" aria-label="Boyfriend Cam: Coaches you one composition move at a time."><img src="/cards/boyfriend-cam.webp" alt="Boyfriend Cam card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Boyfriend Cam</span></a></li>
+<li class="c" data-id="guomu" data-p="iphone" data-en="Guomu" data-zh="過目" data-st="iPhone" data-line="Opens the files your iPhone can’t." data-url="/guomu/" data-cta="Visit →" style="--i:4"><a href="/guomu/" aria-label="Guomu: Opens the files your iPhone can’t."><img src="/cards/guomu.webp" alt="Guomu card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Guomu</span></a></li>
+<li class="c" data-id="lion-call" data-p="iphone" data-en="Lion on the Line" data-zh="有獅找你" data-st="iPhone · iPad" data-line="A character phones your child to ask for help." data-url="/lion-call/" data-cta="Visit →" style="--i:5"><a href="/lion-call/" aria-label="Lion on the Line: A character phones your child to ask for help."><img src="/cards/lion-call.webp" alt="Lion on the Line card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Lion on the Line</span></a></li>
+<li class="c" data-id="fudebo" data-p="iphone" data-en="Fudebo" data-zh="筆寶" data-st="iPhone" data-line="Japanese kana handwriting, checked stroke by stroke." data-url="/fudebo/" data-cta="Visit →" style="--i:6"><a href="/fudebo/" aria-label="Fudebo: Japanese kana handwriting, checked stroke by stroke."><img src="/cards/fudebo.webp" alt="Fudebo card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Fudebo</span></a></li>
+<li class="c" data-id="chengshi" data-p="iphone" data-en="Chengshi" data-zh="乘時" data-st="iPhone" data-line="Personal timing with the traditional Chinese calendar." data-url="/chengshi/" data-cta="Visit →" style="--i:7"><a href="/chengshi/" aria-label="Chengshi: Personal timing with the traditional Chinese calendar."><img src="/cards/chengshi.webp" alt="Chengshi card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Chengshi</span></a></li>
+<li class="c" data-id="ringside" data-p="iphone" data-en="Ringside" data-zh="圈拍" data-st="iPhone" data-line="Taiwan’s property auctions on one map." data-url="/ringside/" data-cta="Visit →" style="--i:8"><a href="/ringside/" aria-label="Ringside: Taiwan’s property auctions on one map."><img src="/cards/ringside.webp" alt="Ringside card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Ringside</span></a></li>
+<li class="c" data-id="fudo" data-p="iphone" data-en="Fudo" data-zh="不動修行" data-st="iPhone · In development" data-line="A few steady minutes a day, sitting or on the move." data-url="/fudo/" data-cta="Visit →" style="--i:9"><a href="/fudo/" aria-label="Fudo: A few steady minutes a day, sitting or on the move."><img src="/cards/fudo.webp" alt="Fudo card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Fudo</span></a></li>
+<li class="c" data-id="pandays" data-p="iphone" data-en="Pandays" data-zh="盼日" data-st="iPhone · iPad" data-line="Countdown widgets with your own character." data-url="/pandays/" data-cta="Visit →" style="--i:10"><a href="/pandays/" aria-label="Pandays: Countdown widgets with your own character."><img src="/cards/pandays.webp" alt="Pandays card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Pandays</span></a></li>
+<li class="c" data-id="momo-dog" data-p="iphone" data-en="Momo Dog" data-zh="摸摸狗" data-st="iPhone" data-line="Pet a sleeping dog before bed." data-url="/momo-dog/" data-cta="Visit →" style="--i:11"><a href="/momo-dog/" aria-label="Momo Dog: Pet a sleeping dog before bed."><img src="/cards/momo-dog.webp" alt="Momo Dog card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Momo Dog</span></a></li>
+<li class="c" data-id="linchi" data-p="iphone" data-en="Linchi" data-zh="臨池" data-st="iPhone" data-line="Brush calligraphy with your finger." data-url="/linchi/" data-cta="Visit →" style="--i:12"><a href="/linchi/" aria-label="Linchi: Brush calligraphy with your finger."><img src="/cards/linchi.webp" alt="Linchi card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Linchi</span></a></li>
+<li class="c" data-id="ripstub" data-p="iphone" data-en="Ripstub" data-zh="日日" data-st="iPhone" data-line="Every habit is a ticket. Do it, then pull the stub." data-url="/ripstub/" data-cta="Visit →" style="--i:13"><a href="/ripstub/" aria-label="Ripstub: Every habit is a ticket. Do it, then pull the stub."><img src="/cards/ripstub.webp" alt="Ripstub card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Ripstub</span></a></li>
+<li class="c" data-id="hourblok" data-p="iphone" data-en="Hourblok" data-zh="時塊" data-st="iPhone" data-line="Geometric clocks for StandBy." data-url="/hourblok/" data-cta="Visit →" style="--i:14"><a href="/hourblok/" aria-label="Hourblok: Geometric clocks for StandBy."><img src="/cards/hourblok.webp" alt="Hourblok card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Hourblok</span></a></li>
+<li class="c" data-id="ear-for-omi" data-p="iphone" data-en="Ear for Omi" data-zh="" data-st="iPhone" data-line="What your pendant hears becomes your day." data-url="/ear-for-omi/" data-cta="Visit →" style="--i:15"><a href="/ear-for-omi/" aria-label="Ear for Omi: What your pendant hears becomes your day."><img src="/cards/ear-for-omi.webp" alt="Ear for Omi card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Ear for Omi</span></a></li>
+<li class="c" data-id="goldstash" data-p="iphone" data-en="Goldstash" data-zh="藏金" data-st="iPhone" data-line="A gold jewelry log: what you paid, and what it’s worth now." data-url="/goldstash/" data-cta="Visit →" style="--i:16"><a href="/goldstash/" aria-label="Goldstash: A gold jewelry log: what you paid, and what it’s worth now."><img src="/cards/goldstash.webp" alt="Goldstash card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Goldstash</span></a></li>
+<li class="c" data-id="dialtrail" data-p="iphone" data-en="Dialtrail" data-zh="藏錶" data-st="iPhone" data-line="Your own watch ticking on your iPhone, with where you bought it on the back." data-url="/dialtrail/" data-cta="Visit →" style="--i:17"><a href="/dialtrail/" aria-label="Dialtrail: Your own watch ticking on your iPhone, with where you bought it on the back."><img src="/cards/dialtrail.webp" alt="Dialtrail card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Dialtrail</span></a></li>
+<li class="c" data-id="pleatpeak" data-p="iphone" data-en="Pleatpeak" data-zh="山褶" data-st="iPhone" data-line="Offline maps for Taiwan’s mountains, GPS tracks and the 100 Peaks." data-url="/pleatpeak/" data-cta="Visit →" style="--i:18"><a href="/pleatpeak/" aria-label="Pleatpeak: Offline maps for Taiwan’s mountains, GPS tracks and the 100 Peaks."><img src="/cards/pleatpeak.webp" alt="Pleatpeak card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Pleatpeak</span></a></li>
+<li class="c" data-id="sanyuan" data-p="iphone" data-en="Sanyuan" data-zh="三垣" data-st="iPhone" data-line="A Zi Wei Dou Shu birth chart, read in plain words." data-url="/sanyuan/" data-cta="Visit →" style="--i:19"><a href="/sanyuan/" aria-label="Sanyuan: A Zi Wei Dou Shu birth chart, read in plain words."><img src="/cards/sanyuan.webp" alt="Sanyuan card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Sanyuan</span></a></li>
+</ul><ul class="grid few" id="g-mac" aria-label="Mac" hidden>
+<li class="c" data-id="rong-zhuyin" data-p="mac" data-en="Rong Zhuyin" data-zh="融注音" data-st="Mac" data-line="Zhuyin input that tells Chinese from English as you type." data-url="/rong-zhuyin/" data-cta="Visit →" style="--i:0"><a href="/rong-zhuyin/" aria-label="Rong Zhuyin: Zhuyin input that tells Chinese from English as you type."><img src="/cards/rong-zhuyin.webp" alt="Rong Zhuyin card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Rong Zhuyin</span></a></li>
+<li class="c" data-id="parroting" data-p="iphone mac" data-en="Parroting" data-zh="學舌鳥" data-st="Mac · iPhone" data-line="Hold a key, speak, and type into any app." data-url="/parroting/" data-cta="Visit →" style="--i:1"><a href="/parroting/" aria-label="Parroting: Hold a key, speak, and type into any app."><img src="/cards/parroting.webp" alt="Parroting card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Parroting</span></a></li>
+<li class="c" data-id="trial-toolbox" data-p="iphone mac" data-en="Trial Toolbox" data-zh="審判工具箱" data-st="Mac · iPhone · iPad" data-line="Case-file tools for lawyers and paralegals in Taiwan." data-url="/trial-toolbox/" data-cta="Visit →" style="--i:2"><a href="/trial-toolbox/" aria-label="Trial Toolbox: Case-file tools for lawyers and paralegals in Taiwan."><img src="/cards/trial-toolbox.webp" alt="Trial Toolbox card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Trial Toolbox</span></a></li>
+<li class="c" data-id="shoo" data-p="mac" data-en="Shoo! Stickers" data-zh="Shoo" data-st="Mac" data-line="Click a sticker and the windows you chose hide." data-url="/shoo/" data-cta="Visit →" style="--i:3"><a href="/shoo/" aria-label="Shoo! Stickers: Click a sticker and the windows you chose hide."><img src="/cards/shoo.webp" alt="Shoo! Stickers card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Shoo! Stickers</span></a></li>
+</ul><ul class="grid few" id="g-web" aria-label="Web" hidden>
+<li class="c" data-id="board" data-p="web" data-en="Class Board" data-zh="教室白板" data-st="Web" data-line="A whiteboard for teaching from a projector." data-url="https://board.sonaorbit.app/" data-cta="Visit →" style="--i:0"><a href="https://board.sonaorbit.app/" aria-label="Class Board: A whiteboard for teaching from a projector."><img src="/cards/board.webp" alt="Class Board card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Class Board</span></a></li>
+<li class="c" data-id="mingli" data-p="web" data-en="Mingli" data-zh="命理：線上起卦與古籍" data-st="Web" data-line="Cast an I Ching hexagram and read the classics, in Chinese." data-url="https://mingli.sonaorbit.app/" data-cta="Visit →" style="--i:1"><a href="https://mingli.sonaorbit.app/" aria-label="Mingli: Cast an I Ching hexagram and read the classics, in Chinese."><img src="/cards/mingli.webp" alt="Mingli card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">Mingli</span></a></li>
+</ul><ul class="grid few" id="g-studio" aria-label="John &amp; Momo" hidden>
+<li class="c" data-id="me" data-p="studio" data-en="John &amp; Momo" data-zh="約翰與狗" data-st="Sona Orbit" data-line="The person (and dog) making all of this." data-url="/about/" data-cta="About me →" style="--i:0"><a href="/about/" aria-label="John &amp; Momo: The person (and dog) making all of this."><img src="/cards/me.webp" alt="John &amp; Momo card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">John &amp; Momo</span></a></li>
+<li class="c work" data-id="work" data-p="studio" data-en="say hi · work with me" data-zh="合作" data-st="hello@sonaorbit.app" data-line="Apps, internal tools and AI workflows for your team." data-url="/about/#work" data-cta="Get in touch →" style="--i:1"><a href="/about/#work" aria-label="say hi · work with me: Apps, internal tools and AI workflows for your team."><img src="/cards/work.webp" alt="say hi · work with me card illustration" width="560" height="840" draggable="false" loading="lazy" decoding="async"><span class="nm">say hi · work with me</span></a></li>
+</ul></div></main><footer class="mini"><a href="/about/">About</a><a href="/blog/">Writing</a><a href="mailto:hello@sonaorbit.app">hello@sonaorbit.app</a><a href="https://x.com/SonaOrbit">X</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></footer><div class="pick" hidden role="dialog" aria-modal="true" aria-label="Card"><div class="pcard"><div class="pfront"><img alt="" width="560" height="840"><span class="nm"></span></div><div class="pback"><button type="button" class="pclose" aria-label="Put the card back">×</button><span class="st"></span><img class="art" alt="" width="560" height="840"><h2></h2><span class="zh"></span><p></p><a class="visit" href="/"></a></div></div></div><nav class="lab" aria-label="Versions"><a href="/lab/home/d/">D 牌陣</a><a href="/lab/home/e/">E 扇形</a><a href="/lab/home/f/" aria-current="page">F 分疊</a><a href="/lab/home/g/">G 扇＋陣</a><a href="/lab/home/a/">A 一疊</a><a href="/?cards=1">現在的</a></nav><script>
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const pick=(()=>{const P=document.querySelector('.pick'),card=P.querySelector('.pcard'),q=s=>P.querySelector(s);let src=null,busy=0;
+const REST='translate(0px,0px) scale(1) rotateY(180deg)';
+const from=li=>{const a=li.querySelector('a').getBoundingClientRect(),b=card.getBoundingClientRect();
+return 'translate('+(a.left+a.width/2-b.left-b.width/2)+'px,'+(a.top+a.height/2-b.top-b.height/2)+'px) scale('+a.width/b.width+') rotateY(0deg)'};
+const open=li=>{if(src||busy)return;src=li;const d=li.dataset,im=li.querySelector('img');q('.pfront img').src=q('.art').src=im.currentSrc||im.src;q('.pfront .nm').textContent=d.en;
+q('.st').textContent=d.st;q('h2').textContent=d.en;q('.zh').textContent=d.zh||'';q('.pback p').textContent=d.line;const v=q('.visit');v.href=d.url;v.textContent=d.cta;
+P.hidden=false;const f=from(li);li.classList.add('gone');P.offsetWidth;P.classList.add('on');busy=1;
+const a=card.animate([{transform:f},{transform:REST}],{duration:RM?1:520,easing:'cubic-bezier(.2,.7,.2,1)'});a.onfinish=()=>{busy=0;v.focus({preventScroll:true})};
+history.replaceState(null,'','#'+d.id)};
+const close=()=>{if(!src||busy)return;const li=src;busy=1;P.classList.remove('on');
+const a=card.animate([{transform:REST},{transform:from(li)}],{duration:RM?1:380,easing:'cubic-bezier(.4,0,.2,1)'});
+a.onfinish=()=>{P.hidden=true;li.classList.remove('gone');src=null;busy=0;li.querySelector('a').focus({preventScroll:true});history.replaceState(null,'',location.pathname+location.search)}};
+P.addEventListener('click',e=>{if(e.target===P||e.target.closest('.pclose')||e.target.closest('.pfront'))close()});
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+const bind=ul=>ul.addEventListener('click',e=>{const li=e.target.closest('.c');if(!li||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();open(li)});
+return{open,close,bind}})();
+
+(()=>{const st=[...document.querySelectorAll('.stack')],hint=document.querySelector('.hintf'),G=k=>document.getElementById('g-'+k);let cur=null;
+st.forEach(b=>pick.bind(G(b.dataset.k)));
+const deal=(b,g)=>{const s=b.querySelector('.pile').getBoundingClientRect();[...g.children].forEach((x,i)=>{const r=x.getBoundingClientRect();
+x.animate([{transform:'translate('+(s.left+s.width/2-r.left-r.width/2)+'px,'+(s.top+s.height/2-r.top-r.height/2)+'px) scale('+s.width/r.width+') rotate('+(i%2?6:-6)+'deg)',opacity:0},{opacity:1,offset:.12},{transform:'none',opacity:1}],
+{duration:540,delay:i*30,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'})})};
+const set=(k,quiet)=>{cur=k;st.forEach(b=>{const on=b.dataset.k===k,g=G(b.dataset.k);b.setAttribute('aria-expanded',on);g.hidden=!on;if(on&&!RM&&!quiet)deal(b,g)});hint.hidden=!!k;
+if(k&&!quiet){const g=G(k),r=g.getBoundingClientRect();if(r.top+Math.min(r.height,260)>innerHeight)document.querySelector('.stacks').scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}
+if(!quiet)history.replaceState(null,'',k?'#'+k:location.pathname+location.search)};
+st.forEach(b=>b.onclick=()=>set(cur===b.dataset.k?null:b.dataset.k));
+const h=location.hash.slice(1);if(h){if(G(h))set(h,1);else{const li=document.querySelector('.deals .c[data-id="'+h+'"]');if(li){set(li.closest('.grid').id.slice(2),1);setTimeout(()=>pick.open(li),400)}}}})();
+</script>
+</body>
+</html>
