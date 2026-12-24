@@ -230,7 +230,6 @@ All run in the browser with no sign-up; what you type stays on the device. Most 
 - [Zhuyin (Bopomofo) worksheets](https://res.sonaorbit.app/tools/zhuyin-worksheets/): practice sheets and a one-page chart of all 37 symbols with pinyin
 - [Kana worksheets](https://res.sonaorbit.app/tools/kana-worksheets/): hiragana and katakana practice sheets to print, stroke-order pages for each kana, and a copybook maker
 - [Wallpapers](https://res.sonaorbit.app/wallpapers/): free phone wallpapers, including kana charts for the Lock Screen
-- [Class Board](https://board.sonaorbit.app/): a classroom whiteboard in the browser with a timer, noise meter, scoreboard, points, station rotation and check-in
 
 ## Chinese divination site
 
