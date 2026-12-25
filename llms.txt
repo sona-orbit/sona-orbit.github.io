@@ -6,6 +6,8 @@ This file lists every app with a one-line description, then the guides and artic
 
 ## Apps
 
+- [Moon & Egg (月亮與荷包蛋)](https://sonaorbit.app/moon-egg/): Sorts your photos by 17 odd rules, such as things with holes, and prints each one as a magazine issue. Platforms: iPhone.
+- [NoManual (我的說明書)](https://sonaorbit.app/nomanual/): Enter a birthday and get an owner’s manual for that person, with nine birth charts in the appendix. Platforms: iPhone.
 - [Rong Zhuyin (融注音)](https://sonaorbit.app/rong-zhuyin/): A Zhuyin (Bopomofo) input method for Mac with a built-in decision model. Type Chinese in Zhuyin and English words as they are, without Shift, Tab or switching; the model runs on your Mac and keeps mistyped keys from turning into English. Tab flips a wrong guess and remembers it. Platforms: Mac.
 - [Parroting (學舌鳥)](https://sonaorbit.app/parroting/): Hold a key, speak, and type into any app. The text comes out tidy, and slowly learns your words and tone. Recognition happens on your device. Platforms: Mac, iPhone.
 - [Konjac Translate (翻譯蒟蒻)](https://sonaorbit.app/konjac/): Offline translation for travel and work: face-to-face, phrase cards and a translation keyboard. Platforms: iPhone.
@@ -30,8 +32,11 @@ This file lists every app with a one-line description, then the guides and artic
 - [Ear for Omi](https://sonaorbit.app/ear-for-omi/): A third-party iPhone app for the Omi pendant. Recordings go to a server you run and come back as topics, to-dos and memories. You'll need an Omi pendant and your own server. Taiwan only · US$139, one-time. Platforms: iPhone.
 - [超好約｜診所的 LINE 約診](https://sonaorbit.app/chaohaoyue/)
 - [Dialtrail: your own watch ticking on your iPhone, with where you bought it on the back](https://sonaorbit.app/dialtrail/)
-- [NoManual: enter a birthday, get the owner's manual](https://sonaorbit.app/nomanual/)
 - [三垣 Sanyuan｜紫微斗數命盤與白話解讀（iPhone）](https://sonaorbit.app/sanyuan/)
+
+## NoManual guides
+
+- [Can You Read a Birth Chart Without a Birth Time? Nine Systems Compared](https://sonaorbit.app/nomanual/blog/birth-chart-without-birth-time/): What you lose without a birth time in BaZi, Western astrology, Human Design and six other systems, what stays the same, and where to look for the time. Also in 1 other languages.
 
 ## Parroting guides
 
@@ -153,10 +158,6 @@ This file lists every app with a one-line description, then the guides and artic
 ## Dialtrail: your own watch ticking on your iPhone, with where you bought it on the back guides
 
 - [How to Track Where You Bought Each Watch: Shop, Rate, Tax](https://sonaorbit.app/dialtrail/blog/record-where-you-bought-each-watch/): Own several watches? Here's what to record about each purchase: shop, city, currency, exchange rate, tax refund, and how Dialtrail keeps it on the watch back. Also in 9 other languages.
-
-## NoManual: enter a birthday, get the owner's manual guides
-
-- [Can You Read a Birth Chart Without a Birth Time? Nine Systems Compared](https://sonaorbit.app/nomanual/blog/birth-chart-without-birth-time/): What you lose without a birth time in BaZi, Western astrology, Human Design and six other systems, what stays the same, and where to look for the time. Also in 1 other languages.
 
 ## 三垣 Sanyuan guides
 

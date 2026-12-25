@@ -30,6 +30,32 @@ contact:
   x: https://x.com/SonaOrbit
   threads: "https://www.threads.com/@sona.orbit.hi"
 apps:
+  - id: moon-egg
+    name: "Moon & Egg"
+    name_zh: "月亮與荷包蛋"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "17 odd rules sort your photos into magazine issues."
+    about: "Sorts your photo library by 17 odd rules and prints each one as a magazine issue. Things with holes go together; so do things a cat would push off a table, and names that rhyme. The covers and pages are your own photos, and they are looked at on your iPhone, never uploaded."
+    about_zh: "用 17 種規則重新分你的相簿，一種規則排成一期雜誌。有洞的登在一起，貓會推下桌的登在一起，名字押韻的也登在一起。封面和內頁都是你自己的照片，只在 iPhone 上看，不上傳。"
+    price_note: "iPhone · free with ads · one-time purchase removes them"
+    languages_note: "10 languages"
+    url: https://sonaorbit.app/moon-egg/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6851015574
+  - id: nomanual
+    name: "NoManual"
+    name_zh: "我的說明書"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "Enter a birthday, get an owner’s manual for that person."
+    about: "Enter a birthday once and get an owner’s manual for that person, written like the booklet that comes with an appliance. Seven chapters in plain language, nine full birth charts in the appendix, six kinds of divination and a daily calendar. No birth time needed, and birthdays stay on the phone."
+    about_zh: "填一次生日，拿到一本自己的說明書，口氣像家電附的那一本。七章白話，附錄有九張完整命盤，另有六種占卜和日曆。不知道出生時間也可以，生日只存在手機裡。"
+    price_note: "iPhone · free with ads · one-time purchase removes them"
+    languages_note: "10 languages · App Store name: I Was Born Without a Manual"
+    url: https://sonaorbit.app/nomanual/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6851015261
   - id: rong-zhuyin
     name: "Rong Zhuyin"
     name_zh: "融注音"
