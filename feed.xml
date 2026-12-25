@@ -5,8 +5,12 @@
 <id>https://sonaorbit.app/</id>
 <link rel="self" type="application/atom+xml" href="https://sonaorbit.app/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://sonaorbit.app/"/>
-<updated>2026-12-24T00:00:00Z</updated>
+<updated>2026-12-25T00:00:00Z</updated>
 <author><name>Sona Orbit</name></author>
+<entry><title>I Was Born Without a Manual is on the App Store: what&#x27;s inside the app — Sona Orbit</title><link rel="alternate" type="text/html" href="https://sonaorbit.app/blog/nomanual/" hreflang="en"/><id>https://sonaorbit.app/blog/nomanual/</id><updated>2026-12-25T00:00:00Z</updated></entry>
+<entry><title>「轉生時忘了看說明書，只好現在補看」上架：App 裡有什麼 — Sona Orbit</title><link rel="alternate" type="text/html" href="https://sonaorbit.app/blog/nomanual-zh/" hreflang="zh-Hant"/><id>https://sonaorbit.app/blog/nomanual-zh/</id><updated>2026-12-25T00:00:00Z</updated></entry>
+<entry><title>Moon &amp; Egg is on the App Store: 17 odd rules sort your photos, and each rule becomes a magazine issue — Sona Orbit</title><link rel="alternate" type="text/html" href="https://sonaorbit.app/blog/moon-egg/" hreflang="en"/><id>https://sonaorbit.app/blog/moon-egg/</id><updated>2026-12-25T00:00:00Z</updated></entry>
+<entry><title>月亮與荷包蛋上架：用 17 種規則分照片，一種規則排成一期雜誌 — Sona Orbit</title><link rel="alternate" type="text/html" href="https://sonaorbit.app/blog/moon-egg-zh/" hreflang="zh-Hant"/><id>https://sonaorbit.app/blog/moon-egg-zh/</id><updated>2026-12-25T00:00:00Z</updated></entry>
 <entry><title>熟路 Shulu：網頁操作一次，之後自動重跑</title><link rel="alternate" type="text/html" href="https://sonaorbit.app/shulu/zh-Hant/" hreflang="zh-Hant"/><id>https://sonaorbit.app/shulu/zh-Hant/</id><updated>2026-12-24T00:00:00Z</updated></entry>
 <entry><title>隱私｜會議錄音筆記</title><link rel="alternate" type="text/html" href="https://sonaorbit.app/meeting-recorder/zh-Hant/privacy/" hreflang="zh-Hant"/><id>https://sonaorbit.app/meeting-recorder/zh-Hant/privacy/</id><updated>2026-12-24T00:00:00Z</updated></entry>
 <entry><title>使用說明｜會議錄音筆記</title><link rel="alternate" type="text/html" href="https://sonaorbit.app/meeting-recorder/zh-Hant/guide/" hreflang="zh-Hant"/><id>https://sonaorbit.app/meeting-recorder/zh-Hant/guide/</id><updated>2026-12-24T00:00:00Z</updated></entry>
@@ -1003,8 +1007,4 @@
 <entry><title>無料のひらがな・カタカナ練習プリント、筆順表、書き取り作成ツール</title><link rel="alternate" type="text/html" href="https://res.sonaorbit.app/ja/tools/" hreflang="ja"/><id>https://res.sonaorbit.app/ja/tools/</id><updated>2026-12-03T00:00:00Z</updated></entry>
 <entry><title>Fiches d’écriture hiragana et katakana gratuites en PDF</title><link rel="alternate" type="text/html" href="https://res.sonaorbit.app/fr/tools/kana-worksheets/" hreflang="fr"/><id>https://res.sonaorbit.app/fr/tools/kana-worksheets/</id><updated>2026-12-03T00:00:00Z</updated></entry>
 <entry><title>Générateur de cahiers d’écriture et de grilles vierges</title><link rel="alternate" type="text/html" href="https://res.sonaorbit.app/fr/tools/copybook/" hreflang="fr"/><id>https://res.sonaorbit.app/fr/tools/copybook/</id><updated>2026-12-03T00:00:00Z</updated></entry>
-<entry><title>Outils gratuits pour écrire le japonais : kana et fiches</title><link rel="alternate" type="text/html" href="https://res.sonaorbit.app/fr/tools/" hreflang="fr"/><id>https://res.sonaorbit.app/fr/tools/</id><updated>2026-12-03T00:00:00Z</updated></entry>
-<entry><title>Fichas de hiragana y katakana para imprimir gratis (A4 y Letter)</title><link rel="alternate" type="text/html" href="https://res.sonaorbit.app/es/tools/kana-worksheets/" hreflang="es"/><id>https://res.sonaorbit.app/es/tools/kana-worksheets/</id><updated>2026-12-03T00:00:00Z</updated></entry>
-<entry><title>Generador de cuadernos de caligrafía y cuadrículas para imprimir</title><link rel="alternate" type="text/html" href="https://res.sonaorbit.app/es/tools/copybook/" hreflang="es"/><id>https://res.sonaorbit.app/es/tools/copybook/</id><updated>2026-12-03T00:00:00Z</updated></entry>
-<entry><title>Aprender a escribir japonés: fichas de kana y tablas gratis</title><link rel="alternate" type="text/html" href="https://res.sonaorbit.app/es/tools/" hreflang="es"/><id>https://res.sonaorbit.app/es/tools/</id><updated>2026-12-03T00:00:00Z</updated></entry>
 </feed>
