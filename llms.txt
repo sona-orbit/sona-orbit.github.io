@@ -240,7 +240,7 @@ All run in the browser with no sign-up; what you type stays on the device. Most 
 
 No price, no ads, no paid version. Listed together at https://res.sonaorbit.app/tools/#computer
 
-- [Meeting Recorder (會議錄音筆記)](https://sonaorbit.app/meeting-recorder/): Mac app that records and transcribes a meeting on the device, tells you when the talk drifts from what you came to discuss, and writes the summary and to-dos at the end. No account. The app itself is in Traditional Chinese. Needs macOS 26 or later, Apple silicon.
+- [Meeting Recorder (會議錄音筆記)](https://sonaorbit.app/meeting-recorder/): Mac app that records and transcribes a meeting on the device, tells you when the talk drifts from what you came to discuss, and writes the summary and to-dos at the end. No account. The app and its website are in Traditional Chinese. Needs macOS 26 or later, Apple silicon.
 - [Shulu (熟路)](https://sonaorbit.app/shulu/): Open-source browser automation. Do a web task once, save it as a recipe, and replay it in the Chrome you already have, from the command line or from any AI assistant that supports MCP. Needs macOS or Linux, Node.js 22.13 or later, Google Chrome.
 - [Parroting training kit (學舌鳥語音模型訓練)](https://github.com/sona-orbit/parroting-asr-training): Open-source kit that fine-tunes a speech recognition model on your own recordings and exports a file you import into Parroting, the voice typing app for Mac. Needs Linux, or Windows with WSL2, and an NVIDIA GPU with 8 GB or more.
 

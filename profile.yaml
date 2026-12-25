@@ -371,7 +371,7 @@ free_resources:
 free_tools:   # no price, no ads, no paid version; installed on a computer
   - name: "Meeting Recorder"
     name_zh: "會議錄音筆記"
-    what: "Mac app that records and transcribes a meeting on the device, tells you when the talk drifts from what you came to discuss, and writes the summary and to-dos at the end. No account. The app itself is in Traditional Chinese."
+    what: "Mac app that records and transcribes a meeting on the device, tells you when the talk drifts from what you came to discuss, and writes the summary and to-dos at the end. No account. The app and its website are in Traditional Chinese."
     needs: "macOS 26 or later, Apple silicon"
     url: https://sonaorbit.app/meeting-recorder/
   - name: "Shulu"
