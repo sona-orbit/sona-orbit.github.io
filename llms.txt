@@ -6,6 +6,8 @@ This file lists every app with a one-line description, then the guides and artic
 
 ## Apps
 
+- [Listenbento (耳朵食堂)](https://sonaorbit.app/listenbento/): One fifteen-minute listening lesson a day in English, Japanese or Korean: review, listen, shadow, recall. Platforms: iPhone.
+- [Howsay (那句怎麼說)](https://sonaorbit.app/howsay/): Type what you want to say, get up to three ways to say it, and keep each one as a card to loop and review. Platforms: iPhone.
 - [Moon & Egg (月亮與荷包蛋)](https://sonaorbit.app/moon-egg/): Sorts your photos by 17 odd rules, such as things with holes, and prints each one as a magazine issue. Platforms: iPhone.
 - [NoManual (我的說明書)](https://sonaorbit.app/nomanual/): Enter a birthday and get an owner’s manual for that person, with nine birth charts in the appendix. Platforms: iPhone.
 - [Rong Zhuyin (融注音)](https://sonaorbit.app/rong-zhuyin/): A Zhuyin (Bopomofo) input method for Mac with a built-in decision model. Type Chinese in Zhuyin and English words as they are, without Shift, Tab or switching; the model runs on your Mac and keeps mistyped keys from turning into English. Tab flips a wrong guess and remembers it. Platforms: Mac.
@@ -169,6 +171,10 @@ This file lists every app with a one-line description, then the guides and artic
 
 Notes from running the studio: building apps alone, App Review, AI agents and tools.
 
+- [Listenbento is on the App Store: one fifteen-minute listening lesson a day, in four stations](https://sonaorbit.app/blog/listenbento/): Listenbento is a new iPhone app that lays out listening practice as one plate a day. Review the words you tapped yesterday, listen one line at a time, shadow and compare your waveform with the original, then rebuild a line without subtitles. It teaches English, Japanese and Korean. Here is what each station does and how to start.
+- [耳朵食堂上架：每天一份十五分鐘的外語聽力，四站照著走完](https://sonaorbit.app/blog/listenbento-zh/) (in zh-Hant): 耳朵食堂 Listenbento 是新上架的 iPhone App，把外語聽力排成每天一份：複習昨天點過的字、一句一句精聽、跟讀並跟原音的波形比、不看字幕把句子排回來。可以學英文、日文、韓文。這篇介紹四站各做什麼、第一次怎麼開始。
+- [Howsay is on the App Store: ask how to say it, keep the answer as a card, listen until it sticks](https://sonaorbit.app/blog/howsay/): Howsay is a new iPhone app. Type what you want to say in your own words and get one to three ways to say it. Each sentence becomes a card in a phrasebook you can loop, shadow and review a few at a time. It covers Japanese, English, Korean and Chinese. Here is what is on each screen and how to start.
+- [那句怎麼說上架：用自己的話問一句外語，收成句本聽到順口](https://sonaorbit.app/blog/howsay-zh/) (in zh-Hant): 那句怎麼說 Howsay 是新上架的 iPhone App。把想說的話用自己的話打下去，得到一到三種說法，一句一張卡收進句本，之後循環聽、跟讀、每天複習幾句。可以學日文、英文、韓文、中文。這篇介紹每個畫面有什麼、第一次怎麼開始。
 - [Moon & Egg is on the App Store: 17 odd rules sort your photos, and each rule becomes a magazine issue](https://sonaorbit.app/blog/moon-egg/): Moon & Egg is a new iPhone app that sorts a photo library by 17 unusual rules, such as things with holes, things a cat would push off a table, and names that rhyme. Each rule is laid out as a magazine issue made from your own photos. Here is what is on each screen and how to start.
 - [月亮與荷包蛋上架：用 17 種規則分照片，一種規則排成一期雜誌](https://sonaorbit.app/blog/moon-egg-zh/) (in zh-Hant): 月亮與荷包蛋是新上架的 iPhone App，用 17 種少見的規則分相簿：有洞的東西、貓會推下桌的、名字押韻的。每種規則排成一期雜誌，封面和內頁都是你自己的照片。這篇介紹每個畫面有什麼、第一次怎麼開始。
 - [I Was Born Without a Manual is on the App Store: what's inside the app](https://sonaorbit.app/blog/nomanual/): I Was Born Without a Manual (NoManual) is now on the App Store for iPhone. Enter a birthday and it writes that person up as an owner's manual in plain language. This post goes through what is in the app: seven chapters, the source behind every line, a compatibility sheet, six kinds of divination, a calendar and nine full birth charts.

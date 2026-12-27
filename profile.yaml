@@ -1,7 +1,7 @@
 # Sona Orbit, for your AI to read. Give this URL to your AI assistant and ask it about Sona Orbit,
 # or ask it to build you a page from it. The same facts are on https://sonaorbit.app/about/ and https://sonaorbit.app/all/ for people.
 schema: ai-profile/1
-as_of: "2026-12-25"
+as_of: "2026-12-27"
 url: https://sonaorbit.app/profile.yaml
 rendering:
   note: "There is no fixed presentation of this data. How it is shown is up to the reader and the reader's AI."
@@ -30,6 +30,32 @@ contact:
   x: https://x.com/SonaOrbit
   threads: "https://www.threads.com/@sona.orbit.hi"
 apps:
+  - id: listenbento
+    name: "Listenbento"
+    name_zh: "耳朵食堂"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "One fifteen-minute listening lesson a day, in four stops."
+    about: "One fifteen-minute listening lesson a day in English, Japanese or Korean, laid out like a bento with four stops. Review the words you tapped yesterday, listen one sentence at a time, shadow and compare your waveform with the original, then put a sentence back in order without subtitles. No account, and recordings stay on the phone."
+    about_zh: "每天一份十五分鐘的外語聽力，英文、日文、韓文，像便當分成四格。複習昨天點過的字、一句一句精聽、跟讀並跟原音的波形比、不看字幕把句子排回來。不用帳號，錄音留在手機。"
+    price_note: "iPhone · iOS 26 or later"
+    languages_note: "10 languages"
+    url: https://sonaorbit.app/listenbento/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6851787774
+  - id: howsay
+    name: "Howsay"
+    name_zh: "那句怎麼說"
+    platforms: [iPhone]
+    status: "available"
+    one_line: "Ask how to say it, keep the answer as a card."
+    about: "Type what you want to say in your own language and get up to three ways to say it: neutral, polite and casual. Keep each one as a card in a phrase binder, then loop it, shadow it and review a few every day. Japanese, English, Korean and Chinese. No account, and the binders stay on the phone."
+    about_zh: "用自己的話打一句想說的，得到一到三種說法：一般、禮貌、朋友間。一句一張卡收進句本，循環聽、跟讀、每天複習幾句。日文、英文、韓文、中文；不用帳號，句本只在手機上。"
+    price_note: "iPhone · free with ads · one-time purchase removes them"
+    languages_note: "10 languages"
+    url: https://sonaorbit.app/howsay/
+    app_store:
+      iPhone: https://apps.apple.com/app/id6851930461
   - id: moon-egg
     name: "Moon & Egg"
     name_zh: "月亮與荷包蛋"
