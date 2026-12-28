@@ -241,6 +241,7 @@ All run in the browser with no sign-up; what you type stays on the device. Most 
 - [Zhuyin (Bopomofo) worksheets](https://res.sonaorbit.app/tools/zhuyin-worksheets/): practice sheets and a one-page chart of all 37 symbols with pinyin
 - [Kana worksheets](https://res.sonaorbit.app/tools/kana-worksheets/): hiragana and katakana practice sheets to print, stroke-order pages for each kana, and a copybook maker
 - [Wallpapers](https://res.sonaorbit.app/wallpapers/): free phone wallpapers, including kana charts for the Lock Screen
+- [Yoga pose guide](https://res.sonaorbit.app/yoga/): 31 yoga poses, one page each, with AI-generated photos from several angles, steps, alignment cues, common mistakes, easier options and Sanskrit names; in 10 languages
 
 ## Free tools to install
 
