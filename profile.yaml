@@ -422,6 +422,6 @@ for_developers:
   - title: "Skills in folders, not global"
     url: https://sonaorbit.app/blog/skills-in-folders-not-global/
   - title: "How Parroting chooses a speech model"
-    url: https://sonaorbit.app/parroting/speech-models/
+    url: https://sonaorbit.app/parroting/speech-models
   - title: "The rewrite workflow behind Parroting"
-    url: https://sonaorbit.app/parroting/rewrite-workflow/
+    url: https://sonaorbit.app/parroting/rewrite-workflow

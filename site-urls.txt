@@ -1871,6 +1871,7 @@ https://sonaorbit.app/tuneparade/de/daily/
 https://sonaorbit.app/tuneparade/de/learn/birth-year/
 https://sonaorbit.app/tuneparade/de/learn/classics/
 https://sonaorbit.app/tuneparade/de/learn/hours/
+https://sonaorbit.app/tuneparade/de/learn/picking/
 https://sonaorbit.app/tuneparade/de/learn/route/
 https://sonaorbit.app/tuneparade/de/playlists/
 https://sonaorbit.app/tuneparade/de/playlists/afternoon/
@@ -1906,6 +1907,7 @@ https://sonaorbit.app/tuneparade/es/daily/
 https://sonaorbit.app/tuneparade/es/learn/birth-year/
 https://sonaorbit.app/tuneparade/es/learn/classics/
 https://sonaorbit.app/tuneparade/es/learn/hours/
+https://sonaorbit.app/tuneparade/es/learn/picking/
 https://sonaorbit.app/tuneparade/es/learn/route/
 https://sonaorbit.app/tuneparade/es/playlists/
 https://sonaorbit.app/tuneparade/es/playlists/afternoon/
@@ -1941,6 +1943,7 @@ https://sonaorbit.app/tuneparade/fr/daily/
 https://sonaorbit.app/tuneparade/fr/learn/birth-year/
 https://sonaorbit.app/tuneparade/fr/learn/classics/
 https://sonaorbit.app/tuneparade/fr/learn/hours/
+https://sonaorbit.app/tuneparade/fr/learn/picking/
 https://sonaorbit.app/tuneparade/fr/learn/route/
 https://sonaorbit.app/tuneparade/fr/playlists/
 https://sonaorbit.app/tuneparade/fr/playlists/afternoon/
@@ -1976,6 +1979,7 @@ https://sonaorbit.app/tuneparade/ja/daily/
 https://sonaorbit.app/tuneparade/ja/learn/birth-year/
 https://sonaorbit.app/tuneparade/ja/learn/classics/
 https://sonaorbit.app/tuneparade/ja/learn/hours/
+https://sonaorbit.app/tuneparade/ja/learn/picking/
 https://sonaorbit.app/tuneparade/ja/learn/route/
 https://sonaorbit.app/tuneparade/ja/playlists/
 https://sonaorbit.app/tuneparade/ja/playlists/afternoon/
@@ -2011,6 +2015,7 @@ https://sonaorbit.app/tuneparade/ko/daily/
 https://sonaorbit.app/tuneparade/ko/learn/birth-year/
 https://sonaorbit.app/tuneparade/ko/learn/classics/
 https://sonaorbit.app/tuneparade/ko/learn/hours/
+https://sonaorbit.app/tuneparade/ko/learn/picking/
 https://sonaorbit.app/tuneparade/ko/learn/route/
 https://sonaorbit.app/tuneparade/ko/playlists/
 https://sonaorbit.app/tuneparade/ko/playlists/afternoon/
@@ -2043,6 +2048,7 @@ https://sonaorbit.app/tuneparade/ko/tones/zhi/
 https://sonaorbit.app/tuneparade/learn/birth-year/
 https://sonaorbit.app/tuneparade/learn/classics/
 https://sonaorbit.app/tuneparade/learn/hours/
+https://sonaorbit.app/tuneparade/learn/picking/
 https://sonaorbit.app/tuneparade/learn/route/
 https://sonaorbit.app/tuneparade/playlists/
 https://sonaorbit.app/tuneparade/playlists/afternoon/
@@ -2071,6 +2077,7 @@ https://sonaorbit.app/tuneparade/pt-BR/daily/
 https://sonaorbit.app/tuneparade/pt-BR/learn/birth-year/
 https://sonaorbit.app/tuneparade/pt-BR/learn/classics/
 https://sonaorbit.app/tuneparade/pt-BR/learn/hours/
+https://sonaorbit.app/tuneparade/pt-BR/learn/picking/
 https://sonaorbit.app/tuneparade/pt-BR/learn/route/
 https://sonaorbit.app/tuneparade/pt-BR/playlists/
 https://sonaorbit.app/tuneparade/pt-BR/playlists/afternoon/
@@ -2113,6 +2120,7 @@ https://sonaorbit.app/tuneparade/vi/daily/
 https://sonaorbit.app/tuneparade/vi/learn/birth-year/
 https://sonaorbit.app/tuneparade/vi/learn/classics/
 https://sonaorbit.app/tuneparade/vi/learn/hours/
+https://sonaorbit.app/tuneparade/vi/learn/picking/
 https://sonaorbit.app/tuneparade/vi/learn/route/
 https://sonaorbit.app/tuneparade/vi/playlists/
 https://sonaorbit.app/tuneparade/vi/playlists/afternoon/
@@ -2148,6 +2156,7 @@ https://sonaorbit.app/tuneparade/zh-Hans/daily/
 https://sonaorbit.app/tuneparade/zh-Hans/learn/birth-year/
 https://sonaorbit.app/tuneparade/zh-Hans/learn/classics/
 https://sonaorbit.app/tuneparade/zh-Hans/learn/hours/
+https://sonaorbit.app/tuneparade/zh-Hans/learn/picking/
 https://sonaorbit.app/tuneparade/zh-Hans/learn/route/
 https://sonaorbit.app/tuneparade/zh-Hans/playlists/
 https://sonaorbit.app/tuneparade/zh-Hans/playlists/afternoon/
@@ -2183,6 +2192,7 @@ https://sonaorbit.app/tuneparade/zh-Hant/daily/
 https://sonaorbit.app/tuneparade/zh-Hant/learn/birth-year/
 https://sonaorbit.app/tuneparade/zh-Hant/learn/classics/
 https://sonaorbit.app/tuneparade/zh-Hant/learn/hours/
+https://sonaorbit.app/tuneparade/zh-Hant/learn/picking/
 https://sonaorbit.app/tuneparade/zh-Hant/learn/route/
 https://sonaorbit.app/tuneparade/zh-Hant/playlists/
 https://sonaorbit.app/tuneparade/zh-Hant/playlists/afternoon/
